@@ -1,0 +1,24 @@
+<div id="content_view" class="wiki" style="display: block"> Fast and easy explanation to understand the Karma algorithm.<br />  (ver esta página [[Karma|en castellano]])<br />
+----
+<br /> <br /> 
+==Increase Karma==
+<br /> 
+
+# Positive votes received by a story.
+# Positive votes to a published story if the vote was given before the story was published.
+# Negative votes to a finally discarded story
+<br /> <br /> 
+==Decrease Karma==
+<br /> 
+
+# Negative votes to a not finally discarded(published) story. (0.25)
+# Negative votes received by a story.
+# Positive votes given to a finally discarded story.
+# Negative Votes to more than 3 stories in less than a minute.
+# Five days without voting at less 4 stories.
+<br /> 
+==Do Not Change Karma==
+
+# Positive votes to an already published story.
+# Negative votes to a discarded story if the vote was given 1 hour after the story was submitted.
+<br /> <br /> ''A comprehensive explanation of the karma algorithm has been posted in spanish. We will correct this soon...''</div>
