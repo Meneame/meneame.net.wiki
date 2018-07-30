@@ -1,0 +1,43 @@
+<div id="content_view" class="wiki" style="display: block"> En esta sección pueden ir agregando los bugs de Menéame (ver la nota al pie: '''firmar los bugs''' , por favor, para que conste la fecha y la hora, además del nombre). POR FAVOR NO BORRAR EL RESTO DE BUGS PARA INTRODUCIR EL VUESTRO.<br />  (Los bugs anteriores se encuentran en [http://meneame.wikispaces.com/Bugs_antiguos] )<br /> <div id="toc">
+=Table of Contents=
+<div style="margin-left: 2em">[[#toc0| ]]</div><div style="margin-left: 2em">[[#x-Imagen del meneo.|Imagen del meneo.]]</div><div style="margin-left: 1em">[[#toc2| ]]</div><div style="margin-left: 2em">[[#toc3| ]]</div><div style="margin-left: 2em">[[#x-Duplicado en sitios más votados|Duplicado en sitios más votados]]</div><div style="margin-left: 2em">[[#x-Comentario sin número de respuestas|Comentario sin número de respuestas]]</div><div style="margin-left: 2em">[[#x-Fallo en "apuntes de blogs"|Fallo en "apuntes de blogs"]]</div><div style="margin-left: 2em">[[#x-Problemas con rss|Problemas con rss]]</div><div style="margin-left: 2em">[[#x-Problema usando la búsqueda|Problema usando la búsqueda]]</div><div style="margin-left: 2em">[[#x-Colapso de comentarios permanece oculto|Colapso de comentarios permanece oculto]]</div></div>
+----
+== ==
+<br /> <br /> 
+==Imagen del meneo.==
+[http://www.meneame.net/story/ingeniero-judio-detras-volkswagen-hitler-eng]<br /> <br />  La miniatura que captura MNM para acompañar el meneo, una chica con una sombrilla, no aparece en el meneo.<br /> <br />  ¿está escondida en el maletero del coche'?<br /> 
+
+* '''Ya está arreglado. Mejor avisar por fisgona y lo cambia un admin al momento. Un saludo <span class="membersnap">- [http://www.wikispaces.com/user/view/Carme [File:http://www.wikispaces.com/user/pic/Carme-lg.jpg Carme]] [http://www.wikispaces.com/user/view/Carme Carme] <small>Aug 12, 2012</small></span>'''
+= =
+
+----
+== ==
+==Duplicado en sitios más votados==
+<br />  Acabo de encontrarme con que Youtube sale repe en los sitios más votados:<br /> [[Image:meneame.png|meneame.png]]<br /> <span class="membersnap">- [http://www.wikispaces.com/user/view/drodriguez13 [File:http://www.wikispaces.com/user/pic/drodriguez13-lg.jpg drodriguez13]] [http://www.wikispaces.com/user/view/drodriguez13 drodriguez13] <small>Feb 26, 2012</small></span><br />
+----
+==Comentario sin número de respuestas==
+ En [http://www.meneame.net/story/anuncio-puntos-ciegos-camiones] el primer comentario tiene una respuesta en el tercero, pero no tiene el globito que contiene el número de respuestas (<span style="color: #e06d00">'''1'''</span>, en este caso). Captura:<br /> [File:http://i42.tinypic.com/161ge1h.png external image 161ge1h.png]<br /> <span class="membersnap">- [http://www.wikispaces.com/user/view/edgard72 [File:http://www.wikispaces.com/user/pic/edgard72-lg.jpg edgard72]] [http://www.wikispaces.com/user/view/edgard72 edgard72]</span><br /> 
+
+* Sólo se muestran si hay más de cinco comentarios. <span class="membersnap">- [http://www.wikispaces.com/user/view/Carme [File:http://www.wikispaces.com/user/pic/Carme-lg.jpg Carme]] [http://www.wikispaces.com/user/view/Carme Carme] <small>Feb 25, 2012</small></span>
+
+----
+==Fallo en "apuntes de blogs"==
+ No es propiamente un fallo, pero podría dar lugar a que alguien se aprovechase para darle más visibilidad a su blog. Esta mañana publiqué una nueva entrada en el mío, que apareció en los "apuntes de blogs" como normalmente. Pero por la tarde me di cuenta de un error en el título, simplemente cambiar una minúscula por una mayúscula, y lo modifiqué. Al rato la misma entrada volvió a aparecer en el widget de menéame.<br /> <br />  Tal vez la razón sea otra de que haya aparecido dos veces la misma entrada sea otra, pero si no alguien con menos escrúpulos podría usarlo para dar más visibilidad a sus entradas.<br /> <span class="membersnap">- [http://www.wikispaces.com/user/view/malapata [File:http://www.wikispaces.com/user/pic/malapata-lg.jpg malapata]] [http://www.wikispaces.com/user/view/malapata malapata] <small>Nov 28, 2011</small></span><br />
+----
+==Problemas con rss==
+ Uso feedreader para leer las noticias publicadas. Desde hace un par de días bastantes elementos de los que me llegan no puedo abrirlos en el navegador con el link "Noticia original" que llevan al pie.<br /> <br /> [http://www.meneame.net/backend/go.php?id=1448422]<br /> <br />  Esto no funciona. Sin embargo<br /> [http://www.meneame.net/go.php?id=1448422]<br />  Sí funciona.<br /> <span class="membersnap">- [http://www.wikispaces.com/user/view/Lolazo [File:http://www.wikispaces.com/user/pic/Lolazo-lg.jpg Lolazo]] [http://www.wikispaces.com/user/view/Lolazo Lolazo] <small>Nov 25, 2011</small></span><br /> 
+
+* Arreglado, gracias por avisar <span class="membersnap">- [http://www.wikispaces.com/user/view/Carme [File:http://www.wikispaces.com/user/pic/Carme-lg.jpg Carme]] [http://www.wikispaces.com/user/view/Carme Carme] <small>Nov 25, 2011</small></span>
+
+----
+==Problema usando la búsqueda==
+ De acuerdo al wiki del [[Buscador]] se puede usar el operador NOT para definir búsquedas, sin embargo no funciona.<br />  Por ejemplo, para realizar una búsqueda en las historias publicadas que no contengan la palabra España usaría<br /> [http://www.meneame.net/search.php?q=not+Espa%C3%B1a&w=links&p=&s=published&h=&o=date&u=] pero como se puede observar el resultado es incorrecto.<br /> <span class="membersnap">- [http://www.wikispaces.com/user/view/adivina26 [File:http://www.wikispaces.com/user/pic/adivina26-lg.jpg adivina26]] [http://www.wikispaces.com/user/view/adivina26 adivina26] <small>Aug 12, 2012</small></span><br /> <br />
+----
+=='''Colapso de comentarios permanece oculto'''==
+<br />  Cuando tienes los comentarios ordenados por hilos, puedes colapsar el comentario si le das a la flechita de arriba/abajo que aparece en la izquierda del comentario.<br /> <br />  Si dejas un comentario colapsado, y luego le das a ordenar por +valorados, el comentario continua oculto (y si me apuras creo que con hiddden directamente en el CSS, el comentario se puede leer en el HTML de la página). Pero desde +valorados no tienes forma de mostrarlo, tienes que volver a hilos para que te salga la flechita y abrirlo. Esto también pasa si miras el comentario desde, por ejemplo, el perfil del usuario. Mismo proceso, ocultas el comentario desde hilos, te vas al perfil de usuario, y el comentario aparece oculto.<br /> <span class="membersnap">- [http://www.wikispaces.com/user/view/gromenawer [File:http://www.wikispaces.com/user/pic/gromenawer-lg.jpg gromenawer]] [http://www.wikispaces.com/user/view/gromenawer gromenawer] <small>Dec 17, 2017</small></span><br />
+----
+<br />
+----
+<br />  Cuando se añada un bug firmarlo, se hace añadiendo " ~ ~ ~ ~"(sin los espacios entre cada ~), siempre y cuando uno este logueado en este sistema, de lo contrario al menos añadir el nombre de usuario en Meneame . Sólo firmar en esta sección y en Sugerencias. En el resto del Wiki no es necesario.<br /> <br />
+----
+</div>
