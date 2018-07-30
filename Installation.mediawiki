@@ -1,0 +1,13 @@
+<div id="content_view" class="wiki" style="display: block"> How to install Menéame<br />  (Ver esta página [[Instalacion|en castellano]])<br />
+----
+ Here you have two HOW-TOs about Menéame installation.<br />  If you can contact the author, please, ask him if we can use the material on the wiki. Thanks.<br /> <br /> [http://www.invokemedia.com/spanish-digg-meneame-installation-instructions.html]<br /> [http://www.neowin.net/forum/index.php?showtopic=408645]<br /> <br />  Anyway, the installation steps can be summarized like this:<br /> 
+
+# Decompress it in a folder mapped to your web server.
+# Execute the sql in your mysql (watch out for the regional settings).
+# Replace the absolut paths for relative ones.
+# Modify the CSS.
+# Netiquette: Send an email in gratitude to the father of the invention.
+<br />  and enjoy! [[Image:smiley.gif|smiley.gif]]<br /> <br />  The cron jobs must be:<br /> <br />  */5 * * * * wget -q -O - '[http://web0.meneame.net/dir_scripts/promote2.php?period=100]' > promote.log<br />  */17 * * * * wget -q -O - [http://web0.meneame.net/dir_scripts/discard.php] > discard.log<br />  3 4 * * * wget -q -O - [http://web0.meneame.net/dir_scripts/karma3.php] > karmal.log<br />  17 5 * * * nice meneame/www/dir_scripts/affiliation.pl > affiliation.log<br /> <br /> <br />  In case you want to use the same font as Menéame, we use ''TTF Steinem''. You can [http://apostrophiclab.pedroreina.net/0097-Steinem/steinem.html download] it from Pedro Reina's web site and you have the [http://apostrophiclab.pedroreina.net/info.html license here] - Pedro has done an [http://apostrophiclab.pedroreina.net/ interesting job] with the fonts.<br />
+----
+==Installation problems==
+</div>
