@@ -1,0 +1,41 @@
+<div id="content_view" class="wiki" style="display: block"> Here you can expose your suggestions for changes and enhancements in Meneame. Please, sign your suggestions (see the end of the page). Take a look at the discussion area before writing a suggestion or reverting the page. Thanks.<br />  (Ver esta página [[Sugerencias|en castellano]])<br />
+----
+==General==
+
+* Add your suggestion...
+==Snooper==
+
+* Add your suggestion...
+==Comments==
+
+* Add your suggestion...
+==Stories==
+
+* Add your suggestion...
+==Duplicates==
+
+* Add your suggestion...
+==Searches==
+
+* Add your suggestion...
+==Karma==
+
+* Add your suggestion...
+==Users==
+
+* Add your suggestion...
+==Jabber==
+
+* Add your suggestion...
+==Feeds==
+
+* Add your suggestion...
+==Other==
+
+* Add your suggestion...
+
+----
+==Discarded==
+<br />
+----
+ In order to sign you have to type " ~ ~ ~ ~" (without spaces). This will automatically enter your sign only if you are logged in. If you are not, please, leave at least your Meneame user name.<br />  Sign only here and in the Bugs page. It is not necessary to sign in the rest of the wiki. </div>
