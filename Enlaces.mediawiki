@@ -1,0 +1,37 @@
+<div id="content_view" class="wiki" style="display: block"> Enlaces relacionados con Menéame<br />
+----
+==Internos==
+''(Enlaces en el sitio de Menéame)''<br /> 
+
+* [http://www.meneame.net/ Menéame] (página inicial, para evitaros el escribirla...[[Image:tongue.gif|tongue.gif]])
+* [http://blog.meneame.net Blog] (blog oficial de Menéame)
+* [http://www.meneame.net/sneak.php Fisgona] (enlace directo al vicio mayor de ''Menéame'')
+** [http://www.meneame.net/sneak.php?hoygan=1 Hoygan] (enlace a la fisgona en Hoygan)
+** [http://www.meneame.net/sneak.php?flip Revés] (enlace a la fisgona al revés)
+** [http://www.meneame.net/losylas.php l@s] (enlace a la fisgona con @ y x)
+* [http://www.meneame.net/shakeit.php Noticias pendientes] (¡venga, a votar!)
+* [http://www.meneame.net/api/url.php?url= Comprobador de enlaces] (añade al final en la barra de direcciones la url que quieres comprobar para ver si ya ha sido meneada , KO quiere decir que no y OK quiere decir que sí ... aún así debes usar también el buscador interno , la misma noticia podría estar meneada desde otra dirección)
+* [http://www.meneame.net/promote.php Candidatos a portada] en ''Menéame''
+* [http://www.meneame.net/topusers.php Lista de usuarios] de ''Menéame''
+* [https://www.meneame.net/queue?meta=_discarded Noticias descartadas] de ''Menéame''
+* [http://www.meneame.net/topcommented.php Noticias más comentadas] de ''Menéame''
+* [https://github.com/gallir/Meneame Detalle de cambios] en ''Menéame''
+== ==
+==Externos==
+''(Enlaces a otros sitios)''<br /> 
+
+* [http://digg.com/ Digg] (Primer sistema de promocion colaborativo de webs)
+* [http://www.pligg.com/ Pligg] (clon en inglés de ''Menéame'')
+* [http://www.jms101.btinternet.co.uk/ Jason's Smiley Collection] (emoticones usados en ''Menéame'')
+* [http://www.poedit.org/ Poedit] (editor de archivos .po utilizado en traducciones)
+* irc.freenode.ne t canal #meneame (IRC de Menéame)
+* Grupo [http://www.flickr.com/groups/meneame_flickr/ Flickr] de meneadores
+* Grupo de [http://www.last.fm/group/Men%C3%A9ame Last.fm] de meneadores
+* [http://oasi.upc.es/%7Edzpm/meneame/gaim-themes-meneame_0.1.orig.tar.gz gaim-themes-men eame] (pack de emoticonos de meneame para Gaim)
+* Repositorio de [http://meneame.damianvila.com/ imágenes y materiales de Menéame], de Damian Vila.
+* Lente para Ubuntu [http://www.atareao.es/ubuntu/unity/meneame-en-ubuntu-con-unity-lens-meneame unity-lens-meneame] por [http://www.atareao.es/el-atareao/estoy-aqui Atareao].
+* Cumpleaños de los usuarios de menéame: [http://goo.gl/Bm7UG]
+* Libro recopilatorio de los mejores comentarios: [http://ellibro.wikispaces.com/]
+* Blog sobre curiosidades y anécdotas de los usuarios de menéame: [http://meneantes.wordpress.com/]
+* Versión para móvil creada por un usuario con motivo del 12º aniversario de la web: [https://play.google.com/store/apps/details?id=com.miguelescribano.meneame&hl=es PlayStore]
+</div>
