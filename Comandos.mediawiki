@@ -1,0 +1,50 @@
+<div id="content_view" class="wiki" style="display: block"> Lista de comandos que se pueden ejecutar en la Fisgona<br />
+----
+<br /> 
+
+* '''<nowiki>!help</nowiki>''' : Muestra este URI de ayuda del wiki.
+* '''!rae''' palabra: Busca la palabra en buscon.rae.es
+* '''<span style="font-size: 13px; line-height: 1.5">!stats1</span>'''<span style="font-size: 13px; line-height: 1.5"> : Estadísticas generales.</span>
+* '''!stats2''' : Estadísticas últimas 24 horas.
+* '''!stats3''' : Estadísticas última hora.
+* '''!statsu''' [usuario] : Estadísticas del usuario, si no se especifica, del actual.
+* '''!wiki''' : Muestra la URI del wiki.
+* '''!promote''' : Muestra la URI del promote.
+* '''!jefa''' : Carga la fisgona en modo consola.
+* '''!fisgona''' : Carga la fisgona.
+* '''!cabal''' : Muestra una frase del cabal.
+* '''!hoygan''' : Invita a visitar la versión en hoygan de la fisgona.
+* '''!webstats''': Muestra los enlaces para ver las estadísticas públicas de acceso web.
+* '''!top:''' Muestra las dos noticias en pendientes con karma más alto. No se ponen más por limitaciones de 255 caracteres de la tabla (temporal en memoria) del mysql.
+* '''!dariaunojo''': Muestra una frase aleatoria del estilo ''Daría un ojo por saber cuánto es de leyenda y cuanto de verdad en $algo. '''En serio.'''''.
+* '''!time''': Muestra la hora en la fisgona, en formato ''12-09-2006 10:25:11 UTC''.
+* '''!ignore [usuario]''': Sin argumentos muestra la lista de usuarios ignorados. Si se especifica un argumento agrega ese usuario a la lista de ignorados.
+* '''[usuario] + tab''': Autocompleta el nick del usuario si ha estado recientemente en la fisgona.
+* '''!values''': Información sobre valores de karma y límites.
+* '''!load''': Muestra la carga en servidores.
+<br /> '''Otros'''<br /> 
+
+* '''/me''': remplaza por el nombre del usuario.
+* '''*palabra'''* : pone la palabra en '''negrita'''.
+* '''_palabra_''' : pone la palabra en ''cursiva''.
+* '''-palabra-''' : tacha la palabra.
+<br /> '''Propuestas'''<br /> 
+
+* '''<nowiki>!ignore</nowiki>''' : ignorar los mensajes de fisgones; para que fuera efectivo con varios usuarios a una misma vez, se podrían separar sus nombres mediante comas. Ej.: !ignore gallir, lebe.el, carme (HECHO).
+* '''!pause''' / '''!play''' : pause y play en la fisgona (LF).
+* '''!top_loquesea''' : top_users, o top de noticias, o cualquiera de los tops.
+* '''!faq''' : mostrar URI del faq.
+* '''!user''' : mostrar el [http://meneame.net/user.php?login=user] <-- esta no seria tan util.
+** <nowiki>!user no funcionaría, chocaría con los otros comandos (!faq buscaría al usuario faq). Por lo tanto, habría que buscar otro carácter, ":" o "?" por ejemplo.</nowiki>
+* '''!bug''' : [[Bugs|http://meneame.wikispaces.com/Bugs]].
+* Autocompletar nick ej.: ga + [tab] = ''gallir'' (HECHO).
+* Al apretar la flecha hacia arriba recupere la ultima frase/comando que has escrito.
+* '''!cerveza [nick]''': invitar a cerveza a nick.
+* colorear tu nick cuando alguien lo escriba (HECHO).
+* Que suene un Cuac! cuando alguien te nombre xD
+* Que parpadee ininterrumpidamente el elefante cuando te nombren y se guarde en una caché pequeña por usuario en su perfil, donde ver que le han dicho a uno, por si ha desaparecido hace poco de la fisgona la frase.
+* '''!avatar''' : Muestra una frase predefinida con un mensaje de ayuda indicando como se suben los avatares a meneame.
+* '''>fisgona''' y '''!fisgona''' : Que poniendo ">" te lleve a la versión de la Fisgona correspondiente (fisgona, jefa, hoygan, cabal, como hace hoy en día al poner "!jefa") y poniendo "!" te salga un mensaje invitando a ir a esa página (como hace el "!hoygan" o el "!promote"). De esa forma se distingue el comando "!" (print) de ">" (ir a).
+* El comando '''!top''' podría incluir el "Current MIN karma" del ''promote''.
+* '''!NIGGA''': Muestra una frase aleatoria del tipo ''NIGGA STOLE MY $algo''.
+</div>
