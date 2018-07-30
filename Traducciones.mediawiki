@@ -1,0 +1,168 @@
+<div id="content_view" class="wiki" style="display: block"> Aquí van los ficheros .po y las traducciones del Menéame<br />  (see this page [[Translations|in English]])<br />
+----
+
+* Ultima versión del fichero po original en castellano: [https://github.com/gallir/Meneame/blob/master/branches/version5/www/translations/messages.po messages.po] - versión 5
+<br /> 
+{| class="wiki_table"
+| '''Idioma'''<br />
+| '''Versión'''<br />
+| '''Estado'''<br />
+| '''Traducción'''<br />
+| '''Revisión'''<br />
+| '''Publicación'''<br />
+| '''Fichero'''<br />
+| '''Enlace'''<br />
+|-
+| alemán (''deutsch'')<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|-
+| árabe (العربية)<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|-
+| català / sineuer<br />
+| 0.3<br />
+| ''definitiva''<br />
+| <span class="membersnap">- [http://www.wikispaces.com/user/view/benjami [File:http://www.wikispaces.com/user/pic/benjami-lg.jpg benjami]] [http://www.wikispaces.com/user/view/benjami benjami]</span> (08/MAR/2006)<br />
+| <br />
+| <br />
+|
+[http://blog.bitassa.cat/arxiu/2006/03/08/420/ blog]<br />
+|
+[http://blog.bitassa.cat/arxiu/2006/03/08/420/ blog]<br />
+|-
+| Esperanto (''esperanto'')<br />
+| 0.3<br />
+| ''for revision''<br />
+| <span class="membersnap">- [http://www.wikispaces.com/user/view/LaPingvino [File:http://www.wikispaces.com/user/pic/LaPingvino-lg.jpg LaPingvino]] [http://www.wikispaces.com/user/view/LaPingvino LaPingvino]</span> (26/JAN/2009)<br />
+| r2<br />
+| <br />
+|
+[[file/view/meneame-eo.po/55866778/meneame-eo.po|file]]<br />
+| <br />
+|-
+| gallego (''galego'')<br />
+| 0.1<br />
+| ''para revisar''<br />
+| <span class="membersnap">- [http://www.wikispaces.com/user/view/chuza [File:http://www.wikispaces.com/user/pic/chuza-lg.jpg chuza]] [http://www.wikispaces.com/user/view/chuza chuza]</span> (27/MAR/2006)<br />
+| <br />
+| <br />
+|
+[http://meneame.wikispaces.com/space/showimage/meneame-ga.po fichero]<br />
+|
+[http://chuza.org/ Chuza!]<br />
+|-
+| hebreo (עברית)<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|-
+| inglés (''english'')<br />
+| 2.778<br />
+| ''para revisar''<br />
+| <span class="membersnap">- [http://www.wikispaces.com/user/view/Hass [File:http://www.wikispaces.com/user/pic/Hass-lg.jpg Hass]] [http://www.wikispaces.com/user/view/Hass Hass]</span> (30/JUN/2007)<br />
+| <br />
+| <br />
+|
+[http://meneame.wikispaces.com/space/showimage/meneame-en.po fichero]<br />
+| <br />
+|-
+| inglés (''english'')<br />
+| 4<br />
+| ''para revisar''<br />
+| (Jimmy Sailo)<br />  (09/JUN/2011)<br />
+| <br />
+| <br />
+|
+[http://meneame.wikispaces.com/file/detail/messages.po fichero]<br />
+| <br />
+|-
+| italiano (''italiano'')<br />
+| 0.2<br />
+| ''para revisar''<br />
+| <span class="membersnap">- [http://www.wikispaces.com/user/view/marrajo [File:http://www.wikispaces.com/user/pic/marrajo-lg.jpg marrajo]] [http://www.wikispaces.com/user/view/marrajo marrajo]</span> (27/MAR/2006)<br />
+| <br />
+| <br />
+|
+[http://meneame.wikispaces.com/space/showimage/meneame-it.po fichero]<br />
+| <br />
+|-
+| japonés (日本語)<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|-
+| Polaco (Polski)<br />
+| 1.1<br />
+| ''para revisar''<br />
+| <span class="membersnap">- [http://www.wikispaces.com/user/view/radek [File:http://www.wikispaces.com/user/pic/radek-lg.jpg radek]] [http://www.wikispaces.com/user/view/radek radek]</span> (08/JUL/2006)<br />
+| <span class="membersnap">- [http://www.wikispaces.com/user/view/JarFil [File:http://www.wikispaces.com/user/pic/JarFil-lg.jpg JarFil]] [http://www.wikispaces.com/user/view/JarFil JarFil]</span> (26/JUN/2007)<br />
+| <br />
+|
+[http://meneando.net/var/meneame-pl_0.2.po fichero]<br />
+|-
+| portugués (''português'')<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|-
+| vasco (''euskara'')<br />
+| 0.1<br />
+| ''para revisar''<br />
+| <span class="membersnap">- [http://www.wikispaces.com/user/view/chatnoir [File:http://www.wikispaces.com/user/pic/chatnoir-lg.jpg chatnoir]] [http://www.wikispaces.com/user/view/chatnoir chatnoir]</span> (21/JUL/08)<br />
+| <br />
+| <br />
+|
+[http://meneame.wikispaces.com/space/showimage/meneame-eu.po fichero]<br />
+| <br />
+|}
+ El fichero .po (que se obtienen con el [http://es.wikipedia.org/wiki/Gettext gettext]) se pueden traducir utilizando el [http://www.poedit.net Poedit] o [http://freshmeat.net/projects/kbabel/ KBabel].<br /> <br /> 
+===Como colaborar con las traducciones:===
+
+# Mirar la discusión de la página. Si nadie ha solicitado la traducción dejar un mensaje allí indicando que se va a comenzar a traducir.
+# Agregar el estado ''en proceso'' y el nombre de usuario y fecha en que se comienza a traducir en el campo '''Traducción'''.
+# Una vez terminada la traducción agregar el estado ''para revisar'', actualizar la fecha y poner la versión* del fichero. Subir el fichero (desde la sección "'''Manage Space'''") y colocar el enlace en el campo '''Fichero'''. Si se desea moderar la traducción para ese idioma, colocar el enlace en lugar del fichero.
+<br />  Los mismos pasos deben seguirse para la revisión y publicación de la versión final, teniendo en cuenta que '''la misma persona no puede realizar más de un paso''', para reducir el número de errores. Idealmente, la traducción debe ser vista por una persona que hable el idioma de forma nativa antes de ser publicada.<br /> <br /> '''Pasada más de una semana sin progreso, se liberará la traducción''', para que pueda ser tomada por otra persona.<br /> <br /> '''Posibles estados''': ''en proceso'' | ''en revisión'' | ''definitiva''<br />
+----
+==Versiones==
+<br />  La versión del fichero de idiomas, siempre y cuando esté terminado, tiene el mismo número de versión que el Menéame (en este momento en versión 1.X). Los decimales indican el número de correcciones y revisiones que tiene el fichero. Así, un fichero definitivo compatible con la versión 1.X de Menéame con 53 correcciones y/o revisiones será el 1.53. Si la versión de Menéame cambia y las cadenas de texto se mantienen sin cambios, la versión del fichero de lenguaje cambiará automáticamente, volviendo a cero los decimales, para reflejar la compatibilidad con la versión de Menéame, es decir que un fichero versión 1.54 pasaría a ser versión 2.0 automáticamente al salir una nueva versión de Menéame.<br />  Si quedan dudas sobre la forma de numerar las versiones, se puede utilizar la discusión de la página.<br />
+----
+==Instrucciones cortas para probar que la traducción funciona==
+
+# Aseguraos que vuestro servidor tiene configurado los locales que váis a probar en /etc/locale.gen (en una Debian se hace con dpkg-reconfigure locales). Por ejemplo si váis a probar el inglés mirad que existe un alias en_US, por ejemplo.
+# Para tener las cosas separadas, copiad el fichero origina meneame.po que está en libs/languages al directorio lib/languages/en (en el caso de inglés).
+# Traducid allí, basta con agregar la cadena traducida a la línea msgstr.
+# Ejecutad el comando: msgfmt -o meneame.mo meneame.po
+# Moved el fichero meneame.mo al un subdirectorio libs/languages/en/LC_MESSAGES.
+# Agregad las siguientes líneas al config.php (la configuración global) a al nombre_dominio-local.php (configuración local, tiene mayor precedencia que el global).
+putenv ('LANGUAGE=en_US');<br />  setlocale(LC_MESSAGES, 'en_US');<br />  bindtextdomain ('meneame', mnminclude.'/languages');<br />  textdomain('meneame');<br /> <br />  Con eso ya deberíais ver los mensajes en el idioma traducido. Si no es así verificad:<br /> 
+
+* que el servidor tenga el alias y los locales correctos
+* que el PHP esté compilado con el GNU gettext (en Debian sí lo está)
+* que estén los alias en /etc/locale.gen y que el fichero meneame.mo esté el subdirectorio LC_MESSAGES de libs/languages/en.
+<br /> 
+==Instrucciones adicionales para que funcione la traducción==
+ Dado que muchos de los ''msgid'' del archivo ''meneame.po'' están escrito con acentos, la función de hash del comando ''msgfmt'' parece no manejarlos bien, y eso implica que el archivo ''meneamo.mo'' generado no traduzca los ''msgid'' que contienen acentos. Para solucionar este problema, se puede desactivar la función de hash de la forma siguiente:<br /> <br />  msgfmt --no-hash --output-file=meneame.mo meneame.po<br /> <br />  Desactivar la función de hash implica perder en velocidad de traducción, pero por lo menos traduce....<br /> <br />  Si la traducción de meneame se hace a otro idioma que contiene acentos en los ''msgstr'' del archivo ''meneame.po'' (por ejemplo el francés), puede occurir que los acentos de los ''msgstr'' no se traduzcan y que se visualize un ? en su lugar. Una forma de solucionar esto es agregar en el archivo de configuración la función [http://es.php.net/manual/en/ref.gettext.php#50320 bind_text_domain_codeset]:<br /> <br />  putenv ('LANGUAGE=fr_FR');<br />  setlocale(LC_MESSAGES, 'fr_FR');<br />  bindtextdomain ('meneame', mnminclude.'/languages');<br /> '''bind_textdomain_codeset ('meneame', 'UTF-8');'''<br />  textdomain('meneame'); </div>
