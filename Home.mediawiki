@@ -1,0 +1,8 @@
+<div id="content_view" class="wiki" style="display: block">
+=¡Bienvenidos al wiki de Menéame!=
+ (see this page [[Home-en|in English]])<br /> <br />  En estas páginas '''pueden encontrar un sitio para reportar bugs, dejar sugerencias, hacer guías de usuario, preguntas frecuentes (FAQs) dejar enlaces a clones o recursos útiles para Menéame, etc.'''<br /> <br />  Es un sitio comunitario, cualquier usuario puede editar las páginas de bugs, sugerencias, quedades etc.<br />  Otras páginas, sin embargo, han tenido que protegerse debido al vandalismo.<br />  Por favor, respeten el trabajo de los demás.<br /> <br />  Antes de comenzar a editar, asegúrense de leer las [[Reglas|Reglas de uso]]. Gracias.<br />
+----
+<br /> 
+==Novedades==
+<br />  Para novedades del código fuente visitar [https://github.com/gallir/Meneame enlace]<br />  Para novedades específicas del sitio visitar el [http://blog.meneame.net/ blog]<br /> <br /> 
+</div>
