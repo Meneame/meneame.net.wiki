@@ -1,0 +1,2784 @@
+<div id="content_view" class="wiki" style="display: block"> Listado de clones de Menéame, ordenados alfabéticamente. O eso intentamos...<br />  (see this page [[Clones-en|in English]])<br /> <br /> <u>'''ACLARACIÓN DEL SIGNIFICADO DE CADA COLUMNA DE LA TABLA'''</u><br />  1. Estado Actual = '''A''' (Abandonado) '''F''' (Funcionando) '''O''' (Offline) '''N''' (No es código menéame)<br />  2. Temática<br />  3. ¿Utiliza el código fuente de Pligg o de Menéame? '''M''' (Menéame) '''P''' (Pligg) '''S''' (Superglu)<br />  4. Idioma = ES (Español) EU (Euskera) CA (Catalán) IN (Inglés) GA (Gallego) IT (Italiano) PO (Portugués) AS (Asturiano) AL (Alemán) HU (Húngaro) JA (Japonés) FR (Francés) HE (Hebreo) AR (Árabe)<br />  5. País = ES (España) EU (Estados Unidos) AR (Argentina) LA (Latinoamérica) ME (México) AL (Alemania) JA (Japón) FR (Francia) PE (Perú)<br />  6. ¿Menciona a Menéame o Pligg en el Pié de Página o en las FAQ?<br />  7. ¿Está su código fuente disponible para descargar?<br />  8. ¿Cumple la licencia Affero de Menéame?<br />  9. ¿Muestra publicidad?<br />  10. Cantidad estimada de votos que reciben las noticias (cálculo a ojo mirando las últimas noticias)<br />  11. Cantidad estimada de comentarios que reciben las noticias (cálculo a ojo mirando hasta la página 5)<br />  12. Cantidad total de usuarios (mirando la lista de Top Users)<br />  13. Cambios hechos al diseño<br />  14. Cantidad total de noticias publicadas (cantidad de noticias x cantidad de páginas)<br /> <br /> <br /> 
+{| class="wiki_table"
+| <br />
+| Sitio Web<br />
+| 1<br />
+| 2<br />
+| 3<br />
+| 4<br />
+| 5<br />
+| 6<br />
+| 7<br />
+| 8<br />
+| 9<br />
+| 10<br />
+| 11<br />
+| 12<br />
+| 13<br />
+| 14<br />
+| style="text-align: left" | Conclusión?------------------------------------------------------<br />
+|-
+| 1<br />
+|
+[http://www.acelerame.com/ acelerame.com]<br />
+| A<br />
+| motores<br />
+| M<br />
+| ES<br />
+| <br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| si<br />
+| 10<br />
+| 0<br />
+| 300<br />
+| <span style="color: #ff0000">no</span><br />
+| 10<br />
+| style="text-align: left" | abandonado al comenzar<br />
+|-
+| 2<br />
+|
+[http://ajaxigg.flash-free.org/ ajaxigg.flash-free.org]<br />
+| ---<br />
+| ajax<br />
+| P<br />
+| ES<br />
+| <br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| si<br />
+| 8<br />
+| 0<br />
+| 200<br />
+| color<br />
+| 584<br />
+| style="text-align: left" | en uso<br />
+|-
+| 3<br />
+|
+[http://artnews.allpaintings.org/ allpaintings.org]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 4<br />
+|
+[http://aprendeme.org/ aprendeme.org]<br />
+| N<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 5<br />
+|
+[http://www.aragoneame.com/ aragoneame.com]<br />
+| ---<br />
+| Aragón<br />
+| P<br />
+| ES<br />
+| ES<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 5<br />
+| 0<br />
+| 375<br />
+| muchos<br />
+| 4500<br />
+| style="text-align: left" | ---<br />
+|-
+| 6<br />
+|
+[http://www.atalhovirtual.com/ atalhovirtual.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 7<br />
+|
+[http://www.aupatu.com/ aupatu.com]<br />
+| ---<br />
+| vascos<br />
+| P<br />
+| ES EU<br />
+| ES<br />
+| si<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| 10<br />
+| 0<br />
+| 450<br />
+| muchos<br />
+| 9000<br />
+| style="text-align: left" | diseño propio bastante movimiento<br />
+|-
+| 8<br />
+|
+[http://www.autobombo.es/ autobombo.es]<br />
+| A<br />
+| autobombo<br />
+| P<br />
+| ES<br />
+| ES<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 20<br />
+| 0<br />
+| 300<br />
+| <span style="color: #ff0000">no</span><br />
+| 60<br />
+| style="text-align: left" | algo abandonado sin theme propio<br />
+|-
+| 9<br />
+|
+[http://www.bancoviajes.com/ bancoviajes.com]<br />
+| N<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 10<br />
+|
+[http://www.bangleando.noticia.es/ bangleando.noticia.es]<br />
+| A<br />
+| general<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 5<br />
+| 0<br />
+| 250<br />
+| color<br />
+| 140<br />
+| style="text-align: left" | abandonado theme vieja de pligg<br />
+|-
+| 11<br />
+|
+[http://www.berguedeja.net/ berguedeja.net]<br />
+| A<br />
+| Berguedá<br />
+| M<br />
+| CA<br />
+| ES<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 3<br />
+| 0<br />
+| 75<br />
+| color<br />
+| 500<br />
+| style="text-align: left" | sin usuarios theme viejo de pligg<br />
+|-
+| 12<br />
+|
+[http://www.binarylaw.com/ binarylaw.com]<br />
+| A<br />
+| legal<br />
+| P<br />
+| IN<br />
+| <br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 0<br />
+| 0<br />
+| 1800<br />
+| <span style="color: #ff0000">no</span><br />
+| 0<br />
+| style="text-align: left" | abandonado antes de empezar<br />
+|-
+| 13<br />
+|
+[http://www.blogreporter.biz/ blogreporter.biz]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 14<br />
+|
+[http://www.bringr.com/ bringr.com]<br />
+| A<br />
+| mujeres<br />
+| P<br />
+| IN<br />
+| <br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 50<br />
+| 0<br />
+| 22000<br />
+| color<br />
+| 300<br />
+| style="text-align: left" | abandonado antes de empezar con spam<br />
+|-
+| 15<br />
+|
+[http://www.business-planet.net/ business-planet.net]<br />
+| A<br />
+| negocios<br />
+| P<br />
+| IN<br />
+| EU<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 1<br />
+| 0<br />
+| 70000<br />
+| pocos<br />
+| 37000<br />
+| style="text-align: left" | abandonado con spam<br />
+|-
+| 16<br />
+|
+[http://www.buzzflash.net/ buzzflash.net]<br />
+| ---<br />
+| politica<br />
+| M<br />
+| IN<br />
+| EU<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 15<br />
+| 5<br />
+| 20000<br />
+| muchos<br />
+| 31000<br />
+| style="text-align: left" | parece en uso, pero con spam<br />
+|-
+| 17<br />
+|
+[http://www.canaldeportes.net/ canaldeportes.net]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | sólo parece publicidad<br />
+|-
+| 18<br />
+|
+[http://www.canalfutbol.net/ canalfutbol.net]<br />
+| ---<br />
+| fútbol<br />
+| P<br />
+| ES<br />
+| <br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 4<br />
+| 0<br />
+| 500<br />
+| color<br />
+| 1700<br />
+| style="text-align: left" | en uso theme vieja de pligg<br />
+|-
+| 19<br />
+|
+[http://celularion.com/ celularion.com]<br />
+| ---<br />
+| móvil<br />
+| M<br />
+| ES<br />
+| <br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 50<br />
+| 0<br />
+| 600<br />
+| color<br />
+| 11000<br />
+| style="text-align: left" | en uso theme vieja de meneame<br />
+|-
+| 20<br />
+|
+[http://chido.blogsmexico.com/ blogsmexico.com]<br />
+| ---<br />
+| general<br />
+| M<br />
+| ES<br />
+| ME<br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 10<br />
+| 0<br />
+| 2000<br />
+| pocos<br />
+| 3000<br />
+| style="text-align: left" | poco uso, linda theme<br />
+|-
+| 21<br />
+|
+[http://chiflame.net/ chiflame.net]<br />
+| A<br />
+| noticias<br />
+| M<br />
+| ES<br />
+| <br />
+| si<br />
+| si<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| 10<br />
+| 0<br />
+| 1000<br />
+| color<br />
+| 2500<br />
+| style="text-align: left" | abandonado noticias cerradas en portada<br />
+|-
+| 22<br />
+|
+[http://www.chuza.org/ chuza.org]<br />
+| ---<br />
+| general<br />
+| M<br />
+| GA<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 50<br />
+| 15<br />
+| 5000<br />
+| muchos<br />
+| 30000<br />
+| style="text-align: left" | en uso, buen diseño<br />
+|-
+| 23<br />
+|
+[http://chuenga.net/ chuenga.net]<br />
+| ---<br />
+| general<br />
+| M<br />
+| ES<br />
+| LA<br />
+| si<br />
+| si<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| 20<br />
+| 10<br />
+| 1000<br />
+| pocos<br />
+| 3500<br />
+| style="text-align: left" | no funciona actualmente<br />
+|-
+| 24<br />
+|
+[http://www.claqueta.net/ claqueta.net].<br />
+| ---<br />
+| cine<br />
+| P<br />
+| ES<br />
+| ES<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 3<br />
+| 0<br />
+| 4000<br />
+| muchos<br />
+| 4000<br />
+| style="text-align: left" | pligg con theme modificado<br />
+|-
+| 25<br />
+|
+[http://cociname.com/ cociname.com]<br />
+| F<br />
+| Cocina<br />
+| M<br />
+| ES<br />
+| ES<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| pocos<br />
+| <br />
+| <br />
+|-
+| 26<br />
+|
+[http://www.colivia.de/ colivia.de]<br />
+| ---<br />
+| noticias<br />
+| P<br />
+| AL<br />
+| AL<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 5<br />
+| 0<br />
+| 10<br />
+| muchos<br />
+| 1500<br />
+| style="text-align: left" | pligg con theme modificado<br />
+|-
+| 27<br />
+|
+[http://contenidoextra.es/ contenidoextra.es]<br />
+| F<br />
+| videojuegos<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| no<br />
+| --<br />
+| --<br />
+| --<br />
+| colores<br />
+| --<br />
+| recién iniciado.<br />
+|-
+| 27<br />
+|
+[http://copada.net/ copada.net]<br />
+| A<br />
+| general<br />
+| M<br />
+| ES<br />
+| AR<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| 5<br />
+| 0<br />
+| 1500<br />
+| muchos<br />
+| 300<br />
+| style="text-align: left" | abandonado theme modificada<br />
+|-
+| 28<br />
+|
+[http://cuelgame.net/ cuelgame.net]<br />
+| F<br />
+| Enlaces P2P<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|-
+| 29<br />
+|
+[http://www.damehiphop.com/ damehiphop.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 30<br />
+|
+[http://www.dealigg.com/ dealigg.com]<br />
+| ---<br />
+| descuentos<br />
+| P<br />
+| IN<br />
+| EU<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 10<br />
+| 0<br />
+| <br />
+| muchos<br />
+| 800<br />
+| style="text-align: left" | pligg con theme modificado, temática original<br />
+|-
+| 31<br />
+|
+[http://www.dechiste.com/ dechiste.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 32<br />
+|
+[http://www.deome.com/ deome.com]<br />
+| ---<br />
+| general<br />
+| P<br />
+| IN<br />
+| EU<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 1<br />
+| 0<br />
+| 15000<br />
+| muchos<br />
+| 15000<br />
+| style="text-align: left" | o tiene mucho spam o se dedica a eso<br />
+|-
+| 33<br />
+|
+[http://www.deportesenlared.es/ Deportes en la red]<br />
+| A<br />
+| Deportes<br />
+| P<br />
+| ES<br />
+| ES<br />
+| si<br />
+| no<br />
+| no<br />
+| si<br />
+| 3<br />
+| 1<br />
+| 5<br />
+| pocos<br />
+| 50<br />
+| No funciona<br />
+|-
+| 34<br />
+|
+[http://www.designfloat.com/ designfloat.com]<br />
+| ---<br />
+| diseño web<br />
+| P<br />
+| IN<br />
+| EU<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| 15<br />
+| 0<br />
+| <br />
+| muchos<br />
+| 2000<br />
+| style="text-align: left" | <br />
+|-
+| 35<br />
+|
+[http://www.dfiar.com/ dfiar.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 36<br />
+|
+[http://www.diggar.se/ diggar.se]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 37<br />
+|
+[http://www.diggita.it/ diggita.it]<br />
+| A<br />
+| general<br />
+| P<br />
+| IT<br />
+| IT<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 5<br />
+| 0<br />
+| <br />
+| <span style="color: #ff0000">no</span><br />
+| 70<br />
+| style="text-align: left" | abandonado pligg versión vieja<br />
+|-
+| 38<br />
+|
+[http://www.digbuzz.com/ digbuzz.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 39<br />
+|
+[http://divoblogger.com/ divoblogger.com]<br />
+| F<br />
+| Blogs<br />
+| M<br />
+| ES<br />
+| MX<br />
+| <span style="color: #000000">si</span><br />
+| si<br />
+| si<br />
+| no<br />
+| 9<br />
+| 3<br />
+| 1500<br />
+| muchos<br />
+| <br />
+| Posee una comunidad que la respalda.<br />
+|-
+| 40<br />
+|
+[http://www.djsessions.info/ djsessions.info]<br />
+| A<br />
+| música djs<br />
+| P<br />
+| ES<br />
+| <br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 100<br />
+| 0<br />
+| <br />
+| color<br />
+| 50<br />
+| style="text-align: left" | abandonado pligg versión vieja<br />
+|-
+| 41<br />
+|
+[http://www.docencia.es/ docencia.es]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 42<br />
+|
+[http://www.documenea.com/ documenea.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 43<br />
+|
+[http://www.domelhor.net/ domelhor.net]<br />
+| ---<br />
+| general<br />
+| M<br />
+| PO<br />
+| <br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 15<br />
+| 0<br />
+| <br />
+| color<br />
+| 23000<br />
+| style="text-align: left" | en uso<br />
+|-
+| 44<br />
+|
+[http://www.efectotequila.com/ efectotequila.com]<br />
+| ---<br />
+| general<br />
+| M<br />
+| ES<br />
+| ME<br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 5<br />
+| 3<br />
+| <br />
+| muchos<br />
+| 5000<br />
+| style="text-align: left" | en uso por una pequeña comunidad<br />
+|-
+| 45<br />
+|
+[http://www.enchilame.com/ enchilame.com]<br />
+| A<br />
+| general<br />
+| M<br />
+| ES<br />
+| ME<br />
+| si<br />
+| si<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| 10<br />
+| 1<br />
+| <br />
+| pocos<br />
+| 22000<br />
+| style="text-align: left" | poco movimiento casi abandonado<br />
+|-
+| 46<br />
+|
+[http://www.entiendelo.com/ entiendelo.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 47<br />
+|
+[http://esbilla.net/ esbilla.net]<br />
+| A<br />
+| general<br />
+| P<br />
+| AS<br />
+| <br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| 20<br />
+| 0<br />
+| <br />
+| <span style="color: #ff0000">no</span><br />
+| 2500<br />
+| style="text-align: left" | casi abandonado sin cambios en theme<br />
+|-
+| 48<br />
+|
+[http://farandoo.com/ farandoo.com]<br />
+| A<br />
+| espectáculo<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 60<br />
+| 0<br />
+| <br />
+| color<br />
+| 13000<br />
+| style="text-align: left" | abandonado<br />
+|-
+| 49<br />
+|
+[http://www.feedthebull.com/ feedthebull.com]<br />
+| N<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 50<br />
+|
+[http://www.floreame.net/ floreame.net]<br />
+| ---<br />
+| general<br />
+| M<br />
+| ES<br />
+| PE<br />
+| si<br />
+| si<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| 10<br />
+| 0<br />
+| <br />
+| color<br />
+| 6000<br />
+| style="text-align: left" | en uso por una pequeña comunidad<br />
+|-
+| 51<br />
+|
+[http://www.foroabierto.com/ foroabierto.com]<br />
+| A<br />
+| general<br />
+| M<br />
+| ES<br />
+| <br />
+| si<br />
+| si<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| 5<br />
+| 1<br />
+| <br />
+| color<br />
+| 45<br />
+| style="text-align: left" | parece abandonado<br />
+|-
+| 52<br />
+|
+[http://www.fotografiame.net/ fotografiame.net]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 53<br />
+|
+[http://www.fritterware.com/ fritterware.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 54<br />
+|
+[http://www.getgui.com/ getgui.com]<br />
+| N<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 55<br />
+|
+[http://guiate.org/ guiate.org]<br />
+| A<br />
+| tutoriales<br />
+| P<br />
+| ES<br />
+| <br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| 5<br />
+| 0<br />
+| <br />
+| muchos<br />
+| 20<br />
+| style="text-align: left" | abandonado<br />
+|-
+| 56<br />
+|
+[http://www.hazmereir.net/ hazmereir.net]<br />
+| ---<br />
+| humor<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 20<br />
+| 0<br />
+| <br />
+| color<br />
+| 1000<br />
+| style="text-align: left" | <br />
+|-
+| 57<br />
+|
+[http://www.hipootecas.com/ hipootecas.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 58<br />
+|
+[http://www.historiador.net/ historiador.net]<br />
+| A<br />
+| historia<br />
+| M<br />
+| ES<br />
+| ES<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 5<br />
+| 0<br />
+| <br />
+| pocos<br />
+| 1700<br />
+| style="text-align: left" | linda theme parece abandonado<br />
+|-
+| 59<br />
+|
+[http://www.homomojo.com/ homomojo.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 60<br />
+|
+[http://www.hoygan.com.es/ hoygan.com.es]<br />
+| ---<br />
+| humor<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 10<br />
+| 5<br />
+| <br />
+| color<br />
+| 400<br />
+| style="text-align: left" | <br />
+|-
+| 61<br />
+|
+[http://www.hoygan.info/ hoygan.info]<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 62<br />
+|
+[http://www.ihardware.es/ ihardware.es]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 63<br />
+|
+[http://www.internetmedia.hu/ internetmedia.hu]<br />
+| ---<br />
+| general<br />
+| P<br />
+| HU<br />
+| <br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| <br />
+| 0<br />
+| <br />
+| pocos<br />
+| 1000<br />
+| style="text-align: left" | <br />
+|-
+| 64<br />
+|
+[http://www.joomla.com.es/ joomla.com.es]<br />
+| A<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 65<br />
+|
+[http://joneame.net/ joneame.net]<br />
+| ---<br />
+| general<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| 15<br />
+| 5<br />
+| <br />
+| muchos<br />
+| 6000<br />
+| style="text-align: left" | chorradas que no tienen cabida en menéame<br />
+|-
+| 66<br />
+|
+[http://www.kablogs.com/ kablogs.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 67<br />
+|
+[http://kamasutra.es/ kamasutra.es]<br />
+| ---<br />
+| porno<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 5<br />
+| 0<br />
+| <br />
+| color<br />
+| 12000<br />
+| style="text-align: left" | en uso<br />
+|-
+| 68<br />
+|
+[http://www.klaku.net/ klaku.net]<br />
+| N<br />
+| esperanto<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 69<br />
+|
+[http://noticias.kesar.org/ noticias.kesar.org]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 70<br />
+|
+[http://www.konciertos.com/ konciertos.com]<br />
+| A<br />
+| conciertos<br />
+| P<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 71<br />
+|
+[http://www.latafanera.cat/ latafanera.cat]<br />
+| ---<br />
+| general<br />
+| M<br />
+| CA<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| 15<br />
+| 4<br />
+| <br />
+| muchos<br />
+| 12000<br />
+| style="text-align: left" | tiene movimiento lindo theme<br />
+|-
+| 72<br />
+|
+[http://www.leetelo.com/ leetelo.com]<br />
+| A<br />
+| libros<br />
+| P<br />
+| ES<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 73<br />
+|
+[http://www.liens2sexe.com/ liens2sexe.com]<br />
+| N<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 74<br />
+|
+[http://www.linkk.com.br/ linkk.com.br]<br />
+| ---<br />
+| general<br />
+| P<br />
+| PO<br />
+| <br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 20<br />
+| 0<br />
+| <br />
+| color<br />
+| 9000<br />
+| style="text-align: left" | lindo theme de pligg mínimas modificaciones<br />
+|-
+| 75<br />
+|
+[http://ludiko.com/ ludiko.com]<br />
+| A<br />
+| videojuegos<br />
+| M<br />
+| ES<br />
+| <br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 45<br />
+| 0<br />
+| <br />
+| color<br />
+| 5500<br />
+| style="text-align: left" | abandonado noticias cerradas en portada<br />
+|-
+| 76<br />
+|
+[http://madridsur.noticia.es/ madridsur.noticia.es]<br />
+| A<br />
+| madrid<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| 2<br />
+| 0<br />
+| <br />
+| color<br />
+| 300<br />
+| style="text-align: left" | abandonado noticias cerradas en portada<br />
+|-
+| 77<br />
+|
+[http://www.marcianos.com/ marcianos.com]<br />
+| N<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 78<br />
+|
+[http://www.marchate.com/ marchate.com]<br />
+| A<br />
+| viajes<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 5<br />
+| 0<br />
+| <br />
+| color<br />
+| 8<br />
+| style="text-align: left" | abandonado desde el principio<br />
+|-
+| 79<br />
+|
+[http://www.marktd.com/ marktd.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 80<br />
+|
+[http://www.medical-articles.net/ medical-articles.net]<br />
+| ---<br />
+| medicina<br />
+| P<br />
+| IN<br />
+| EU<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| 1<br />
+| 0<br />
+| <br />
+| pocos<br />
+| 2300<br />
+| style="text-align: left" | mínimo movimiento<br />
+|-
+| 81<br />
+|
+[http://www.medigg.com/ medigg.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 82<br />
+|
+[http://www.memeza.com/ memeza.com]<br />
+| N<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 83<br />
+|
+[http://meneame.rauru-block.org/ rauru-block.org]<br />
+| A<br />
+| tecnología<br />
+| M<br />
+| JA<br />
+| JA<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| 5<br />
+| 0<br />
+| <br />
+| <span style="color: #ff0000">no</span><br />
+| 50<br />
+| style="text-align: left" | abandonado con spam<br />
+|-
+| 84<br />
+|
+[http://meneamela.camaleonas.com/ camaleonas.com]<br />
+| A<br />
+| porno<br />
+| M<br />
+| ES<br />
+| <br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 1<br />
+| 0<br />
+| <br />
+| <span style="color: #ff0000">no</span><br />
+| 8<br />
+| style="text-align: left" | abandonado<br />
+|-
+| 85<br />
+|
+[http://www.mootion.com/ mootion.com]<br />
+| ---<br />
+| videos<br />
+| P<br />
+| ES<br />
+| <br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 5<br />
+| 1<br />
+| <br />
+| color<br />
+| 600<br />
+| style="text-align: left" | muy poco movimiento<br />
+|-
+| 86<br />
+|
+[http://www.movilizame.com/ movilizame.com]<br />
+| A<br />
+| móviles<br />
+| M<br />
+| ES<br />
+| <br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 5<br />
+| 0<br />
+| <br />
+| pocos<br />
+| 1500<br />
+| style="text-align: left" | abandonado noticias cerradas en portada<br />
+|-
+| 87<br />
+|
+[http://www.mp3rama.com/ mp3rama.com]<br />
+| A<br />
+| música<br />
+| P<br />
+| IN<br />
+| <br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 1<br />
+| 0<br />
+| <br />
+| pocos<br />
+| 7000<br />
+| style="text-align: left" | abandonado con spam<br />
+|-
+| 88<br />
+|
+[http://www.mumor.com.ar/ mumor.com.ar]<br />
+| A<br />
+| humor<br />
+| M<br />
+| ES<br />
+| AR<br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 5<br />
+| 0<br />
+| <br />
+| muchos<br />
+| 800<br />
+| style="text-align: left" | abandonado<br />
+|-
+| 89<br />
+|
+[http://www.negociame.com/ negociame.com]<br />
+| ---<br />
+| negocios<br />
+| P<br />
+| ES<br />
+| <br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| 10<br />
+| 0<br />
+| <br />
+| muchos<br />
+| 11000<br />
+| style="text-align: left" | theme muy cambiado muy profesional<br />
+|-
+| 90<br />
+|
+[http://www.newskicks.com/ newskicks.com]<br />
+| N<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 91<br />
+|
+[http://www.newstube.de/ newstube.de]<br />
+| ---<br />
+| noticias<br />
+| P<br />
+| AL<br />
+| AL<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 5<br />
+| 0<br />
+| <br />
+| color<br />
+| 8000<br />
+| style="text-align: left" | <br />
+|-
+| 92<br />
+|
+[http://www.noticiasdejuegos.net/ noticiasdejuegos.net]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 93<br />
+|
+[http://nyusu.noticia.es/ nyusu.noticia.es]<br />
+| A<br />
+| frikis manga<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 7<br />
+| 0<br />
+| <br />
+| color<br />
+| 300<br />
+| style="text-align: left" | abandonado recientemente con spam<br />
+|-
+| 94<br />
+|
+[http://www.oferteame.com/ oferteame.com]<br />
+| F<br />
+| ofertas<br />
+| P<br />
+| ES<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 3<br />
+| 2<br />
+| <br />
+| muchos<br />
+| 200<br />
+| empezando a emerger<br />
+|-
+| 95<br />
+|
+[http://www.oidobarra.com/ oidobarra.com]<br />
+| A<br />
+| general<br />
+| P<br />
+| ES<br />
+| <br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 10<br />
+| 0<br />
+| <br />
+| muchos<br />
+| 300<br />
+| style="text-align: left" | abandonado con spam<br />
+|-
+| 96<br />
+|
+[http://www.ouvidizer.com/ ouvidizer.com]<br />
+| A<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 97<br />
+|
+[http://www.pimpmefamous.com/ pimpmefamous.com]<br />
+| N<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 98<br />
+|
+[http://www.pixelgroovy.com/ pixelgroovy.com]<br />
+| A<br />
+| tutoriales<br />
+| P<br />
+| IN<br />
+| EU<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 50<br />
+| 2<br />
+| <br />
+| muchos<br />
+| 400<br />
+| style="text-align: left" | abandonado con spam<br />
+|-
+| 99<br />
+|
+[http://pixelame.net/ pixelame.net]<br />
+| A<br />
+| videojuegos<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| 10<br />
+| 0<br />
+| <br />
+| color<br />
+| 300<br />
+| style="text-align: left" | abandonado noticias cerradas en portada<br />
+|-
+| 100<br />
+|
+[http://www.planet-tonga.com/ planet-tonga.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 101<br />
+|
+[http://planetalibro.com.ar/ planetalibro.com.ar]<br />
+| N<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 102<br />
+|
+[http://www.politicalstuff.com/ politicalstuff.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 103<br />
+|
+[http://www.programame.net/ programame.net]<br />
+| A<br />
+| programación<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 15<br />
+| 0<br />
+| <br />
+| muchos<br />
+| 280<br />
+| style="text-align: left" | abandonado noticias cerradas en portada<br />
+|-
+| 104<br />
+|
+[http://www.promotingblogs.com/ promotingblogs.com]<br />
+| A<br />
+| general<br />
+| M<br />
+| IN<br />
+| <br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 10<br />
+| 0<br />
+| <br />
+| <span style="color: #ff0000">no</span><br />
+| 2000<br />
+| style="text-align: left" | abandonado noticias cerradas en portada<br />
+|-
+| 105<br />
+|
+[http://www.psiquealo.com/ psiquealo.com]<br />
+| ---<br />
+| autoayuda<br />
+| P<br />
+| ES<br />
+| ME<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| 50<br />
+| 4<br />
+| <br />
+| muchos<br />
+| 9000<br />
+| style="text-align: left" | No funciona...<br />
+|-
+| 106<br />
+|
+[http://www.quejarseesgratis.com/ quejarseesgratis.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 107<br />
+|
+[http://www.radarcristiano.com/ radarcristiano.com]<br />
+| A<br />
+| religión<br />
+| M<br />
+| ES<br />
+| <br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 5<br />
+| 0<br />
+| <br />
+| color<br />
+| 30<br />
+| style="text-align: left" | abandonado desde el principio<br />
+|-
+| 108<br />
+|
+[http://www.rankear.com/ rankear.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 109<br />
+|
+[http://www.romanding.ch/ romanding.ch]<br />
+| N<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 110<br />
+|
+[http://www.rubyedge.com/ rubyedge.com]<br />
+| A<br />
+| rubyonrails<br />
+| P<br />
+| IN<br />
+| EU<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| 2<br />
+| 0<br />
+| <br />
+| color<br />
+| 50<br />
+| style="text-align: left" | abandonado desde el principio<br />
+|-
+| 111<br />
+|
+[http://www.sacapuntos.com/ sacapuntos.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 112<br />
+|
+[http://www.shaveh.co.il/ shaveh.co.il]<br />
+| ---<br />
+| general<br />
+| P<br />
+| HE<br />
+| <br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 10<br />
+| 0<br />
+| <br />
+| muchos<br />
+| 12000<br />
+| style="text-align: left" | <br />
+|-
+| 113<br />
+|
+[http://www.slackmosphere.com/ slackmosphere.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 114<br />
+|
+[http://www.sopadeblogs.com/ sopadeblogs.com]<br />
+| A<br />
+| blogs<br />
+| M<br />
+| ES<br />
+| <br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 10<br />
+| 0<br />
+| <br />
+| muchos<br />
+| 20<br />
+| style="text-align: left" | abandonado desde el principio<br />
+|-
+| 115<br />
+|
+[http://ww.soyspam.es/ soyspam.es]<br />
+| A<br />
+| blogs<br />
+| P<br />
+| ES<br />
+| ES<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| 15<br />
+| 0<br />
+| <br />
+| pocos<br />
+| 30<br />
+| style="text-align: left" | abandonado desde el principio<br />
+|-
+| 116<br />
+|
+[http://www.sportmaniacos.com/ sportmaniacos.com]<br />
+| A<br />
+| deportes<br />
+| M<br />
+| ES<br />
+| <br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 50<br />
+| 0<br />
+| <br />
+| color<br />
+| 22000<br />
+| style="text-align: left" | abandonado noticias cerradas en portada<br />
+|-
+| 117<br />
+|
+[http://www.tangueame.com/ tangueame.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 118<br />
+|
+[http://www.tapemoi.com/ tapemoi.com]<br />
+| ---<br />
+| general<br />
+| M<br />
+| FR<br />
+| FR<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 7<br />
+| 0<br />
+| <br />
+| color<br />
+| 13000<br />
+| style="text-align: left" | poco uso<br />
+|-
+| 119<br />
+|
+[http://www.teknear.com/ teknear.com]<br />
+| ---<br />
+| tecnología<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 25<br />
+| 0<br />
+| <br />
+| color<br />
+| 73000<br />
+| style="text-align: left" | en uso<br />
+|-
+| 120<br />
+|
+[http://news.thetrc.net/ news.thetrc.net]<br />
+| A<br />
+| no sé<br />
+| P<br />
+| IN<br />
+| EU<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 10<br />
+| 1<br />
+| <br />
+| pocos<br />
+| 50<br />
+| style="text-align: left" | theme pligg 6 sin modificar<br />
+|-
+| 121<br />
+|
+[http://todoperlas.com/ todoperlas.com]<br />
+| A<br />
+| joyería<br />
+| P<br />
+| ES<br />
+| <br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 10<br />
+| 0<br />
+| <br />
+| pocos<br />
+| 250<br />
+| style="text-align: left" | abandonado theme pligg sin modificar<br />
+|-
+| 122<br />
+|
+[http://www.topbargains.com.au/ topbargains.com.au]<br />
+| ---<br />
+| ofertas<br />
+| P<br />
+| IN<br />
+| EU<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 5<br />
+| 1<br />
+| <br />
+| muchos<br />
+| 7000<br />
+| style="text-align: left" | en uso theme pligg modificado<br />
+|-
+| 123<br />
+|
+[http://tun.tuniti.com/ tun.tuniti.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 124<br />
+|
+[http://turistiko.com/ turistiko.com]<br />
+| A<br />
+| turismo<br />
+| M<br />
+| ES<br />
+| <br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 75<br />
+| 0<br />
+| <br />
+| color<br />
+| 2500<br />
+| style="text-align: left" | abandonado<br />
+|-
+| 125<br />
+|
+[http://www.universotv.org/ universotv.org]<br />
+| N<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 126<br />
+|
+[http://www.upnews.es/ upnews.es]<br />
+| F<br />
+| general<br />
+| P<br />
+| ES<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 18<br />
+| 1<br />
+| 25000<br />
+| muchos<br />
+| 105000<br />
+| bastante movimiento. tema original funcional<br />
+|-
+| 127<br />
+|
+[http://www.viajame.net/ viajame.net]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 128<br />
+|
+[http://ww.videosift.com/ videosift.com]<br />
+| ---<br />
+| videos<br />
+| P<br />
+| IN<br />
+| EU<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 15<br />
+| 10<br />
+| <br />
+| muchos<br />
+| 400<br />
+| style="text-align: left" | niega estar basado en pligg<br />
+|-
+| 129<br />
+|
+[http://votame.benemeritos.es/ votame.benemeritos.es]<br />
+| F<br />
+| Policial<br />
+| M<br />
+| ES<br />
+| ES<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| color<br />
+| <br />
+| <br />
+|-
+| 130<br />
+|
+[http://vuelame.noticia.es/ vuelame.noticia.es]<br />
+| A<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 131<br />
+|
+[http://www.wapher.com/ wapher.com]<br />
+| ---<br />
+| general<br />
+| P<br />
+| AR<br />
+| <br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 2<br />
+| 0<br />
+| <br />
+| pocos<br />
+| 18000<br />
+| style="text-align: left" | no nombra a pligg o meneame<br />
+|-
+| 132<br />
+|
+[http://www.webeame.net/ webeame.net]<br />
+| A<br />
+| general<br />
+| S<br />
+| ES<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 50<br />
+| 0<br />
+| <br />
+| muchos<br />
+| 600<br />
+| style="text-align: left" | superglu clon de meneame parecido a digg<br />
+|-
+| 133<br />
+|
+[http://www.wobblog.com/ wobblog.com]<br />
+| O<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 134<br />
+|
+[http://www.yolavi.com/ yolavi.com]<br />
+| A<br />
+| videos<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 2<br />
+| 0<br />
+| <br />
+| color<br />
+| 60<br />
+| style="text-align: left" | <br />
+|-
+| 135<br />
+|
+[http://www.zabaldu.com/ zabaldu.com]<br />
+| A<br />
+| general<br />
+| M<br />
+| EU<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| 20<br />
+| 2<br />
+| <br />
+| color<br />
+| 5000<br />
+| style="text-align: left" | abandonado noticias cerradas en portada<br />
+|-
+| 136<br />
+|
+[http://www.zeropaid.com/ zeropaid.com]<br />
+| N<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 137<br />
+|
+[http://ziczac.it/ ziczac.it]<br />
+| N<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| ---<br />
+| style="text-align: left" | ---<br />
+|-
+| 138<br />
+|
+[http://zonautos.com/ zonautos.com]<br />
+| A<br />
+| autos<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| <span style="color: #ff0000">no</span><br />
+| <span style="color: #ff0000">no</span><br />
+| si<br />
+| 15<br />
+| 0<br />
+| <br />
+| color<br />
+| 400<br />
+| style="text-align: left" | abandonado desde junio<br />
+|-
+| 139<br />
+|
+[http://tuxeamesocial.es/ tuxeamesocial]<br />
+| A<br />
+| GNU/Linux<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| <span style="color: #ff0000">si</span><br />
+| <span style="color: #ff0000">si</span><br />
+| <span style="color: #ff0000">no</span><br />
+| 10<br />
+| 0<br />
+| <br />
+| color<br />
+| 90<br />
+| style="text-align: left" | reapertura<br />
+|-
+| 140<br />
+| <span class="wiki_link_ext">[http://alternativeweb.es/ alternativeweb]</span><br />
+| F<br />
+| <br />
+| M<br />
+| ES<br />
+| ES<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| style="text-align: left" | reciente<br />
+|-
+| 141<br />
+| <span class="wiki_link_ext">[http://casqueame.com/ casqueame]</span><br />
+| F<br />
+| <br />
+| M<br />
+| ES<br />
+| ES<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| style="text-align: left" | reciente<br />
+|-
+| 142<br />
+|
+[http://www.menealeon.com/ menealeon.com]<br />
+| F<br />
+| general<br />
+| P<br />
+| ES<br />
+| ES<br />
+| si<br />
+| no<br />
+| si<br />
+| si<br />
+| 10<br />
+| 5<br />
+| ---<br />
+| color<br />
+| <br />
+| reciente<br />
+|-
+| 143<br />
+|
+[http://topmevideos.com/ topmevideos.com]<br />
+| F<br />
+| Vídeos<br />
+| M<br />
+| ES<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 5<br />
+| 1<br />
+| <br />
+| muchos<br />
+| <br />
+| reciente<br />
+|-
+| 144<br />
+|
+[http://www.rememos.com/ Rememos]<br />
+| F<br />
+| General<br />
+| P<br />
+| ES<br />
+| ES<br />
+| si<br />
+| si<br />
+| si<br />
+| si<br />
+| 3<br />
+| 0<br />
+| --<br />
+| color<br />
+| 1100<br />
+| reciente<br />
+|}
+<br /> <br /> <br /> '''ACLARACIÓN DEL SIGNIFICADO DE CADA COLUMNA DE LA TABLA'''<br />  1. Estado Actual = '''A''' (Abandonado) '''F''' (Funcionando) '''O''' (Offline) '''N''' (No es código menéame)<br />  2. Temática<br />  3. ¿Utiliza el código fuente de Pligg o de Menéame? '''M''' (Menéame) '''P''' (Pligg) '''S''' (Superglu)<br />  4. Idioma = ES (Español) EU (Euskera) CA (Catalán) IN (Inglés) GA (Gallego) IT (Italiano) PO (Portugués) AS (Asturiano) AL (Alemán) HU (Húngaro) JA (Japonés) FR (Francés) HE (Hebreo) AR (Árabe)<br />  5. País = ES (España) EU (Estados Unidos) AR (Argentina) LA (Latinoamérica) ME (México) AL (Alemania) JA (Japón) FR (Francia) PE (Perú)<br />  6. ¿Menciona a Menéame o Pligg en el Pié de Página o en las FAQ?<br />  7. ¿Está su código fuente disponible para descargar?<br />  8. ¿Cumple la licencia Affero de Menéame?<br />  9. ¿Muestra publicidad?<br />  10. Cantidad estimada de votos que reciben las noticias (cálculo a ojo mirando las últimas noticias)<br />  11. Cantidad estimada de comentarios que reciben las noticias (cálculo a ojo mirando hasta la página 5)<br />  12. Cantidad total de usuarios (mirando la lista de Top Users)<br />  13. Cambios hechos al diseño<br />  14. Cantidad total de noticias publicadas (cantidad de noticias x cantidad de páginas)<br /> <br /> [File:http://img402.imageshack.us/img402/5294/estado.png external image estado.png][File:http://img94.imageshack.us/img94/9554/codigoi.png external image codigoi.png][File:http://img260.imageshack.us/img260/7038/affero.png external image affero.png][File:http://img97.imageshack.us/img97/579/votoscomentarios.png external image votoscomentarios.png]<br /> <br /> 
+==Forks==
+
+# [http://phptranslator.sourceforge.net/] (gestor de traducciones -español) '''Un proyecto super interesante'''
+# [http://pligg.com/ http://www.pligg.com] (el primer fork, sólo unos días después de la presentación de menéame)
+==Supuestos==
+
+# [http://www.chooseournews.com/] (general -inglés)
+=== ===
+===Cómo puedes ayudarnos===
+ Para mejorar la lista puedes mantenerla al día agregando sitios, quitando los que ya no existan o actualizando los datos sobre la licencia o la mención a Menéame.net. Para buscar sitios nuevos haz una búsqueda en [http://www.google.com/ Google] con "[http://www.google.com/search?hl=en&q=shakeit.php shakeit.php]". La lista es alfabética por dominio. Gracias </div>
