@@ -1,0 +1,32 @@
+<div id="content_view" class="wiki" style="display: block"><span style="color: #ff8400">'''Menéame'''</span> es algo más que un agregador de noticias. Es una comunidad en movimiento, una red de usuarios que se extiende por todo el mapa terráqueo. Gracias a esto, sus tentáculos se extienden hasta el Mundo Real™, permitiendo que se generen una gran cantidad de actividades que no implican necesariamente votar, enviar y comentar.<div id="toc">
+=Table of Contents=
+<div style="margin-left: 3em">[[#x--Quedadas:|Quedadas:]]</div><div style="margin-left: 3em">[[#x--Podcasts:|Podcasts:]]</div><div style="margin-left: 3em">[[#x--Buaaacacharros:|Buaaacacharros:]]</div><div style="margin-left: 3em">[[#x--Mejoras de los usuarios:|Mejoras de los usuarios:]]</div><div style="margin-left: 3em">[[#x--Estadísticas:|Estadísticas:]]</div><div style="margin-left: 3em">[[#x--Actividades adicionales:|Actividades adicionales:]]</div></div><br /> <br /> <br /> 
+==='''[[Quedadas]]''':===
+<br />  Uno de los eventos más habituales y que más suele gustar a esta comunidad es la organización de quedadas en distintas partes del planeta. Las reglas son simples: se propone un sitio, una fecha y los usuarios se apuntan utilizando su nick en Menéame. Existe un registro de las [[quedadas anteriores|quedadas previas]] para que no permanezcan en el olvido y que en el que usualmente se enlazan las fotografías que se han tomado en ellas.<br /> <br /> 
+===[[Podcast|Podcasts]]:===
+<br />  Un [http://es.wikipedia.org/wiki/Podcasting podcast] es una emisión multimedia (generalmente de audio) que se distribuye por internet, permitiendo que los usuarios se lo descarguen y lo escuchen cuando deseen o simplemente lo escuchen o vean en un blog o web. Podría interpretarse como un pequeño programa de radio creado por cualquier persona o grupo de personas en el que se habla de un tema concreto, o no ;)<br /> <br />  Con motivo de la [http://podcastfera.com/maraton/ III Maratón PodcastBlog], Menéame tuvo la ocasión de estrenarse en este tema. (ver [http://meneame.wikispaces.com/podcast])<br /> <br /> 
+==='''[http://buaaacacharros.wordpress.com/ Buaaacacharros]''':===
+<br />  Debido a la proliferación de cierto tipo de quejas en los comentarios de Menéame, algunos usuarios crearon una serie de buaaambulancias y otros cacharros para eliminar la tensión y darle un toque divertido a las respuestas, así como para servir de recordatorio sobre la infructuosidad de las protestas irracionales. No tienen mala intención :)<br /> <br /> 
+===<u>'''Mejoras de los usuarios''':</u>===
+<br />  Aquí encontraremos colaboraciones desinteresadas de usuarios que ponen a su disposición su esfuerzo y su contribución a la comunidad meneante.<br /> <br /> 
+
+* [[Better-notame]]: script de greasemonkey para poder ver las citas a notas anteriores sin necesidad de dar al enlace.
+* [[Script de anidamiento]]: para anidar los comentarios en las noticias de Menéame.
+* Menéame en Comic Sans MS [http://userscripts.org/scripts/show/57304] (gracias a [http://meneame.net/notame/HeavyBoy/233304])
+* Extensión de Chrome para Menéame: [https://chrome.google.com/webstore/detail/jpanaedljkfhijcjdjicghlngebabope Menéame+] [https://twitter.com/JSayol Autor]
+* Meneame ocultar blanqueados: [http://dsmatilla.com/script-de-ayuda-para-meneame-net.html Script para Greasemonkey] Oculta (del todo) los comentarios y las notas blanqueados. El ignore pasa a ser ignore de verdad.[https://twitter.com/dsmatilla Autor]
+* <span style="background-color: #fff1e2; color: #202020; font-family: &#39;Helvetica Neue&#39;,Helvetica,Arial,sans-serif; font-size: small"> script de </span><span style="color: #c85000; font-family: &#39;Helvetica Neue&#39;,Helvetica,Arial,sans-serif; font-size: small; vertical-align: baseline">[https://www.meneame.net/backend/get_post_url?id=gandalf_el_blanco;1412284332 @gandalf_el_blanco]</span><span style="background-color: #fff1e2; color: #202020; font-family: &#39;Helvetica Neue&#39;,Helvetica,Arial,sans-serif; font-size: small"> para leer el notame desde la consola: [https://github.com/gandalfelblanco/console-notame script]</span><br /> <br /> 
+<br /> 
+===[http://estadisticas.blogsome.com/ Estadísticas:]===
+<br /> [http://www.meneame.net/user/Mezvan/ Mezvan] ha ido haciendo recopilación de estadísticas en diversos aniversarios de la página:<br /> 
+
+* En el [http://estadisticas.blogsome.com/2006/12/ primer aniversario]
+* Cuando cumplimos [http://estadisticas.blogsome.com/2007/12/ dos años]
+* A los [http://estadisticas.blogsome.com/2010/12/07/meneame-cinco-anos-de-vida/ cinco años]
+<br /> 
+===<u>'''Actividades adicionales''':</u>===
+<br /> 
+
+* '''Concurso de relatos cortos''': gracias a la iniciativa de un [http://meneame.net/notame/Accorn/137315 meneante] se ha puesto en marcha este pequeño concurso, cuyas bases podéis consultar [http://relatosmeneame.wordpress.com/2009/04/07/concurso-de-relatos-cortos-meneame/ aquí]. Los relatos serán publicados en [http://relatosmeneame.wordpress.com].
+* '''Libro de comentarios''': este es un proyecto que tiene como objetivo reunir los comentarios que más hayan llamado la atención, bien por su calidad, por su toque humorístico o por cualquier razón por la que valga la pena recordarlos. Se puede participar pasivamente mediante votos o activamente, con aportaciones que ''engrosen'' su contenido. Podéis visitarlo en [http://ellibro.wikispaces.com].
+</div>
