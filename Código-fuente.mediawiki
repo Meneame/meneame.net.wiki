@@ -1,0 +1,42 @@
+<div id="content_view" class="wiki" style="display: block"> Ficheros y enlaces al código fuente de Menéame<br />  (see this page [[Source code|in English]])<br />
+----
+<div id="toc">
+=Table of Contents=
+<div style="margin-left: 2em">[[#x-Código fuente|Código fuente]]</div><div style="margin-left: 2em">[[#x-Desarrollo|Desarrollo]]</div><div style="margin-left: 2em">[[#x-Knowledge base|Knowledge base]]</div></div>
+==Código fuente==
+ En estos enlaces podréis encontrar la última versión del código fuente.<br /> 
+
+* [https://github.com/gallir/Meneame Descarga código fuente.] bajo [http://www.affero.org/oagpl.html Affero GPL]
+<br /> ''Recordamos la obligación por parte de la licencia de publicar en el sitio tanto la misma licencia como el código fuente con sus modificaciones.''<br /> <br />
+----
+==Desarrollo==
+<br />  Aquí se pueden pedir cambios en el desarrollo del código o hacer sugerencias sobre el código<br /> <br /> <br /> 
+
+* La opción de poder enviar mensajes privados a un Usuario, mediante su perfil.<br />  Su uso podría ser, para alertarlo después de enviar notas que no vayan con la meneaetiqueta, sin tener que recurrir a los comentarios o a la fisgona.
+* Crear un crontab.in.example en la raíz del árbol de ficheros de meneame, con las entradas necesarias para dar de alta un meneame. <span class="membersnap">- [http://www.wikispaces.com/user/view/eurodev [File:http://www.wikispaces.com/user/pic/eurodev-lg.jpg eurodev]] [http://www.wikispaces.com/user/view/eurodev eurodev] <small>Mar 27, 2006</small></span> [patch enviado]
+* Interfaz de gestión web de categorías <span class="membersnap">- [http://www.wikispaces.com/user/view/eurodev [File:http://www.wikispaces.com/user/pic/eurodev-lg.jpg eurodev]] [http://www.wikispaces.com/user/view/eurodev eurodev] <small>Mar 29, 2006</small></span> [patch enviado]
+* Posibilidad de habilitar/deshabilitar el permiso de comentarios en el sitio <span class="membersnap">- [http://www.wikispaces.com/user/view/eurodev [File:http://www.wikispaces.com/user/pic/eurodev-lg.jpg eurodev]] [http://www.wikispaces.com/user/view/eurodev eurodev] <small>Mar 29, 2006</small></span> [patch enviado]
+* Agregador de feeds automático (una cron task actuará periódicamente obnteniendo los enlaces nuevos aparecidos en los feeds configurados para el meneame, e introduciéndolos en la bdd) <span class="membersnap">- [http://www.wikispaces.com/user/view/eurodev [File:http://www.wikispaces.com/user/pic/eurodev-lg.jpg eurodev]] [http://www.wikispaces.com/user/view/eurodev eurodev] <small>Mar 29, 2006</small></span> [patch en desarrollo]
+* Añadir un assert al listado de categorías de forma que si no hay ninguna categoría en la tabla del idioma instalado, aparezca un "_todas" y no devuelva un error de ejecución. <span class="membersnap">- [http://www.wikispaces.com/user/view/eurodev [File:http://www.wikispaces.com/user/pic/eurodev-lg.jpg eurodev]] [http://www.wikispaces.com/user/view/eurodev eurodev] <small>Mar 27, 2006</small></span>
+* Dar user_level 'god' al primer usuario que se da de alta en meneame (a la 'drupal way'). El primer usuario en darse de alta en el sitio siempre será el administrador, con lo que no habrá que modificar la bdd para darle permisos manualmente tras la instalación. <span class="membersnap">- [http://www.wikispaces.com/user/view/eurodev [File:http://www.wikispaces.com/user/pic/eurodev-lg.jpg eurodev]] [http://www.wikispaces.com/user/view/eurodev eurodev] <small>Mar 27, 2006</small></span>
+* Modificación del campo From, actualmente meneame.net, por el nombre del host origen en los mails enviados y añadir variable con la dirección de la cuenta origen en el config.php o configuración local. Modificación del pie de página del mail enviado que actualmente dice: El equipo de menéame.
+* En una instalación fresca no hay categorías y arroja un error en la página principal, justo en el apartado de categorías. Se tendría que comprobar si existen categorías antes de hacer el foreach (línea 343 de /libs/html1.php). Este error también aparece cuando se envía una noticia.(submit.php línea 200) y además no permite enviar la noticia por que no existe categoría.
+* API para acceder a la portada, secciones y cola; un interfaz ncurses a meneame que se actualizara en tiempo real triunfaria bastante.
+* Crear una carpeta en alguna parte donde colocar archivos con Themes para los Menéames que se vayan instalando por ahí. Si no puedo reducir a la competencia -mete goles bonitos pero pocos- entonces multiplico a los míos hasta ahogarlos por goleada -meto muchos goles, hasta con la mano-."<span class="membersnap">- [http://www.wikispaces.com/user/view/Tron [File:http://www.wikispaces.com/user/pic/Tron-lg.jpg Tron]] [http://www.wikispaces.com/user/view/Tron Tron] <small>Apr 25, 2006</small></span>"
+<br />
+----
+==Knowledge base==
+<br /> 
+
+* Se guarda un log (registro), de la gente que ha editado una nota?.
+* Queria hacer una consulta: Han tenido problemas com "ezSQL" y la cantidad de conexiones a MySQL. Uso esa misma librería (pero la ultimas versión) que meneame y me ocurre que al tener 45 usuarios on-line me da errores de perdida de conexión o problemas de conexion (usr/pass/localhost). En meneamen tienen este tipo de problemas.? Como lo han subsanado?, gracias Nicolas (perdón si este no es el espacio para este tipo de preguntas.)
+** Mira la configuración del MySQL. Seguramente allí está el problema, o que tienes demasiados procesos. Quita las conexiones persitentes si continúa (está pregunta será borrada en pocos días).
+* my sever is not accept file_getcontents() function. can somebody help me to change link.php (for alternative thise function) ? Please!
+** You can either compile your own PHP, or use an alternative code. A cURL one is used in [http://docencia.es docencia.es], which you can try.
+* ¿Cuánto tiempo se guardan las conversaciones de la Fisgona?
+** Se guardan en una tabla temporal en memoria los últimos 10 minutos de la conversación o las 1000 primeras líneas, lo que llegue primero. Más allá de eso se borra todo el contenido. Ningún contenido queda registrado en el disco duro.
+* Como se cuando hay un cambio al codigo y lo debo bajar denuevo?
+** Para novedades del código fuente [https://github.com/gallir/Meneame visitar]
+* ¿Hay que meter un archivo .htaccess para que los enlaces funcionen del tipo story/noticia-del-dia en vez de story.php?id=342? Tengo el mod_rewrite activado en apache. Pero no encuentro cómo hacer funcionar esta modalidad. Lo configuro en config.php $globals['base_story_url'] = 'story'; y los enlaces aparecen correctos pero al hacer click dice que no encuentra la página.
+** Si, los comentarios no me funcionan despues de subir el ultimo cvs. Ha cambiado el .htaccess?
+</div>
