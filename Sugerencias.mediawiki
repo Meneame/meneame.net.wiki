@@ -1,0 +1,660 @@
+<div id="content_view" class="wiki" style="display: block"> Dejen todas sus sugerencias para cambios o mejoras en Menéame aquí, firmando las sugerencias (ver al pie).<br />  Antes de poner una sugerencia o de revertir la página mirar el historial y la discusión de la página.<br />  Muchas gracias.<br />  (see this page [[Suggestions|in English ]])<br /> <div id="toc">
+=Table of Contents=
+<div style="margin-left: 2em">[[#x-Por favor escribir a partir de esta línea:|Por favor escribir a partir de esta línea:]]</div><div style="margin-left: 2em">[[#x-Links rotos en la wiki (recopilación)|Links rotos en la wiki (recopilación)]]</div><div style="margin-left: 4em">[[#x-Links rotos en la wiki (recopilación)--Aplicaciones externas que emplean la clave API. ("http://mi-blog. com/migue.." blog desaparecido)|Aplicaciones externas que emplean la clave API. ("http://mi-blog. com/migue.." blog desaparecido)]]</div><div style="margin-left: 2em">[[#x-Agrupar los comentarios críticos con las noticias u otros usuarios en una pestaña|Agrupar los comentarios críticos con las noticias u otros usuarios en una pestaña]]</div><div style="margin-left: 2em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.|Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-propongo nuevo indice de ayuda:|propongo nuevo indice de ayuda: ]]</div><div style="margin-left: 3em">[[#toc6| ]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-http://meneame.wikispaces.com/Meneatiqueta + Comportamiento en menéame|http://meneame.wikispaces.com/Meneatiqueta + Comportamiento en menéame]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Votar|Votar]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Guía para el uso de emoticones traerlo aqui|Guía para el uso de emoticones traerlo aqui]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-punto dos http://meneame.wikispaces.com/Ayuda o renombrarlo como "enviando noticias /meneando "|punto dos http://meneame.wikispaces.com/Ayuda o renombrarlo como "enviando noticias /meneando "]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Empezar a enviar noticias: menear.|Empezar a enviar noticias: menear. ]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-¿Qué es la fisgona?|¿Qué es la fisgona?]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Como insertar un avatar en el perfil.|Como insertar un avatar en el perfil.]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Como poner las etiquetas|Como poner las etiquetas]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-¿Qué es eso de la entropía?|¿Qué es eso de la entropía?]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Bookmarklets|Bookmarklets]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Motores de búsqueda para Mozilla Firefox|Motores de búsqueda para Mozilla Firefox]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Botón para Google Toolbar 4 (solo Internet Explorer)|Botón para Google Toolbar 4 (solo Internet Explorer)]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-FeedFlare|FeedFlare]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Clave API (API-Key)|Clave API (API-Key)]]</div><div style="margin-left: 2em">[[#x-Nótame intuitivo en portada|Nótame intuitivo en portada]]</div><div style="margin-left: 2em">[[#x-Portada Internacional|Portada Internacional]]</div><div style="margin-left: 1em">[[#toc23| ]]</div><div style="margin-left: 1em">[[#toc24| ]]</div><div style="margin-left: 1em">[[#Ya Implementadas|Ya Implementadas]]</div></div>
+----
+==Por favor escribir a partir de esta línea:==
+
+----
+
+----
+==Links rotos en la wiki (recopilación)==
+'''AYUDA'''[http://meneame.wikispaces.com/Ayuda]<br /> 
+
+* Motores de búsqueda para Mozilla Firefox (hay dos muerto, ambos muertos)
+* Clave API (API-Key) (ultimo link muerto: [http://agusti.textdriven.com/mnm/nota.html])
+====Aplicaciones externas que emplean la clave API. ("<span class="wiki_link_ext">[http://mi-blog]. com/migue.." blog desaparecido)</span>====
+
+* el link a "Notas desde Bash" el site está en "park domain"
+* Leviatham.es/notame (la página no existe)
+* Otro link de jplopez (park domain)
+* el link a blackshell, Error 404
+* Publicidad Adsense propia de los usuarios en el Menéame : ambos links no sirven
+'''CLONES'''[http://meneame.wikispaces.com/Clones] (lo reviso en otro momento)<br /> '''C. FUENTE'''[http://meneame.wikispaces.com/Codigo+fuente]<br />  En Knowledge base: [http://docencia.es/] no existe<br /> '''COLABORA >''' Table of Contents > PODCAST > Podcast de Meneame ><br /> <span style="color: #ffffff">...................................................</span> ([http://meneame.wikispaces.com/Podcast#Podcast%20de%20Men%C3%A9ame]) <br /> <span style="color: #ffffff">....................................................</span> Error 404 Este y los cuatro links siguientes<br /> 
+
+* <br /> 
+<span style="color: #ff0000">INACABADO SIGO EN OTRO MOMENTO</span><br /> <span class="membersnap">- [http://www.wikispaces.com/user/view/noexisto [File:http://www.wikispaces.com/user/pic/noexisto-lg.jpg noexisto]] [http://www.wikispaces.com/user/view/noexisto noexisto]</span><br /> <br /> 
+==Agrupar los comentarios críticos con las noticias u otros usuarios en una pestaña==
+<br />  Esto es, que la sección donde se muestran los comentarios, añadir una fila con (al menos) dos pestañas, una con comentarios de la noticia y otra/s con los comentarios al redactor / críticas entre usuarios, para que la información realmente importante del contenido, quede reflejada fehacientemente y las típicas y muy a menudo absurdas críticas al enlazador, -que si es mejor esta categoría o esta otra, que si tu comentario de antes es racista/machista/del Atlético de Madrid, etc.- queden ocultas en una pestaña para que tiquismiquis, usuarios del papel de fumar y trolls puedan refocilarse en su paraíso digital sin entorpecer a los que sólo quieren comentar el contenido de la noticia.<br /> <br /> <span class="membersnap">- [http://www.wikispaces.com/user/view/harverto [File:http://www.wikispaces.com/user/pic/harverto-lg.jpg harverto]] [http://www.wikispaces.com/user/view/harverto harverto] <small>Mar 17, 2013</small></span><br />
+----
+<br /> 
+==Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.==
+<br />  Deseaba actualizar la '''ayuda/wiki.''' Es mucha la información contenida y sigue creciendo. Es enorme y fabulosa. Se ha ido parcheando y creciendo a lo largo de muchos años y muchas colaboraciones. Ahora es muy extensa, muy completa, también un poco incomoda quizás de manejo, algunos contenidos antiguos no relevantes, actualizar otros, Objetivos:<br /> 
+
+* mejorar la navegabilidad, Reunificar y actualizar el indice.de '''ayuda''' idem con la wiki
+* actualizar/resaltar los links/informaciones que se usan diariamente en marzo 2012, informaciones técnicas y/o antiguas trasladarlas ( guardarlas pero quitarlas de enmedio, Ejemplo: los usuarios actuales necesitan aclaraciones sobre etiquetas o sobre clones "de usuarios", los clones de meneame son irrelevantes como uso/información útil ) :-P [http://meneame.wikispaces.com/Clones] :palm: )
+* Casi todos conocemos cuales son los links que se solicitan diariamente y cuales son las preguntas del millón de veces. centrarnos en esos puntos.
+
+----
+ Empezando por la ayuda en pagina principal de MNM [http://www.meneame.net/] tenemos en la parte inferior de la pagina<br /> <br />  suscripcionesRSS/'''''ayuda'''''/+meneame/estadisticas/relax/tienda<br /> <br />  en ''ayuda'' tenemos estas solapas y acciones propuestas para cada una.<br /> <br /> 
+
+# [http://www.meneame.net/faq-es.php] actualizar/ampliar contenidos, trasladar a otro lado14,15,16,17,18,19,20,22, 23, 24
+# [http://meneame.wikispaces.com/Ayuda] rellenarla con ''meneaetiqueta'' www.meneame.net/legal.php#contact , y ampliar, trasladar a otro lado ''datospersonales/Bookmarklets/Motores de búsqueda para Mozilla Firefox/Botó Google Toolbar 4/FeedFlare etc'' <span style="color: #ff0000">quizás renombrar (agrupar con FAQ) y hacer dos puntos</span>''<span style="color: #ff0000"> '''1/'''comentando y votando '''2/'''enviando noticias </span>''
+# [http://meneame.wikispaces.com/] r<span style="color: #ff0000">ellenarla con algunas FAQ</span>
+# [http://meneame.wikispaces.com/Bugs] ok
+# [http://www.meneame.net/legal.php#contact] traer aquí todo lo legal/tecnico de FAQ, traer ''datos personales'' de [http://meneame.wikispaces.com/Ayuda] etc
+<br />  con esto se consigue:<br />  - tener a mano, en portada, links con contenido utíl/actualizado que se usan siempre ( ''comenzando....'')<br />  - unificar criterios e informar fácilmente de las ultimas innovaciones/modificaciones<br />  - poner en orden la casa :-)<br />
+----
+===<span style="color: #ff0000">propongo nuevo indice de '''ayuda:''' </span>===
+<br /> <span style="color: #ff0000">inicio/comentando/votando</span><br /> <span style="color: #ff0000">enviando historias</span><br /> <span style="color: #ff0000">wiki + FAQ</span><br /> <span style="color: #ff0000">avisar errores bugs </span><br /> <span style="color: #ff0000">avisar abusos legal/contacto</span><br /> <br /> <span style="color: #800000">si modificáis añadir un color a vuestro texto, por favor</span><br />
+----
+'''punto 1 de la ayuda/portada [http://www.meneame.net/faq-es.php] r'''<span style="color: #ff0000">enombrar este punto como "inicio, comentando, votando"</span><br /> <span style="color: #ff0000">rojo texto nuevo</span>, <span style="color: #808080">gris borrar</span>, <span style="color: #008000">verde mover de sitio</span><br /> <br /> <br /> 
+
+# <br />
+# <span style="color: #008000">''¿Sólo cuenta el número de votos?''<br /> ''No, cuentan también el karma, si es voto anónimo o no, y el número de problemas reportados (similar a votos negativos). [http://blog.meneame.net/2009/05/07/explicacion-simple-del-algoritmo-de-promocion-de-noticias-promote/ El algoritmo es bastante complejo].''</span>
+# <span style="color: #008000">''¿Cómo enviar historias?''<br /> ''Debes [http://www.meneame.net/register.php registrarte] antes, es muy fácil y rápido. Luego seleccionas [http://www.meneame.net/submit.php enviar historia]. En un proceso de tres pasos simples la historia será enviada a la cola de pendientes. Por supuesto, te recomendamos que votes por tu historia, por algo la has puesto :-).''</span>
+# <span style="color: #008000">''¿Qué tipos de historias hay que enviar?''<br /> ''Las que tú desees, pero sigue leyendo. Estarán sujetas a la revisión de los lectores que las votarán, o no. Aún así, el objetivo principal es que se traten de noticias y apuntes de blogs. Lo que '''no debes hacer es spam''', es decir enviar muchos enlaces de unas pocas fuentes. Intenta ser variado. Envía historias que puedan ser interesantes para muchos, intenta pasar un cromo interesante compartir enlaces interesantes . No mires sólo tu ombligo, usa el '''sentido común y un mínimo de espíritu colaborativo y respeto hacia los demás'''. Es muy recomendable leer la [[Meneatiqueta|"Meneatiqueta"]] en el wiki, redactada y mejorada con el aporte de los usuarios.''</span>
+# <span style="color: #008000">''¿Cómo funciona eso de los votos y el karma?''<br /> ''En el wiki En este enlace está [[Karma|perfectamente explicado]].''</span>
+# <span style="color: #008000">''No puedo votar negativo ni/o los comentarios''<br /> ''Hace falta un karma mínimo para votar negativo y otro para cualquier voto a los comentarios. En este enlace xxxxx tienes la info [[Karma|el Wiki]] informamos del karma mínimo del momento --puede variar-- para estos votos.''</span>
+# <span style="color: #008000">''¿Cómo se seleccionan las historias que se publican en la portada?''<br /> ''Lo hace un proceso que se ejecuta cada cinco minutos.''<br /> ''Primero calcula cuál es el karma mínimo que tienen que tener las noticias. Este valor depende de la media del karma de las noticias que fueron promovidas en las últimas dos semanas, más un coeficiente que depende del tiempo transcurrido desde la publicación de la última noticia. Este coeficiente decrece a medida que pasa el tiempo y se hace uno (1) cuando ha pasado una hora. Eso quiere decir que pasada una hora, cuando el coeficiente se hizo uno, cualquier noticia que tenga un karma igual o superior a la media será promovida. Esto tiene dos objetivos, por un lado se persigue que si la calidad es constante se promoverá una media de una noticia por hora, pero las que reciban más votos (se espera que sea incremental) serán publicadas antes.''<br /> ''El karma de cada noticia se calcula multiplicando el número de votos por el karma del autor del voto. Si es anónimo ese voto vale cuatro (4), si es de un usuario registrado el valor es multiplicado por su karma.''<br /> ''Finalmente hay una restricción adicional para evitar abusos de los usuarios registrados: sólo pueden ser promovidas aquellas noticias que al menos tengan N votos. Donde N actualmente es cinco (5).''</span>
+# <span style="color: #008000">''¿Qué es esa pestaña "descartadas" en la página de votación de pendientes?''<br /> ''Cuando una noticia recibe más reportes de "problemas" que votos positivos, es movida a esta cola. Los usuarios pueden seguir votando y si consigue los votos suficientes volverá a la cola de pendientes normal.''</span>
+# <span style="color: #008000">''¿Qué es el nótame?''<br /> ''Una herramienta de comunicación entre los usuarios de menéame y se organiza en pequeños apuntes, como los mini-post de un blog colectivo --de todos los usuarios de nótame-- y a la vez individual. Puedes usarlo para cuestiones relacionadas con menéame o para explicar lo que quieras. Puedes escribir desde el web, mensajería instantánea o el movil. Encontrarás [[Nótame|más detalles en el wiki]].''</span>
+# <span style="color: #008000">''¿Qué es la fisgona?''<br /> ''Muestra lo que sucede en menéame en tiempo real. Si eres usuario registrado también puedes usarla para chatear.''</span>
+# <span style="color: #008000">''¿No es machista, eso de llamarle «fisgona» (o «la jefa»)?''<br /> ''Primero se llamó «el fisgón» (y «¡el jefe!» la pantalla de «la fisgona» para usar en el trabajo). Había mujeres que opinaban que era machista poner siempre nombres genéricos masculinos y les hicimos caso: cambiamos a «la fisgona» y «¡la jefa!». Ahora hay quien piensa que esto también es machista. Si no tiene solución ¿para qué solucionarlo? mover a ALMACEN/curiosidades''</span>
+<br /> <span style="color: #008000">'''yo moveria casi todos estos FAQ a la portada de la wiki''' </span>[http://meneame.wikispaces.com/]<span style="color: #008000">''', justo debajo de "proximas kedadas" y/ o repartirlos con el nuevo texto'''</span><br /> <br /> 
+=== ===
+===<span style="color: #ff0000">[http://meneame.wikispaces.com/Meneatiqueta] + Comportamiento en menéame</span>===
+<br /> <span style="color: #ff0000">''Qué es menéame?''</span><br /> <br /> <span style="color: #ff0000">''Es una web que permite enviar una noticia/informacion que será revisada por todos y será promovida con votos positivos, o penalizada . Cuando un usuario envía una noticia ésta queda en la [http://www.meneame.net/shakeit.php cola de pendientes] hasta que reúne los votos suficientes para ser promovida a la portada/página principal.Todas las noticias pueden ser comentadas, y a su vez todos los comentarios son revisados y promovidos por votos positivos , o penalizados. .'' </span><br /> <span style="color: #ff0000">''Dispone dos zonas de charla para la comunidad, notame y fisgona.'' </span><br /> ''<span style="color: #ff0000">Se acumulan puntos positivos por buenos envíos y buenos comentarios . Se pierden puntos con malos envíos y malos comentarios. Se llama karma personal. </span>''<br /> <br /> '''<span style="color: #ff0000">Bienvenido al mundo del karma. </span>'''<br /> <span style="color: #ff0000">Ya estas logueado, has subido información a tu perfil, y un buen avatar. '''Antes de traer noticias, haz vida social en la web.''' Empieza a explorar los diversos apartados y sus posibilidades:</span><br /> 
+
+* <span style="color: #ff0000">portada </span>
+* <span style="color: #ff0000">pendientes</span>
+* <span style="color: #ff0000">notame</span>
+* <span style="color: #ff0000">fisgona</span>
+<br /> <span style="color: #ff0000">Comienza visitando las noticias de portada y de pendientes. Puedes votar positiva o negativamente a los envíos. Tan importante como la propia noticia es leer/comentar/votar los comentarios. Visita, comenta, vota... Haz vida social.</span><br /> <br /> <span style="color: #ff0000">'''comentando las noticias'''</span><br /> 
+
+* <span style="color: #ff0000">Mantén tus comentarios dentro del tema de la discusión y no desvies los debates.</span>
+* <span style="color: #ff0000">Si hay algo que no agrada en Menéame son los comentarios insultantes, con mal rollo, difamatorios o que provocan gratuitamente.</span>
+* <span style="color: #ff0000">Intenta comentar siempre con buen humor.</span>
+* <span style="color: #ff0000">Cuando discrepes, intenta no poner calificativos a tus comentarios. Por ejemplo, en vez de decir ''"eso es una idiotez; 1+1 son 2 y no 3"'', mejor dí ''"1+1 son 2, no 3"''.</span>
+* <span style="color: #ff0000">Sé civilizado. No digas cosas que no dirías en una conversación cara a cara.</span>
+* <span style="color: #ff0000">No hagas spam. Por favor, no firmes los comentarios, y mucho menos con la url de tu blog o site. Tus comentarios ya están firmados con tu nombre de usuario. Si otros usuarios quieren saber más de ti, pueden clicar en tu nombre y accederán a tu perfil.</span>
+* <span style="color: #ff0000">Tienes 4 minutos para editarlos. Añade EDIT si lo haces. Evita escribir cosas que luego vas a desear editar. </span>
+* <span style="color: #ff0000">Para poder votar comentarios es necesario tener el karma superior a 6.2.</span>
+* <span style="color: #ff0000">Evita el lenguaje SMS en los comentarios,entradillas ,notas,</span>
+* <span style="color: #ff0000">Don´t feed trolls. no sigas la corriente a los provocadores.</span>
+* <span style="color: #ff0000">Disfruta de la vida y abre la puerta al humor. Ganarás karma y amigos.</span>
+<br /> '''<span style="color: #ff0000">Notame. </span>'''<br /> 
+
+* <span style="color: #ff0000">Para saludar a toda la comunidad. Pensamientos, chistes, kedadas, abrazos, recetas de cocina, consejos para tu mascota, consultorio de Elena Francis, Asomate y disfruta. . </span>
+* <span style="color: #ff0000">Lee, comparte, vota a los mejores comentarios. . </span>
+* <span style="color: #ff0000">Evita llorar o quejarte en el notame. Acude a la fisgo o escribe a [[mailto:abuse@meneame.net|abuse@meneame.net]]si tienes dudas o problemas.</span>
+<br /> '''<span style="color: #ff0000">Fisgona.</span>'''<br /> 
+
+* <span style="color: #ff0000"> Para urgencias con los links o flames , para localizar admins por incidencias, </span>
+* <span style="color: #ff0000">Enfermería para situaciones puntuales, </span>
+* <span style="color: #ff0000">La conversa es mucho más dinámica que en el notame. </span>
+* Informacion ampliada de la Fisgona [http://meneame.wikispaces.com/fisgona].<br /> <br /> 
+<br /> 
+==='''<span style="color: #ff0000">Votar</span>'''===
+
+* <span style="color: #ff0000">Menéame es un sistema de promoción de noticias, en el que sus visitantes se encargan de enviar los enlaces con una pequeña descripción.Tambien se comentan las noticias y se puede votar a los comentarios realizados. .</span>
+* <span style="color: #ff0000">El resto de la comunidad vota con el objetivo de pasarlo bien , dando lugar a que las noticias se promuevan a la portada. </span>
+* <span style="color: #ff0000">Para mantener la calidad del sistema es importante que votemos con responsabilidad .</span>
+<br /> '''<span style="color: #ff0000">Votos a comentarios</span>'''<br /> 
+
+* <span style="color: #ff0000">Los votos positivos a comentarios están para resaltar aquellos que aporten información, den más detalles o que provoquen unas saludables risas y buen humor sobre el tema en cuestión. A partir de un nivel de votos positivos los comentarios aparecen anaranjados. </span>
+* <span style="color: #ff0000">Los votos negativos son para mostrar tu disconformidad ''de los comentarios insultantes, difamatorios, racistas, bulos, información errónea o spam.''</span>
+* <span style="color: #ff0000">No votes negativo sólo por el hecho de que no coincide con tu opinión. Usa argumentos y cosas sensatas. Respeta las opiniones contrarias. A partir de un nivel de votos negativos los comentarios aparecen blanqueados..</span>
+<br /> <span style="color: #ff0000">'''Menear positivamente'''</span><br /> 
+
+* <span style="color: #ff0000">Menea todo lo que te interese, ve leyendo los comentarios para estar al tanto y visitando el sitio.</span>
+* <span style="color: #ff0000"> Asegurate que el envío [http://www.meneame.net/legal.php#tos cumple con las normas], que describe correctamente el contenido enlazado (es decir, que el título y la descripción concuerdan con el sitio al que apuntan) y no se trate de una opinión o manipulación del autor del envío. </span>
+* <span style="color: #ff0000">Es importante leer los comentarios y evaluar el enlace para determinar realmente que la noticia es correcta.</span>
+* <span style="color: #ff0000">No pienses si la noticia llegará o no a portada, no des importancia a quien envía la noticia, menea según la calidad del enlace.</span>
+* <span style="color: #ff0000">A partir de un numero variable de votos positivos pasa a la fila de Candidatas. Y de candidatas pasa a "Portada"</span>
+<br /> <span style="color: #ff0000">'''Menear negativamente''' </span><br /> 
+
+* <span style="color: #ff0000">Usa el sentido común.Ganar y vivir Karma es votar/pensar en positivo,</span>
+* <span style="color: #ff0000"> Hay veces que los envíos son problematicos con la mejor de las intenciones .Nunca lo tomes como algo personal..</span>
+* <span style="color: #ff0000">Limpiar pendientes es sano para la comunidad.. Sin pasarse.</span>
+* <span style="color: #ff0000">A partir de un numero variables de votos negativoss seran enviados a "descartadas", con la cabecera en gris</span>
+* <span style="color: #ff0000">No sirve de nada ser vengativo. Se positivo. .</span>
+<br /> <span style="color: #ff0000">Las posibilidades para penalizar un envio son estas</span><br /> <br /> <br /> '''<span style="color: #ff0000">---Irrelevante.</span>'''<br /> 
+
+* <span style="color: #ff0000">El meneo puede ser tan poco interesante o inadecuado, que el votante llega a pensar que no merece estar en la cola de pendientes y merece un voto negativo. </span>
+* <span style="color: #ff0000">No es "no me interesa el tema". Más bien equivale a "lo considero tan poco relevante o fuera de lugar que no debería estar en Meneáme".</span>
+* <span style="color: #ff0000">Simplemente es irrelevante. </span>
+<br /> '''<span style="color: #ff0000">---Antigua</span>'''<br /> 
+
+* <span style="color: #ff0000">La antigüedad de la noticia ha hecho que ya no tenga relevancia. Por ejemplo, la noticia de un estreno o la presentación de un nuevo producto deja de ser relevante muy rápidamente.</span>
+* <span style="color: #ff0000"> Enviar esa noticia meses después no tendría sentido y por tanto sería "antigua". Las declaraciones de un político hace seis años. </span>
+* <span style="color: #ff0000">Una noticia sobre la Grecia clásica o sobre el Pleistoceno '''''no''''' es antigua. Es historia.Ese día hiciste novillos. </span>
+<br /> '''<span style="color: #ff0000">---Cansina</span>'''<br /> 
+
+* <span style="color: #ff0000">Este voto representa el hastío hacia ciertos temas demasiado trillados o con excesivos envíos recientes. </span>
+* <span style="color: #ff0000">Cuando un tema , sea el que sea (política, desastres naturales, guerras, atentados, lo mas fuerte del mundo), monopoliza la portada o pendientes. Cuando solo con ver el titular te pones de los nervios y disparas a alguien. . </span>
+<br /> '''<span style="color: #ff0000">---Sensacionalista</span>'''<br /> 
+
+* <span style="color: #ff0000">Se usa cuando el votante considera que la historia o el titular enviada ha sido manipulada, redactada de forma que lleva a engaño o de una forma artificialmente impactante. </span>
+* <span style="color: #ff0000">También se usa para las noticias propias de la "prensa amarilla": escándalos, sucesos sórdidos o morbosos.</span>
+* <span style="color: #ff0000">Cuando se busca escándalo. A secas. Cuando quieres montar la mari morena </span>con un truño.
+<br /> '''<span style="color: #ff0000">---Spam</span>'''<br /> 
+
+# <span style="color: #ff0000">La promoción o propaganda no solicitada. Dada la popularidad y gran audiencia de Menéame, es habitual que los anunciantes lo usen como plataforma para publicitar sus productos, (a pesar de ir contra las normas de uso). La mayoría de usuarios consideran que la publicidad no es adecuada para Menéame y votan negativo esos envíos por ''spam''.</span>
+# <span style="color: #ff0000">El abuso de fuentes de envío.Autobombo. Enviar una noticia de tu propia web/blog mil veces aunque te tiren ladrillos encendidos. </span>
+# <span style="color: #ff0000"><span style="color: #ff0000">No hay que darle importancia</span>, si la noticia es interesante, mientras no sea '''spam evidente''' (información comercial o envíos reiterados a los mismos sitios).</span>
+# <span style="color: #ff0000"><span style="color: #ff0000">Intenta no prestar atención a quien envía la noticia, lo que importa es su calidad.</span> No importa quien la envíe</span>
+# <span style="color: #ff0000">Un primer y unico envio del propio blog '''NO''' es spam. Es alguien que quiere colaborar con Meneame. Hay que darle una bienvenida positiva. Si insiste mucho o son productos comerciales ya es otra cosa. </span>
+<br /> '''<span style="color: #ff0000">---Duplicada</span>'''<br /> 
+
+* <span style="color: #ff0000">Se recomienda facilitar el enlace al primer envío original para poder votar alli y concentrar los votos en un unico meneo añadiendo #0 para avisar.</span>
+* <span style="color: #ff0000">Si una noticia está abierta y envian otra de lo mismo : la segunda es duplicada por la Sagrada Ley de Meneame: ''la segunda es y será duple para el resto de su vida.'' Tiene que aportar algo '''realmente''' nuevo y diferente, </span>
+* <span style="color: #ff0000">Si la primera noticia se ha autodescartado o descartado por spam/microbolgging y la segunda soluciona el inconveniente incial '''no es duplicada.''' </span>
+* <span style="color: #ff0000">Si la primera la han votado cuatro gatos , (por la hora/el dia/el meneante ...las cosas del MNM,) y la duplicada tiene muchos votos quizás conviene "dejarla ir" y dejar a la gente votar/opinar, no ser plasta, </span>
+* <span style="color: #ff0000">Añadir #0 con el enlace permite autodescartar, con la cajita naranja que hay al final de la entradilla, facilita el buen ambiente entre los meneantes y agilidad a la hora de limpiar pendientes.</span>
+* <span style="color: #ff0000">No abandones nunca tus envíos.Síguelos un rato para autodescartar si es necesario..</span>
+<br /> '''<span style="color: #ff0000">---Erronea</span>'''<br /> 
+
+* <span style="color: #ff0000">Este voto lo merecen los envíos que tienen errores: donde el enlace no funciona, no cumple las normas, la noticia a la que apunta contiene otra información falsa, la tierra gira de espaldas, la noticia está mal redactada o tiene un título incorrecto..</span>
+* <span style="color: #ff0000">Es recomendable dejar un comentario explicando el error y pidiendo aclaración. Pide que se cambie el enlace antes de votar negativamente, esto ayudará a que no se pierdan noticias importantes por el sólo hecho de un error.</span>
+<br /> '''<span style="color: #ff0000">---Copia/plagio</span>'''<br /> 
+
+* <span style="color: #ff0000">Está pensado para aquellos envíos que enlazan a contenidos que han sido copiados literalmente de otro sitio web o blog sin citar las fuentes..</span>
+* <span style="color: #ff0000">''Fusilar'' artículos es una actividad indeseable y desde Menéame haremos lo posible para evitarla,</span>
+* <span style="color: #ff0000">Siempre se debe intentar enviar el enlace original y se atribuya el mérito de cualquier historia a quien corresponda.</span>
+<br /> <span style="color: #ff0000">'''--Microblogging'''</span><br /> 
+
+* <span style="color: #ff0000">Menéame sirve para promocionar promueve contenido ya existente, no es para generarlo.</span>
+* <span style="color: #ff0000">Cualquier comentario u opinion en el titular, entradilla o etiquetas sera penalizado por microblogging. Opiniones y comentarios deben ir siempre en "coments".</span>
+* <span style="color: #ff0000">Elaborar una noticia con la entradilla, o título o etiquetas, de forma que distorsione y altere significativamente el contenido de la noticia. Es penalizado.</span>
+* <span style="color: #ff0000">Para una mayor comprensión del significado de este voto y sus ejemplos más típicos, leed el apartado de la wiki dedicado al [[microblogging]].</span>
+<br /> <span style="color: #008000">Damian Vila ha escrito una buena reflexión sobre el tema, de "obligada lectura": [http://electriblog.blogspot.com/2006/09/eclctia-mename-y-los-votos-negativos-2.html http://electriblog.blogspot.com/2006/09/eclctia-mename-y-los -votos-negativo s-2.html] mover a Almacen</span><br /> <br /> <br /> 
+===Guía para el uso de emoticones traerlo aqui===
+<br /> <br /> <br />  Estas son las equivalencias de texto de los emoticones que se utilizan en Menéame.<br /> <br /> 
+{| class="wiki_table"
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN smiley.gif]
+|-
+| class="imageCaption" | smiley.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN wink.gif]
+|-
+| class="imageCaption" | wink.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN cheesy.gif]
+|-
+| class="imageCaption" | cheesy.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN grin.gif]
+|-
+| class="imageCaption" | grin.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN angry.gif]
+|-
+| class="imageCaption" | angry.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN sad.gif]
+|-
+| class="imageCaption" | sad.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN shocked.gif]
+|-
+| class="imageCaption" | shocked.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN cool.gif]
+|-
+| class="imageCaption" | cool.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN huh.gif]
+|-
+| class="imageCaption" | huh.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN rolleyes.gif]
+|-
+| class="imageCaption" | rolleyes.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN tongue.gif]
+|-
+| class="imageCaption" | tongue.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN embarassed.gif]
+|-
+| class="imageCaption" | embarassed.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN lipsrsealed.gif]
+|-
+| class="imageCaption" | lipsrsealed.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN undecided.gif]
+|-
+| class="imageCaption" | undecided.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN kiss.gif]
+|-
+| class="imageCaption" | kiss.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN cry.gif]
+|-
+| class="imageCaption" | cry.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN laugh.gif]
+|-
+| class="imageCaption" | laugh.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN confused.gif]
+|-
+| class="imageCaption" | confused.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://meneame.wikispaces.com/site/embedthumbnail/placeholder?w=NaN&h=NaN blank.gif]
+|-
+| class="imageCaption" | blank.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://aws.mnmstatic.net/img/smileys/palm.gif external image palm.gif]
+|-
+| class="imageCaption" | external image palm.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://aws.mnmstatic.net/img/smileys/wow.gif external image wow.gif]
+|-
+| class="imageCaption" | external image wow.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://aws.mnmstatic.net/img/smileys/shame.gif external image shame.gif]
+|-
+| class="imageCaption" | external image shame.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://aws.mnmstatic.net/img/smileys/fu.gif external image fu.gif]
+|-
+| class="imageCaption" | external image fu.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://aws.mnmstatic.net/img/smileys/goat.gif external image goat.gif]
+|-
+| class="imageCaption" | external image goat.gif
+|}<br />
+|
+{| class="captionBox"
+| class="captionedImage" |
+[File:http://aws.mnmstatic.net/img/smileys/wall.gif external image wall.gif]
+|-
+| class="imageCaption" | external image wall.gif
+|}<br />
+|-
+| :-)<br />
+| ;-)<br />
+| :-><br />
+| :-D<br />
+| >:-(<br />
+| :-(<br />
+| :-O<br />
+| 8-)<br />
+| ?:-(<br />
+| :roll:<br />
+| :-P<br />
+| :oops:<br />
+| :-X<br />
+| :-/<br />
+| :-*<br />
+| :cry:<br />
+| :lol:<br />
+| :-S<br />
+| :-|<br />
+| :palm:<br />
+| :wow:<br />
+| :shame:<br />
+| :ffu:<br />
+| :goatse:<br />
+| :wall:<br />
+|-
+| :)<br />
+| ;)<br />
+| :><br />
+| {grin}<br />
+| >:(<br />
+| :(<br />
+| <br />
+| <br />
+| ?(<br />
+| <br />
+| <br />
+| <:(<br />
+| <br />
+| :/<br />
+| :*<br />
+| :'(<br />
+| xD<br />
+| :S<br />
+| :|<br />
+| <br />
+| o_o<br />
+| ¬¬<br />
+|}
+<br /> ''-----------------------------------------------------------------------------------------------------------------------------------------''<br /> 
+==='''punto dos [http://meneame.wikispaces.com/Ayuda] o renombrarlo como "enviando noticias /meneando "'''===
+ ,<br /> <span style="color: #ff0000">rojo texto nuevo</span>, <span style="color: #808080">gris borrar</span>, <span style="color: #008000">verde mover de sitio</span><br /> <br /> <br /> 
+==='''<span style="color: #ff0000">Empezar a enviar noticias: menear. </span>'''===
+<br /> <span style="color: #ff0000">Si ya has visitado la web y quieres empezar a enviar buena suerte y adelante. Puedes enviar todas las noticias que quieras, piensa en lo que puede interesar al resto de la comunida</span>d. Hace falta un karma minimo para enviar. . <span style="color: #ff0000">Si ves que te afectan los votos negativos no traigas nada. No hace falta pasar un mal rato. Si te lanzas a enviar ten en cuenta :</span><br /> <br /> <span style="color: #ff0000">'''Usa el buscador''' lo primero y confirma que no se ha enviado la noticia. .</span><br /> 
+
+* <span style="color: #ff0000">Confirma que es nueva y no meneada anteriormente.</span>
+* <span style="color: #ff0000"> Lo tienes en la esquina superior derecha. Introduce las palabras clave. Admite varios criterios de busqueda.</span>
+* Si tienes dudas siempre puedes usar el buscador de google añadiendo delante de las palabras clave "site:meneame.net"
+<br /> '''<span style="color: #ff0000">Link</span>'''<br /> 
+
+* <span style="color: #ff0000"> Intenta siempre que sea el link de la fuente original, </span>
+* <span style="color: #ff0000">Si alguien aporta un link mejor que el inicial puede solicitarse, o sin solicitarse por ser evidente y obvio, la modificación y cambio del link por algún admin </span>
+* <span style="color: #ff0000">A ser posible no tweets, eskup, enlaces a facebook o a paginas que necesiten registro. Esto es una web de noticias. Si la etiqueta de un champú tiene mas información y palabras mejor no la traigas y buscas un meneo completo para menearlo. Via @Accorn</span>
+<span style="color: #ff0000">'''Titulo''' </span><br /> 
+
+* <span style="color: #ff0000">Lo mas fiel posible al articulo. </span>
+* <span style="color: #ff0000">Añade entre paréntesis el idioma en el que se redacta la noticia orginal, ( (eng)(ru)(cat)...</span>[http://www.loc.gov/standards/iso639-2/php/code_list.php]
+* <span style="color: #ff0000">Indica el contenido con los iconos texto/imagen/vídeo/sonido </span>
+* <span style="color: #ff0000">Evita uso excesivo de mayusculas y HOYGAN diversos.</span>
+<br /> <span style="color: #ff0000">'''Entradilla'''</span><br /> 
+
+* <span style="color: #ff0000">Describe lo mas fielmente posible el contenido del enlace. Incluye links relacionados para ampliar la noticia si lo estimas conveniente.. </span>
+* <span style="color: #ff0000"> Supuestamente se permiten todos los idiomas, pero "de facto" suelen ser muy penalizados. Si llegan a "candidatas", o antes, es muy posible que alguien de mantenimiento de la web ,special/bloguers/autor, modifique la entradilla facilitando su comprensión para todo el mundo. La noticia original puede ser en el idioma mas extraño, pero la entradilla es totalmente aconsejable vaya en castellano para un tranquilo meneo y feliz portada. </span>
+* <span style="color: #ff0000">Que no haga falta visitar el link para tener una idea previa, y clara, del contenido , </span>
+* <span style="color: #ff0000">No añadir comentarios apuntando lo bueno que es tu meneo. Opiniones y comentarios deben ir en "coments" . Esto causa voto negativo casi siempre por microblogging </span>
+* <span style="color: #ff0000">Intenta evitar dejar frases a medias o con contenido en el aire.</span>
+* <span style="color: #ff0000">Vigila que no haya erratas y que el texto tenga el sentido de lo que realmente quieres decir.</span>
+* <span style="color: #ff0000">Si quieres añade un '''''via:''''' en el texto del meneo diciendo dónde lo has visto. Buena y amigable costumbre.</span>
+* <span style="color: #ff0000">Evita mayúsculas y negritas innecesarias, no es preciso buscar alternativas para llamar la atención. Si la historia es interesante recibirá votos .</span>
+* <span style="color: #ff0000">Los admin/special/blogers pueden mejorar la redacción de la entradilla para mejorar el envío. Con o sin previa consulta al usuario que la ha enviado. Siempre es para mejorar la web, y para que toda la comunidad gane..El que envía recibirá mas meneos.</span>
+<br /> '''<span style="color: #ff0000">Categoría </span>'''<br /> 
+
+* <span style="color: #ff0000">Busca la mas apropiada.</span>
+* <span style="color: #ff0000">Quizás pueda ser modificada por special/bloguers para una mejor localización y lectura para la comunidad. Se puede preguntar o sugerir en comentarios si hay dudas razonables. También puede darse el caso de cambiarla directamente si es obviamente una equivocación/errónea/microblogging/spam</span>
+<br /> <span style="color: #ff0000">'''Etiquetas''' </span><br /> 
+
+* <span style="color: #ff0000">Sirven para localizar y agrupar las noticias en el buscador. Para localizar meneos similares, </span>
+* <span style="color: #ff0000">Las palabras clave/etiquetas del meneo son: quien, que, como, cuando, donde,</span>
+* <span style="color: #ff0000">Piensa en las palabras que usarías para buscar esa noticia</span>
+* <span style="color: #ff0000">Repetir el titular asi como incluir articulos/preposiciones/conjucciones no sirven de nada.</span>
+* <span style="color: #ff0000">Nombres y palabras compuestas van sin comas, " victor jara" :-) bien, "victor,jara" :-( mal</span>
+* <span style="color: #ff0000">Chistes, spam, etiquetas obviamente incorrectas, opiniones, comentarios, obscenas, pueden ser eliminadas por specials/bloguers/admin sin necesidad de consulta.También pueden conllevar votos por microblogging. </span>
+<br /> '''<span style="color: #ff0000">¡¡¡Cuida tus envios ¡¡¡¡ </span>'''<span style="color: #ff0000">cuando te comentan algo y/o votan tu meneo:</span><br /> 
+
+* <span style="color: #ff0000">Estate atento a los comentarios para mejorar la entradilla, titular, categoria, etiquetas</span>
+* <span style="color: #ff0000">Si resulta empiezan a reportarte problemas no discutas, raras veces sirve, y acepta las sugerencias para solucionar la incidencia.</span>
+* <span style="color: #ff0000">Se agradece que se amplie la informacion y se resuelvan dudas en los comentarios, crea muy buen ambiente. </span>
+* <span style="color: #ff0000">Recuerda que siempre puedes editar y autodescartar entrando en la caja naranja al final de la entradilla los siguientes 30 minutos al envío.</span>
+* <span style="color: #ff0000">Responde con buen humor</span>
+* <span style="color: #ff0000">Respeta el voto de los demás si quieres que respeten tu opinión y tus envíos.</span>
+* <span style="color: #ff0000"> No pidas a nadie que justifique su voto. El voto es personal y no necesita ser justificado ante nadie. </span>
+* <span style="color: #ff0000">Evita quejarte de los votos negativos, no vas a conseguir nada </span>
+* <span style="color: #ff0000">Si el autor u otros usuarios se quejan por algunos votos negativos, abstenerse de responder. Por la Primera Ley del Menéame, la discusión será estéril y acabará inexorablemente en [http://es.wikipedia.org/wiki/Ley_de_Godwin http://es.wikip edia.org/wiki/Ley_de_Godwin] En estos casos lo recomendable es limitarse a votar la noticia y/o los comentarios.</span>
+* <br /> 
+'''<span style="color: #ff0000">Otros consejos:</span>'''<br /> 
+
+* <span style="color: #ff0000">Por favor, no repitas el nombre del blog o web en el título o texto del meneo. El nombre del sitio ya aparece en la información del meneo y repetirlo sería redundante. Pueden ser eliminados posteriormente. </span>
+* <span style="color: #ff0000">No envíes demasiados meneos a la vez para evitar que la página de pendientes esté saturada por los envíos de una sola persona. </span>
+* <span style="color: #ff0000">Antes de enviar la noticia siempre debemos pasar por una vista previa obligatoria. Aprovéchala y comprueba todos los posibles errores que pueda contener tu envío.</span>
+* <span style="color: #ff0000">No defiendas un meneo que empieza a ser negativizado. Ciérralo y trae otro nuevo. Be happy. </span>
+<br /> '''<span style="color: #ff0000">Editores </span>'''<br /> <span style="color: #ff0000">Es habitual que otro usuario con capacidad de editar corrija errores, reparen faltas ortográficas y mejoren el envío sin que por ello se deba generar un ambiente de malestar, muy al contrario:</span><br /> 
+
+* <span style="color: #ff0000"> Las correcciones tienen la finalidad de mejorar la calidad de los envíos, </span>
+* <span style="color: #ff0000">Ayudan a mantener una portada limpia, comprensible y, equilibrada.</span>
+* <span style="color: #ff0000">Se evitan confusiones o abusos</span>
+* <span style="color: #ff0000">Que funcione el buscador</span>
+* <span style="color: #ff0000">Si alguien te edita es porque tiene fé en el envío y estima que puede interesar a la gente. Si se tiene la certeza que es comida para las hienas no se van a molestar en mejorarlo. </span>
+<span style="color: #ff0000">'''Quienes pueden editar'''</span><br /> 
+
+* <span style="color: #ff0000">El propio autor la media hora siguiente del envío.</span>
+* <span style="color: #ff0000">Special, son usuarios con un karma superior a 17 ([[Karma#toc5|special]]) pueden editar las de los demás, aunque las suyas solo las podrán editar el mismo tiempo que un usuario normal.</span>
+* <span style="color: #ff0000">Bloguers colaboradores como los special pero sin restricciones por su karma.</span>
+* <span style="color: #ff0000">Admin , captain obvious</span>
+<br /> <span style="color: #ff0000">Edición a petición del autor</span><br /> 
+
+* <span style="color: #ff0000">El autor del envío puede requerir (ya sea en la Fisgona o en los comentarios de su noticia) que sea editada, por diferentes razones. Quizá piense que está mal redactada u otro comentario le deja ver que la descripción, link, título no son correctos en relación a la noticia. Cambiar el link es algo familiar.</span>
+* <span style="color: #ff0000">Es conveniente realizar estas ediciones, siempre respetando la decisión del autor, usando el sentido común. Queda registrada toda intervención en la pestaña ''registro.''</span>
+<br /> <span style="color: #ff0000">Edición sin permiso del autor</span><br /> 
+
+* <span style="color: #ff0000">Faltas ortográficas, acentos,</span>
+* <span style="color: #ff0000">Completar entradillas/titulares o añadir palabras/frases clave ( Ejemplo " Cordoba ''en Argentina''" , NSFW , ...)</span>
+* <span style="color: #ff0000">Modificar, eliminar etiquetas incorrectas por despiste, opinión, spam, chiste,</span>
+* <span style="color: #ff0000">Lo que no se puede editar y cambiar sin permiso del autor son los títulos o descripciones (salvo por los errores tipográficos u ortográficos anteriormente mencionados), ya sea porque se piense que están mal redactados o por creer que es opinión incorrecta.</span>
+* <span style="color: #ff0000"><span style="color: #ff0000"><span style="color: #ff0000">Siempre conviene explicar y argumentar porqué proponemos una edición en los comentarios en el envío</span>o en la Fisgona,. Hay que intentar sea</span> el propio autor quien realice los cambios, asi mejorará en sus proximos envios.</span>
+<br /> <span style="color: #ff0000">'''[http://meneame.wikispaces.com/Etiquetas] falta en el indice principal de la wiki''' </span>[http://meneame.wikispaces.com/]<br />  ampliar actualizar<br /> 
+
+* <span style="color: #ff0000"> Son el punto de partida para que el buscador realmente encuentre algo, para localizar y agrupar las noticias en el buscador. Para localizar meneos similares, </span>
+* <span style="color: #ff0000"> Es '''una palabra clave''' que identifica el contenido del enlace</span>
+* <span style="color: #ff0000">Las palabras clave/etiquetas del meneo son: </span>
+
+# <span style="color: #ff0000">'''Quien''',la persona o lo que sea que protagonice la noticia,</span><span style="color: #808080"> a los que se refiere , el autor de la fotografía, o a veces la fuente (un artículo de opinión de un cargo sindical, político, etc. debe indicar de algún modo ese hecho)</span>
+# <span style="color: #ff0000">'''Que''',el hecho o tema centrales del texto, o la temática</span><span style="color: #808080"> de la fotografía: corrupción, urbanismo, internet, psoriasis, elefantes, erotismo, videojuegos…</span>
+# <span style="color: #ff0000">'''Cuando''' y como, Obvious </span>
+# <span style="color: #ff0000">'''Donde''', es util poner las noticias en su contexto</span>
+
+* <span style="color: #ff0000">Piensa en las palabras que usas tú para buscar esa noticia</span>
+* <span style="color: #ff0000">Repetir el titular asi como incluir articulos/preposiciones/conjucciones no sirven de nada.</span>
+* <span style="color: #ff0000">Nombres y palabras compuestas van sin comas, " victor jara" :-) bien, "victor,jara" :-( mal</span>
+* <span style="color: #ff0000">Etiquetas obviamente incorrectas como spam, opiniones, comentarios, chistes... pueden ser eliminadas por specials/bloguers/admin sin necesidad de consulta.Tambien pueden conllevar votos por microblogging. </span>
+{| class="wiki_table"
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|-
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|-
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|}
+
+----
+===<span style="color: #808080">¿Qué es la fisgona?</span>===
+<span style="color: #808080">Tienes toda la información que puedas necesitar en</span><br />
+----
+===<span style="color: #808080">Como insertar un avatar en el perfil.</span>===
+<span style="color: #808080">Para insertar tu propio avatar en menéame lo único que has de hacer es ir a modificar tu [[perfil]], y subes tu imagen.</span><br /> <span style="color: #808080">Consideraciones : El avatar debe ser una imagen cuadrada en jpeg, gif o png de no más de 100 KB, sin transparencias </span><br /> <span style="color: #ff0000">ya se explica en la ficha/perfil , eliminar </span><br />
+----
+===<span style="color: #808080">Como poner las etiquetas</span>===
+<span style="color: #808080">Para poner etiquetas a tu noticia, pon varias palabras que la identifiquen, <u>separadas por comas</u>.</span><br /> <span style="color: #808080">[[Etiquetas|Aqui]] tienes explicado un poco mejor su utilización </span><br /> <span style="color: #ff0000">Aqui no pinta nada, eliminar </span><br />
+----
+===<span style="color: #008000">¿Qué es eso de la entropía?</span>===
+<span style="color: #008000">Un autor tiene mayor entropía cuando más diversidad de sitios envía, así, tendrá 100% (ó 1) si todas las noticias que envió son de webs diferentes y 0% (ó 0) si todas apuntan al mismo sitio –todo un spammer o máquina RSS–. (Ver [http://mnm.uib.es/gallir/posts/2006/05/11/726/ artículo])</span><br /> <br />  mover esto de la entropia a [http://meneame.wikispaces.com/] debajo de kedadas al nuevo sitio de faq<br />
+----
+===<span style="color: #008000">Bookmarklets</span>===
+<span style="color: #008000">Un [http://es.wikipedia.org/wiki/Bookmarklet bookmarklet] es un marcador que, en lugar de apuntar a una dirección [http://es.wikipedia.org/wiki/URL URL], hace referencia a pequeña porción de código [http://es.wikipedia.org/wiki/JavaScript JavaScript] para ejecutar ciertas tareas automáticamente , como por ejemplo:</span><br /> 
+
+* <span style="color: #008000">Cambiar el diseño de la página (el tamaño de letra o los colores, quitar el fondo, etc).</span>
+* <span style="color: #008000">Mostrar información de [http://es.wikipedia.org/wiki/Hiperenlace enlaces], imágenes, formularios, etc.).</span>
+* <span style="color: #008000">Abrir una consulta directamente en un motor de búsqueda o acerca del texto que hayamos seleccionado.</span>
+* <span style="color: #008000">Y mucho más...</span>
+<span style="color: #008000">Algunos desarrolladores han creado bookmarklets para interactuar con meneame.net.</span><br /> <span style="color: #008000">Enviar a meneame</span><br /> <br /> <span style="color: #008000">Envía la URL de la web que estés visitando actualmente a meneame.net</span><br /> <span style="color: #008000">[http://www.pacoros.net/diario/2005/12/13/bookmarklet-para-meneamenet/ http://www.paco ros.net/diario/ 2005/12/13/book marklet-para-me neamenet/]</span><br /> <span style="color: #008000">Además proporciona las instrucciones para hacerla funcionar en konqueror.</span><br /> <span style="color: #008000">''Gracias Paco.''</span><br /> <span style="color: #008000">Cambiar el icono de un bookmarklet</span><br /> <span style="color: #008000">Por defecto un enlace en la barra de marcadores toma como icono el archivo favicon.ico del sitio donde apunta. Esto funciona bien cuando son enlaces normales como [http://www.google.com/ http://www.google.com] o [http://www.meneame.net/ http://www.meneame.net] pero no cuando el enlace apunta a un código javascript. En este caso aparece el icono por defecto que el navegador asigne a los enlaces sin icono propio.</span><br /> <span style="color: #008000">En Mozilla Firefox podemos cambiar el icono de cada enlace de la carpeta favoritos y de la barra de marcadores mediante la extensión Favicon Picker.</span><br /> <span style="color: #008000">[https://addons.mozilla.org/extensions/moreinfo.php?id=325 https://addons. mozilla.org/ext ensions/moreinf o.php?id=325]</span><br /> <span style="color: #008000">Para la versión 1.5.x de Mozilla Firefox se necesita la Favicon Picker 2:</span><br /> <span style="color: #008000">[https://addons.mozilla.org/es-ES/firefox/addon/3176 https://addons. mozilla.org/es- ES/firefox/addo n/3176]</span><br /> <span style="color: #008000">Podemos utilizar el icono [http://www.meneame.net/favicon.ico] para nuestros bookmarklets de méneame. </span><br /> <span style="color: #ff0000"> Aqui no pinta nada , '''mover almacen/anecdotas'''</span><br /> <br />
+----
+===<span style="color: #008000">Motores de búsqueda para Mozilla Firefox</span>===
+<span style="color: #008000">Por defecto Mozilla Firefox trae una serie de buscadores integrados en su caja de búsqueda, pero es muy fácil añadir nuevos motores para realizar búsquedas en otros sitios Webs distintos.</span><br /> <span style="color: #008000">SigT ha programado dos complementos que añaden la funcionalidad de buscar en meneame.net y en la cola de noticias pendientes de meneame.net a este navegador.</span><br /> <span style="color: #008000">Para instalarlos simplemente ir a la página web [http://sigt.net/firefox-search-engines/ http://sigt.net /firefox-search -engines/] y hacer clic en el que queramos instalar.</span><br /> <span style="color: #008000">Para desinstalar un complemento de búsqueda instalado en el navegador deberemos recurrir a la extensión '''[https://addons.mozilla.org/extensions/moreinfo.php?id=1563 SearchPluginHac ks]'''</span><br />
+----
+===<span style="color: #008000">Botón para Google Toolbar 4 (solo Internet Explorer)</span>===
+<span style="color: #008000">Sr.Bit ha desarrollado un complemento para la versión 4 de la barra de herramientas de Google. Esta barra de herramientas solo funciona ,de momento, para Internet Explorer 6 y posteriores.</span><br /> <span style="color: #008000">Características :El clic sobre el botón envía la URL actual a "Envíar meneo"</span><br /> 
+
+* <span style="color: #008000">Permite buscar palabras en el buscador de Meneame</span>
+* <span style="color: #008000">Da enlaces a todas las secciones principales, categorías de pendientes y wiki de meneame</span>
+<span style="color: #008000">Para más información en instalación visitar [http://losbits.blogspot.com/2006/03/botn-para-google-toolbar-4-de-meneame.html http://losbits. blogspot.com/20 06/03/botn-para -google-toolbar -4-de-meneame.h tml]</span><br /> <span style="color: #008000">Extensión para Firefox</span><br /> <span style="color: #008000">Ir al [http://losbits.blogspot.com/2006/03/extensin-meneame-para-firefox.html blog]</span><br /> <span style="color: #008000">Permite calificar (positivo, spam, amarillista, etc) los envíos directamente desde la página que estás viendo.</span><br /> <span style="color: #008000">[http://www.buayacorp.com/archivos/trivialidades-menea-directamente-desde-firefox-los-enlaces-enviados-a-meneame/ http://www.buay acorp.com/archi vos/trivialidad es-menea-direct amente-desde-fi refox-los-enlac es-enviados-a-m eneame/]</span><br /> <span style="color: #ff0000">Aqui no pinta nada , '''mover almacen/anecdotas'''</span><br />
+----
+===<span style="color: #008000">FeedFlare</span>===
+<br /> <span style="color: #008000">Si usas [http://feedburner.com/ FeedBurner] para servir los ''feed'' de tu blog, puedes añadirle un '''''FeedFlare''''' para menéame. Al pie de tus feed aparecerá el enlace '''enviar a meneame.net''' o '''send to meneame.net''', según el feedflare que elijas.</span><br /> <span style="color: #008000">Las direcciones:En español: [http://www.meneame.net/feedflare/meneame-es.xml http://www.meneame.net/feedflare/m eneame-es.xml]</span><br /> 
+
+* <span style="color: #008000">En inglés: [http://www.meneame.net/feedflare/meneame-en.xml http://www.meneame.net/feedflare/m eneame-en.xml]</span>
+<span style="color: #008000">Si quieres saber más sobre los ''FeedFlare'', un invento de FeedBurner, [http://www.feedburner.com/fb/a/publishers/feedflare en su web encontrarás todas las explicaciones].</span><br /> <br />
+----
+===<span style="color: #008000">Clave API (API-Key)</span>===
+<span style="color: #008000">'''¿Que es la Clave API?'''</span><br /> <span style="color: #008000">La clave API es una clave generada automáticamente por Menéame que sirve para identificar los envíos de los usuarios desde otros sitios o programas externos a Menéame.net.</span><br /> <span style="color: #008000">'''¿Donde la obtengo?'''</span><br /> <span style="color: #008000">La clave API está en tu perfil de usuario, pinchando sobre "'''leer clave API'''".</span><br /> <span style="color: #008000">'''¿Puedo dársela a otra persona?'''</span><br /> <span style="color: #008000">'''No''', la clave API se puede considerar como una contraseña. Es personal y no debe ser compartida. Si alguien conoce tu clave podrá realizar operaciones en tu nombre en Menéame (de momento solo se usa para enviar notas, pero más adelante se le darán más usos).</span><br /> <span style="color: #008000">'''¿Para que sirve?'''</span><br /> <span style="color: #008000">La clave API permite a Menéame identificar quien es la persona que envía datos a Menéame. Por ejemplo, se puede utilizar para enviar notas al Nótame mediante una URL usando GET.</span><br /> <span style="color: #008000">Para probar esto solo hace falta poner la siguiente línea en la barra de direcciones</span><br /> <br /> <span style="color: #008000">[http://www.meneame.net/api/newpost.php?user=usuario&key=clave&text=texto http://www.meneame.net/api/newpost .php?user=usuar io&key=clave&te xt=texto]</span><br /> <span style="color: #008000">Cambiando '''usuario''', '''clave''' y '''texto''' por los valores correspondiente s. El texto debe estar codificado con URL encode en UTF-8. Para ello puedes utilizar una [http://netzreport.googlepages.com/online_tool_for_url_en_decoding.html herramienta online].</span><br /> <span style="color: #008000">También puedes utilizar este código gentileza de [http://agusti.textdriven.com/mnm/nota.html  Agustí ]para crearte un simple documento html y enviar notas al Nótame.</span><br /> <br /> <span style="color: #ff0000">'''esto moverlo a wiki/perfil'''</span><br />
+----
+<br /> <span style="color: #008000">'''Aplicaciones externas que emplean la clave API.'''</span><br /> <span style="color: #008000"><u>Nótame.NET (autor [http://www.meneame.net/user/ashacz ashacz])</u></span><br /> <span style="color: #008000">Nótame.NET es una sencilla utilidad de escritorio para sistemas operativos Windows. Está escrita en C# y necesita .NET Framework para funcionar.</span><br /> <span style="color: #008000">Permite enviar cómodamente notas desde tu escritorio.</span><br /> <span style="color: #008000">Más información y descarga en [http://mi-blog.com/migue/2007/04/21/jugando-con-notame-y-ii-nace-notamenet/ http://mi-blog. com/migue/2007/ 04/21/jugando-c on-notame-y-ii- nace-notamenet/ ]</span><br /> <br /> <span style="color: #008000"><u>Bookmarklet para Nótame (autor [http://www.meneame.net/user/habladorcito habladorcito])</u></span><br /> <br /> <span style="color: #008000">Permite enviar notas fácilmente desde el navegador web. Para usarlo simplemente crea un nuevo marcador (o favorito) en tu navegador, la ubicación del mismo debe ser:</span><br /> <span style="color: #008000">javascript<span class="sy0">:</span>Qr<span class="sy0">=</span><span class="st0"><nowiki>''</nowiki></span><span class="sy0">;</span><span class="kw1">if</span><span class="br0">(</span><span class="sy0">!</span>Qr<span class="br0">){</span><span class="kw1">void</span><span class="br0">(</span>Qr<span class="sy0">=</span><span class="kw3">prompt</span><span class="br0">(</span><span class="st0">'Texto (300 caracteres max.):'</span><span class="sy0">,</span><span class="st0"><nowiki>''</nowiki></span><span class="br0">))}</span><span class="kw1">if</span><span class="br0">(</span>Qr<span class="br0">)</span> location.<span class="me1">href</span><span class="sy0">=</span><span class="st0">'[http://meneame.net/api/newpost.php?user=xxx&key=kkk&charset=iso-8859-1&text=]'</span><span class="sy0">+</span>escape<span class="br0">(</span>Qr<span class="br0">)</span><span class="sy0">+</span><span class="st0">'%20 </span> (el código va todo seguido, he metido un retorno de carro para mejorar la visualización en el wiki)</span><br /> <span style="color: #008000"> Tienes que cambiar xxx por tu nombre de usuario y kkk por tu clave API.</span><br /> <span style="color: #008000"> Si no se ve bien el código a copiar puedes descargarlo desde [http://www.box.net/shared/kum3odl1xx http://www.box. net/shared/kum3 odl1xx]</span><br /> <span style="color: #008000"> <u>Nótame desde Bash (autor [http://www.meneame.net/user/jotape jotape])</u></span><br /> <span style="color: #008000"> Si prefieres enviar una nueva nota desde la linea de comandos, puedes usar este script de bash para sistemas Unix. Necesitas tener instalada la utilidad wget. Para usarlo simplemente.</span><br /> <span style="color: #008000"> Crea un archivo de texto notame.sh con el siguiente contenido.</span><br /> <span style="color: #008000"><span class="co0">#!/bin/bash</span> <span class="re2">usuario</span>=tu <span class="re2">clave</span>=tuclave <span class="kw2">wget</span> <span class="st0">"[http://meneame.net/api/newpost.php?user=]</span><span class="es2">$usuario</span><span class="st0">&key=</span><span class="es2">$clave</span><span class="st0">&text=$1"</span> <span class="sy0">&> /</span>dev<span class="sy0">/</span>null Obviamente tienes que cambiar los valores de tu usuario y tu clave API por los apropiados.</span><br /> <span style="color: #008000"> Darle permisos de ejecución (+x) y ejecutar con $ ./notame.sh "estoy sentado, escribiendo que estoy sentado, escribiendo"</span><br /> <span style="color: #008000"> [http://jplopez.net/2007/04/21/notas-desde-bash-para-notamenet/ Notas desde Bash]</span><br /> <span style="color: #008000"> <u>Formulario html, especial dispositivos moviles (autor [http://www.meneame.net/user/GDFH GDFH])</u></span><br /> <span style="color: #008000"> Puedes enviar una nota mediante este simple formulario web [http://www.leviathan.es/notame/ http://www.levi athan.es/notame /]</span><br /> <span style="color: #008000"> Por su reducido tamaño está pensado especialmente para dispositivos móviles.</span><br /> <span style="color: #008000"> Mediante el uso de cookies recuerda tu clave API de forma que solo tienes que introducirla una vez.</span><br /> <span style="color: #008000"> <u>Gnótame/Knótame (autor [http://meneame.net/user/jotape jotape] y Enrique)</u></span><br /> <span style="color: #008000"> Versión gráfica para entornos Gnome y KDE del programa escrito por jotape en Bash. Emplea zenity (instalado por defecto en muchas distribuciones Linux) para funcionar.</span><br /> <span style="color: #008000"> Una vez instalado se ejecuta desde el menú '''Aplicaciones -> Internet'''</span><br /> <span style="color: #008000"> Se ofrecen tanto paquetes .deb (para sistemas basados en Debian) como archivos .tar.gz</span><br /> <span style="color: #008000"> Más información y descarga en [http://jplopez.net/2007/04/22/gnotameknotame-02b-notamenet-en-debian/ http://jplopez. net/2007/04/22/ gnotameknotame- 02b-notamenet-e n-debian/]</span><br /> <span style="color: #008000"> <u>Nótame en Perl+GTK2 (autor [http://www.meneame.net/user/jjm jjm])</u></span><br /> <span style="color: #008000"> Otro pequeño programa para enviar notas desde el escritorio de Linux, para funcionar requiere los paquetes perl, gtk2, libgtk2-perl y libgtk2-gladexm l-perl.</span><br /> <span style="color: #008000"> Una vez instalado aparece un icono en la barra de tareas desde donde podemos enviar notas al Nótame.</span><br /> <span style="color: #008000"> Más información y descarga en [http://blackshell.usebox.net/archivo/1026.php http://blackshell.usebox.net/a rchivo/1026.php]</span><br />
+----
+<span style="color: #008000">Publicidad Adsense propia de los usuarios en el Menéame</span><br /> <span style="color: #008000"> Los usuarios pueden ganar un porcentaje de publicidad AdSense en las '''noticias publicadas enviadas por ellos''' con un método muy sencillo. En el perfil del usuario hay un campo para que él/ella ponga su código personal. Si el usuario de una noticia publicada tiene puesto este código, un porcentaje –que dependerá del valor del karma– del banner superior será con el código de ese usuario.</span><br /> <span style="color: #008000"> Ver [http://mnm.uib.es/gallir/posts/2006/10/27/843/ anuncio] y un [http://mi-blog.com/migue/2007/01/20/como-hacerse-rico-gracias-a-meneame-y-comprarse-un-ferrari-for-dummies/ manual] de parte de Miguel Ángel que nos enseña como registrar una cuenta adsense y posteriormente usarla en</span><br /> <br /> '''<span style="color: #ff0000">Aqui no pintan nada estos puntos , mover a wiki/codigo fuente o donde sea almacen/anecdota</span>'''<br /> <br /> <br />
+----
+<br /> [http://meneame.wikispaces.com/] rellenarla la portada de kla wiki con FAQ , debajo de kedadas<br />
+----
+[http://meneame.wikispaces.com/Bugs] ok tal como está<br />
+----
+[http://www.meneame.net/legal.php#contact] /quienes somos , traer aquí todo lo legal/tecnico de FAQ<br /> 
+
+# <span style="color: #008000">''¿Quién está detrás del menéame?''<br /> ''Comenzó como un proyecto personal y amateur de [http://gallir.wordpress.com/ Ricardo Galli], con la colaboración de [http://blog.bitassa.cat/ Benjamí Villoslada]. Ambos son socios fundadores de '''Menéame Comunicacions S.L''' (con sede en Sineu, Mallorca), la responsable legal y fiscal actual de los sitios web [http://www.meneame.net/ meneame.net], [http://mueveme.net/ mueveme.net] y [http://www.notame.net/ notame.net].''</span><br /> <span style="color: #808080">''<span style="color: #008000">Encontrarás los datos de '''contacto''' en [http://meneame.net/legal.php#contact la página de condiciones legales].</span> <span style="color: #ff0000">mover entero a</span>''</span><br /> <span style="color: #ff0000">[http://www.meneame.net/legal.php#contact]</span>
+# <span style="color: #008000">''¿Por qué? ¿para qué?''<br /> ''Está explicado en el apunte [http://mnm.uib.es/gallir/posts/2005/12/08/535/ ¿Qué y porqué el menéame?] del blog de Ricardo Galli.''</span>
+# <span style="color: #008000">''¿Por qué es tan similar a Digg?''<br /> ''Porque era un buen punto de partida, la interfaz e interacción con el usuario era simple y efectiva. ¿Por qué reinventar la rueda desde cero si ya está bastante redonda?''<br /> ''De todas formas el objetivo del menéame es distinto. No sólo se dan cuenta los que pueden votar anónimamente, también los autores de los apuntes enlazados que reciben notificación inmediata (trackbacks) y especialmente los autores que envían historias. Estos últimos notan las diferencias fundamentales, y cómo está todo pensado para facilitar el meneos de blogs más que de sitios genéricos.''<br /> ''El objetivo fundamental y diferencias con Digg están explicadas en [http://mnm.uib.es/gallir/posts/2005/12/08/535/ ¿Qué y porqué el menéame?]''</span>
+# <span style="color: #008000">====¿Cuáles son las diferencias fundamentales con Digg y otros servicios similares?====</span>
+<br /> 
+
+** <span style="color: #008000">Se permiten votos anónimos.</span>
+** <span style="color: #008000">La publicación de la noticia no sólo está basada en los votos (meneos), sino en el valor del karma de los usuarios que han votado.</span>
+** <span style="color: #008000">El sistema está específicamente programado para interactuar vía ''trackbacks'' con los sistemas de ''blogs'' existentes. En la mayoría de los casos detecta automáticamente las direcciones de ''trackback''.</span>
+** <span style="color: #008000">Hay diversos RSS, casi para todos los gustos, incluso de búsquedas personalizadas.</span>
+
+# <span style="color: #008000">''¿Qué software se usa?''<br /> ''El software está completamente desarrollado por Ricardo Galli, Benjamí Villoslada y colaboraciones de terceros.''</span>
+# <span style="color: #008000">''¿Será liberado el software?''<br /> ''[http://mnm.uib.es/gallir/posts/2005/12/12/541/ Ya está liberado]. En el pie de todas las páginas encontrarás el enlace para descargarlo. Tiene la licencia [http://www.affero.org/oagpl.html Affero General Public License].''</span>
+# <span style="color: #008000">''¿Dónde notificamos errores, problemas o sugerencias?''<br /> ''Ver la [http://www.meneame.net/legal.php#contact sección de contacto] en la condiciones legales y de uso.''</span>
+# <span style="color: #008000">''¿Dónde podemos seguir la evolución de los cambios al menéame?''<br /> ''En [http://websvn.meneame.net/ el SVN].''</span>
+# <span style="color: #008000">''Dices que el software no está acabado, ¿cuándo lo estará?''<br /> '''''Nunca'''. Un programa nunca está acabado. A nosotros nos está resultando divertido hacer estos programas que nos ayudan a resolver un problema inherente de los blogs personales, y al mismo tiempo pasarlo muy bien implementando chorradas que no tienen sentido o son impensables en la actual web donde predomina el eBusiness.''<br /> ''Las funcionalidades básicas están acabadas, faltan detalles, como las características que [[Sugerencias|solicitan los usuarios]].''</span>
+# <span style="color: #008000">''¿Cómo pensáis pagar los gastos?''<br /> ''Ya hay mucho tráfico, AdSense cubre los gastos y nos alcanzó para comprarnos varios Ferraris y un Panda de los nuevos, así que por ahora no hay peligro.''</span>
+# <span style="color: #008000">''¿Por qué una elefanta en el logo?''<br /> ''Un elefante se'' </span><br />  balanceaba meneaba sobre la tela de una araña Como veía que no se caía fue a buscar otro elefante. Dos elefantes se meneaban sobre la tela de una araña Como veían que no se caían Fueron a buscar otro elefante
+# <br /> 
+, traer ''datos personales'' de [http://meneame.wikispaces.com/Ayuda] etc<br /> <br /> <span style="color: #008000">Cancelación y rectificación de datos personales</span><br /> <span style="color: #008000">Cualquier usuario puede ejercer su derecho a cancelación y rectificación de datos personales modificando su ficha para escribir baja''nnn'' (o el texto que desee) en sus datos personales --donde ''nnn'' es un número aleatorio para no coincidir con otras cancelaciones y rectificaciones .</span><br /> <br /> <span style="color: #008000">El usuario puede rectificar o cancelar sus datos '''en cualquier momento y sin pedirlo a los administradores de menéame,''' si así lo desea. Porque en menéame apenas pedimos datos personales, nos resulta complicado saber si el usuario que solicita la cancelación o rectificación es realmente el titular de los datos. Por este motivo, es más seguro y efectivo que sea el propio usuario quien rectifique sus propios datos personales. Sólo el usuario real tiene la contraseña de su cuenta, puesto que este dato tampoco es visible --por cuestiones de seguridad-- para los administradores de menéame.</span><br /> <br /> <span style="color: #008000">'''No se pueden borrar las entradas de fichas de usuarios del menéame''', ya que sus votos, envíos y comentarios (que son ''textos públicos'' y no ''datos personales'') quedarían huérfanos. No podríamos mantener la coherencia con los votos y comentarios de otros usuarios. Los ''textos públicos'' seguirán en menéame --tal como se aceptaron todos los usuarios al abrir su cuenta-- aunque, por supuesto, '''es posible cancelar y rectificar los ''datos personales''.'''</span><br /> <br /> <span style="color: #008000">Este proceso puede automatizarse desde la opción de '''darse de baja''' del propio [[perfil]] del cada usuario. Para acceder a esta opción tenemos que hacer clic en el enlace a modificar datos que aparece en el perfil de cada usuario.</span><br /> <span style="color: #008000">Este comando cambia los datos personales, borra el avatar y borra las notas de ese usuario. '''NO''' borra ninguna noticia o comentario enviado por el usuario por los motivos antes explicados.</span><br /> '''------------------------------------------------------------------------------------------------------------------------------------------------'''<br /> <br /> <br /> <br /> 
+==Nótame intuitivo en portada==
+<br />  Sencillamente es que el nótame en la portada sea más notorio, muchos meneantes desconocen por completo su existencia. La caja del nótame estaría en la portada (veo que hay espacio) o al menos en "Pendientes" o en ambas con un texto introductorio que explique para qué sirve.<br /> <br /> [[Image:20110222191657.jpg|20110222191657.jpg]]<br />  Esto es parte de lo que aparece en la [http://jordisan.net/blog/2011/meneame-y-su-portada-una-propuesta-de-rediseno propuesta de Jordisan] y es lo que más interesante me pareció.<br /> <br /> <span class="membersnap">- [http://www.wikispaces.com/user/view/ffuentes_ [File:http://www.wikispaces.com/user/pic/ffuentes_-lg.jpg ffuentes_]] [http://www.wikispaces.com/user/view/ffuentes_ ffuentes_]</span><br /> <br /> <br />
+----
+<br /> 
+==Portada Internacional==
+<br />  Así como algunos medios tradicionales españoles como El País y El Mundo, Menéame podría tener una portada alternativa con menos contenido político o muy local de España cuando alguien ingrese desde América. Se podrían dejar categorías desactivadas como "actualidad, política" por ejemplo o bien utilizar un algoritmo.<br />  La idea es que usuarios de Latinoamérica entren a una portada que no les haga sentir demasiado ajenos.<br /> <br /> <span class="membersnap">- [http://www.wikispaces.com/user/view/ffuentes_ [File:http://www.wikispaces.com/user/pic/ffuentes_-lg.jpg ffuentes_]] [http://www.wikispaces.com/user/view/ffuentes_ ffuentes_]</span><br /> <br />
+----
+<br /> <br /> <br /> 
+= =
+= =
+=[[Implementadas|Ya Implementadas]]=
+
+----
+ Cuando se añada una sugerencia, firmarla, se hace añadiendo " ~ ~ ~ ~"(sin los espacios entre cada ~), siempre y cuando uno este logueado en este sistema, de lo contrario al menos añadir el nombre de usuario en Meneame . Sólo firmar en esta sección y en '''Bugs''' . En el resto del Wiki no es </div>
