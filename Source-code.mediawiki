@@ -1,0 +1,12 @@
+<div id="content_view" class="wiki" style="display: block"> Files and links to the Meneame source code.<br />  (ver esta página [[Codigo fuente|en castellano]])<br />
+----
+
+* Download [http://svn.meneame.net/index.cgi/branches/version2/ source code]. The source code is licensed under the [http://www.affero.org/oagpl.html Affero GPL].
+<br /> 
+==Development==
+
+----
+ Here you can ask for changes in the development of the source code, make suggestions, send patches, etc.<br /> <br /> 
+
+* Add your suggestion...
+</div>
