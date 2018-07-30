@@ -1,0 +1,185 @@
+<div id="content_view" class="wiki" style="display: block"> Here you will find the .po files and translations for Menéame.<br />  (ver esta página [[Traducciones|en castellano]])<br />
+----
+
+* Last version of the English .po file:: [http://meneame.wikispaces.com/file/detail/messages.po messages.po] Original file in spanish [http://websvn.meneame.net/filedetails.php?repname=meneame&path=%2Fbranches%2Fversion4%2Fwww%2Ftranslations%2Fmessages.po messages.po] - Version 4
+<br /> <br /> 
+{| class="wiki_table"
+| '''Language'''<br />
+| '''Version'''<br />
+| '''State'''<br />
+| '''Translation'''<br />
+| '''Revision'''<br />
+| '''Publication'''<br />
+| '''File'''<br />
+| '''Link'''<br />
+|-
+| Arabic (لعربية)<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|-
+| Basque (''euskara'')<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|-
+| Catalan (''català'')<br />
+| 0.3<br />
+| ''final''<br />
+| <span class="membersnap">- [http://www.wikispaces.com/user/view/benjami [File:http://www.wikispaces.com/user/pic/benjami-lg.jpg benjami]] [http://www.wikispaces.com/user/view/benjami benjami]</span> (08/MAR/2006)<br />
+| <br />
+| <br />
+|
+[http://blog.bitassa.cat/arxiu/2006/03/08/420/ blog]<br />
+|
+[http://blog.bitassa.cat/arxiu/2006/03/08/420/ blog]<br />
+|-
+| Dutch (''nederlands'')<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|-
+| Esperanto (''esperanto'')<br />
+| svn r1340-2<br />
+| ''for revision''<br />
+| <span class="membersnap">- [http://www.wikispaces.com/user/view/LaPingvino [File:http://www.wikispaces.com/user/pic/LaPingvino-lg.jpg LaPingvino]] [http://www.wikispaces.com/user/view/LaPingvino LaPingvino]</span> (02/FEB/2009)<br />
+| <br />
+| <br />
+|
+[http://meneame.wikispaces.com/file/view/meneame-eo.po file]<br />
+| <br />
+|-
+| English<br />
+| 4<br />
+| ''for revision''<br />
+| (Jimmy Sailo) (09/JUN/2011)<br />
+| <br />
+| <br />
+|
+[http://meneame.wikispaces.com/file/detail/messages.po file]<br />
+| <br />
+|-
+| French (''français'')<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|-
+| Galician (''galego'')<br />
+| 0.1<br />
+| ''for revision''<br />
+| <span class="membersnap">- [http://www.wikispaces.com/user/view/chuza [File:http://www.wikispaces.com/user/pic/chuza-lg.jpg chuza]] [http://www.wikispaces.com/user/view/chuza chuza]</span> (27/MAR/2006)<br />
+| <br />
+| <br />
+|
+[http://meneame.wikispaces.com/space/showimage/meneame-ga.po file]<br />
+|
+[http://chuza.org/ Chuza!]<br />
+|-
+| German (''deutsch'')<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|-
+| Hebrew (עברית)<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|-
+| Italian (''italiano'')<br />
+| 0.2<br />
+| ''for revision''<br />
+| <span class="membersnap">- [http://www.wikispaces.com/user/view/marrajo [File:http://www.wikispaces.com/user/pic/marrajo-lg.jpg marrajo]] [http://www.wikispaces.com/user/view/marrajo marrajo]</span> (27/MAR/2006)<br />
+| <br />
+| <br />
+|
+[http://meneame.wikispaces.com/space/showimage/meneame-it.po file]<br />
+| <br />
+|-
+| Japanese (日本語)<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|-
+| Polish (Polski)<br />
+| 1.1<br />
+| ''for revision''<br />
+| <span class="membersnap">- [http://www.wikispaces.com/user/view/radek [File:http://www.wikispaces.com/user/pic/radek-lg.jpg radek]] [http://www.wikispaces.com/user/view/radek radek]</span> (08/JUL/2006)<br />
+| <br />
+| <br />
+|
+[http://laduj.pl/meneame.po file]<br />
+|-
+| Portuguese (''português'')<br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+| <br />
+|-
+| Spanish (español)<br />
+| 1.0<br />
+| ''original''<br />
+| (03/JUL/2006)<br />
+| <br />
+| <br />
+|
+[http://meneame.net/libs/languages/meneame.po meneame.po]<br />
+|
+[http://meneame.net Menéame]<br />
+|}
+<br />  The .po files (obtained with [http://es.wikipedia.org/wiki/Gettext gettext]) can be translated using [http://www.poedit.org/ Poedit] or [http://freshmeat.net/projects/kbabel/ KBabel].<br /> <br /> 
+===How to collaborate:===
+
+# Take a look at the discussion of the page. If nobody has requested the translation, leave a message to inform everyone you are going to start translating.
+# Add the ''in process'' state, your username and the date you started translating in the '''Translation''' field.
+# Once the translation is finished change the state to ''for revision'', write the new date and specify the file version*. Upload the file (from the section '''Manage Space''') and link to it in the '''File''' field. You can also link to a page where the file is available if you want to moderate that language translation.
+<br />  The revision and final version publication procedure works the same way. Note that '''the same person can't translate and proof-read the text'''. We do this in order to reduce the number of mistakes in a translation. Ideally, the translation should be read by a native of that language before publishing it.<br /> <br /> '''After a week without progress it is assumed that the translation is stalled and other people can assume the task.'''<br /> <br /> '''Possible states''': ''in progress'' | ''for revision'' | ''final''<br />
+----
+==Versions==
+<br />  The language file version (which is set only when the translation is finished) has always the same version number as the Meneame code (current version: 1.X). Decimals indicate the number of proof-readings the file has undergone. For example: a final language file for Meneame version 1.X with 53 revisions will be named as 1.53. If the Meneame version changes (to 2.0, for example) and the text chains remain the same, the language file version will automatically become 2.0, which reflects the compatibility with the Meneame version<br />  In case you have doubts about version numbering use the discussion of this page.<br />
+----
+==Short instructions for translation testing==
+
+# Make sure the locales you are about to test are correctly configured in your server in /etc/locale.gen (in Debian you can do this by executing dpkg-reconfigure locales). For example, if you are going to test the English file, check there is an alias for en_US.
+# To keep it tidy, make a copy of the original meneame.po file which is located in libs/languages folder to the lib/languages/en folder (for English).
+# You can translate there. You just have to add the target text to the msgstr line.
+# Run: msgfmt -o meneame.mo meneame.po
+# Move the meneame.mo file to the libs/languages/en/LC_MESSAGES subfolder.
+# Add the following lines to config.php (global configuration) or to the domain_name-local.php (local cofiguration, higher priority than global).
+putenv ('LANGUAGE=en_US');<br />  setlocale(LC_ALL, 'en_US');<br />  bindtextdomain ('meneame', mnminclude.'/languages');<br />  textdomain('meneame');<br /> <br />  Now you should see the messages in the target language. If not:<br /> 
+
+* check the server has the proper locales and alias
+* check if PHP is compiled with GNU gettext (in Debian, it already is)
+* check the alias are in /etc/locale.gen and the meneame.mo file in the LC_MESSAGES de libs/languages/en subfolder
+</div>
