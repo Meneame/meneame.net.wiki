@@ -1,0 +1,7 @@
+<div id="content_view" class="wiki" style="display: block"> Artículos de Menéame<br />
+----
+<br />  Tiendas con artículos menéame:<br /> <br /> 
+
+* [http://115499.spreadshirt.net Spreadshirt] (Europa)
+* [http://www.cafepress.com/meneame Cafepress] (USA)
+<br /> '''''Nota importante:''' las tiendas son lugares externos a menéame y la licencia de uso, tratamiento de datos personales, etc. son las de cada lugar.''</div>
