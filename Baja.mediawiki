@@ -1,0 +1,16 @@
+<div id="content_view" class="wiki" style="display: block">
+='''Darse de baja o modificar su perfil de Menéame desde <span style="color: #00ffff">Twitter</span>, <span style="color: #0047ff">Facebook </span>o Google+'''=
+<br /> 
+
+# ====Primero hacer login en la cuenta de <span style="color: #00ffff; font-size: 1.066em">Twitter</span><span style="font-size: 1.066em">, </span><span style="color: #0047ff; font-size: 1.066em">Facebook </span><span style="font-size: 1.066em">o </span>'''<span style="font-size: 1.066em">Google+</span>'''<span style="font-size: 1.066em"> que se usó para registrarse en Menéame, es decir: abrir el navegador con </span><span style="color: #00ffff; font-size: 1.066em">Twitter</span><span style="font-size: 1.066em">, </span><span style="color: #0047ff; font-size: 1.066em">Facebook </span><span style="font-size: 1.066em">o </span>'''<span style="font-size: 1.066em">Google+</span>''' <span style="font-size: 13px">y entrar con su usuario.</span>====
+# NO CERRAR SU CUENTA EN SU RED SOCIAL
+# <span style="font-size: 1.066em">Ir a la página de login de Menéame (sin cerrar la ventana con la cuenta de </span><span style="color: #00ffff; font-size: 1.066em">Twitter</span><span style="font-size: 1.066em">/</span><span style="color: #0047ff; font-size: 1.066em">Facebook</span><span style="font-size: 1.066em">/</span>'''<span style="font-size: 1.066em">Google+</span>'''<span style="font-size: 1.066em">). </span>
+# <span style="font-size: 1.066em">IMPORTANTE: No poner ningún dato en usuario o contraseña</span>
+# <span style="font-size: 1.066em">Hacer “click” en el icono del programa desde el que se registraron (</span><span style="color: #00ffff; font-size: 1.066em">'''Twitter'''</span>'''<span style="font-size: 1.066em">,</span>''' <span style="color: #0047ff; font-size: 1.066em">'''Facebook''' </span>'''<span style="font-size: 1.066em">o Google+)</span>'''
+<br /> <br /> [[Image:login.png|login.png]]<br /> <br /> <br /> <br /> 
+====Para darse de baja o modificar opciones de su perfil, solo falta Ir a la opción de====
+<br /> <br /> <div style="text-align: center">[[Image:modificar.png|modificar.png]]</div><br /> <br /> 
+====Abajo del perfil saldrá la opción de====
+<br /> [[Image:deshabilitar.png|deshabilitar.png]]<br /> <br /> <br /> 
+====Marcar “'''sí, quiero deshabilitarla'''” y click en “'''deshabilitar cuenta'''”.====
+</div>
