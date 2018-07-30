@@ -1,0 +1,53 @@
+<div id="content_view" class="wiki" style="display: block"><div id="toc">
+=Table of Contents=
+<div style="margin-left: 1em">[[#Perfil|Perfil]]</div><div style="margin-left: 2em">[[#Perfil-Datos|Datos]]</div><div style="margin-left: 3em">[[#Perfil-Datos-Usuario|Usuario]]</div><div style="margin-left: 3em">[[#Perfil-Datos-Nombre|Nombre]]</div><div style="margin-left: 3em">[[#Perfil-Datos-Bio|Bio]]</div><div style="margin-left: 3em">[[#Perfil-Datos-IM/email|IM/email]]</div><div style="margin-left: 3em">[[#Perfil-Datos-Sitio web|Sitio web]]</div><div style="margin-left: 3em">[[#Perfil-Datos-Desde|Desde]]</div><div style="margin-left: 3em">[[#Perfil-Datos-Clave API|Clave API]]</div><div style="margin-left: 3em">[[#Perfil-Datos-Karma|Karma]]</div><div style="margin-left: 3em">[[#Perfil-Datos-Ranking|Ranking]]</div><div style="margin-left: 3em">[[#Perfil-Datos-Noticias enviadas|Noticias enviadas]]</div><div style="margin-left: 3em">[[#Perfil-Datos-Entropía|Entropía]]</div><div style="margin-left: 3em">[[#Perfil-Datos-Noticias publicadas|Noticias publicadas]]</div><div style="margin-left: 3em">[[#Perfil-Datos-Comentarios|Comentarios]]</div><div style="margin-left: 3em">[[#Perfil-Datos-Notas|Notas]]</div><div style="margin-left: 3em">[[#Perfil-Datos-Número de votos|Número de votos]]</div><div style="margin-left: 2em">[[#Perfil-Geolocalización|Geolocalización]]</div><div style="margin-left: 2em">[[#Perfil-Preferencias básicas|Preferencias básicas]]</div><div style="margin-left: 2em">[[#Perfil-Categorías|Categorías ]]</div><div style="margin-left: 2em">[[#Perfil-Modificación de datos|Modificación de datos]]</div><div style="margin-left: 3em">[[#Perfil-Modificación de datos-Añadir un avatar|Añadir un avatar]]</div><div style="margin-left: 3em">[[#Perfil-Modificación de datos-Opciones de visualización|Opciones de visualización]]</div><div style="margin-left: 3em">[[#Perfil-Modificación de datos-Modificación de clave|Modificación de clave]]</div><div style="margin-left: 2em">[[#Perfil-Deshabilitar cuenta|Deshabilitar cuenta]]</div></div>
+=Perfil=
+<br />  El perfil de un usuario de Menéame contiene información detallada de la actividad de dicho usuario. Todo el mundo puede acceder al perfil de cualquiera, pero la información que se observa depende de si es el perfil propio o el de otro.<br /> <br />  A tu propio perfil puedes entrar desde <span class="wiki_link_ext">[http://meneame.net/user.php]</span>o desde la parte derecha de la barra superior de cualquier página de Menéame, haciendo click en tu nick. Una vez dentro, hay diferentes apartados. Si has escrito alguna nota en el [http://meneame.net/notame/ nótame], será lo primero que aparezca, justo encima de la caja de información personal. En la pestaña "Modificar Perfil" está el enlace que debes pinchar si quieres modificar tus datos.<br /> <br /> 
+==Datos==
+ Los datos que puedes ver en esa caja de información personal son:<br /> <br /> 
+===Usuario===
+ Muestra el nick (con un enlace a tu propia web si la has añadido en el apartado correspondiente), la id. (tu número de usuario) y tu ''status'' (usuario normal o [[Karma#toc5|special]]). El resto de los usuarios que entren en tu perfil solo verán el nick y un icono para convertirte en su amigo.<br /> <br /> 
+===Nombre===
+ Si no has puesto ninguno, este campo no aparecerá. Si lo has hecho, será visible para todos los usuarios. No tienes obligación de hacerlo y nadie te puede exigir que utilices tu nombre real; del mismo modo, nadie te puede prohibir hacerlo.<br /> <br /> 
+===Bio===
+ En este recuadro puedes poner un poco de información sobre ti. Es texto libre, como en notas y comentarios, pero no acepta etiquetas html.<br /> <br /> 
+===IM/email===
+ Aquí podrás ver el email que has puesto para conectarte por [[jabber]] o Gtalk a la fisgona (mensajería instantánea). Esta información solo es visible por el propio usuario.<br /> <br /> 
+===Sitio web===
+ Muestra un enlace al blog/web que hayas añadido (y lo enlaza también desde tu nick). Es información pública y el campo no aparece si está vacío.<br /> <br /> 
+===Desde===
+ En este apartado se puede comprobar la fecha de ingreso a Menéame de cualquier usuario. Es público y automático (no se puede editar).<br /> <br /> 
+===Clave API===
+ La clave API de cada usuario es privada y no se muestra a los demás. Su utilidad está explicada en [http://meneame.wikispaces.com/Ayuda#toc13].<br /> <br /> 
+===Karma===
+ Muestra tu karma final. Entre paréntesis puedes acceder a un [[Karma#toc4|cálculo más detallado]] (solo puedes acceder al detalle de tu propio karma).<br /> <br /> 
+===Ranking===
+ Este campo indica tu posición respecto al resto de usuarios en función de tu karma. Si éste es igual a 20, tu ranking será #1 independientemente de cuántos usuarios tengan el mismo karma; el primer usuario con menos de karma 20 aparecerá en el ranking con la posición siguiente al número de usuarios de karma máximo. Es meramente informativo y también es un dato público.<br /> <br /> 
+===Noticias enviadas===
+ El número de noticias que hayas enviado desde que ingresaste a Menéame se mostrará de manera automática en este apartado y será visible para los demás.<br /> <br /> 
+===Entropía===
+ Es el coeficiente de diversidad de tus envíos. Cuanto más variadas sean las fuentes que meneas, mayor será la [[Ayuda#toc5|entropía]].<br /> <br /> 
+===Noticias publicadas===
+ Otro apartado automático. En él aparece el número de noticias enviadas por ti que han subido a portada (entre paréntesis se muestra el porcentaje de publicadas respecto a enviadas)<br /> <br /> 
+===Comentarios===
+ Muestra el número total de comentarios realizados desde tu ingreso en la web.<br /> <br /> 
+===Notas===
+ Aquí aparece el número de notas que has escrito en el [http://meneame.net/notame/ nótame]. Las notas desaparecen al deshabilitar la propia cuenta.<br /> <br /> 
+===Número de votos===
+ Solo se muestra el número de votos totales realizados en los últimos meses.<br /> <br /> 
+==Geolocalización==
+ Si te apetece, puedes ubicarte en el mapa. Funciona como Google Maps: puedes añadir coordenadas, si las conoces, o buscar por su nombre el sitio que deseas que aparezca.<br /> <br /> 
+==Preferencias básicas==
+ Si marcas la casilla, al hacer click en los enlaces de las noticias se te abrirán con una barra superior que te permite votar directamente sin tener que volver al meneo.<br /> [[Image:barra.png|barra.png]]<br /> 
+==Categorías [[Image:categorias.png|categorias.png]]==
+ En este apartado de tu perfil puedes seleccionar todas las categorías o únicamente las que prefieras ver tanto en pendientes como en portada.<br /> <br /> 
+==Modificación de datos==
+ Como ya se ha mencionado, en el paréntesis que aparece a la derecha de información personal puedes acceder a tus datos para [http://meneame.net/profile.php modificarlos]. Desde ahí puedes cambiar cualquiera de los apartados con posibilidad de edición (nick de usuario, nombre, correo electrónico, página web, email para mensajería instantánea, etc). Cualquier cambio realizado no será efectivo hasta que pulses en la casilla de actualizar, al final de la primera caja.<br /> <br /> 
+===Añadir un avatar===
+ Puedes añadirlo/modificarlo desde la página de tu perfil, o también desde la pestaña "modificar perfil", en el apartado avatar, pinchando en "examinar" (o "seleccionar archivo", según el navegador que utilices). El avatar debe ser una imagen cuadrada en jpeg, gif o png de no más de 100 KB, sin transparencias. Procura utilizar imágenes que no violen las normas del sitio.<br /> <br /> 
+===Opciones de visualización===
+ Si activas la casilla de "mostrar todos los comentarios" podrás leer cualquiera que aparezca en gris, sin necesidad de pinchar en "ver comentario" de cada vez. Activa esta casilla bajo tu responsabilidad.<br /> <br /> 
+===Modificación de clave===
+ Si deseas cambiar tu contraseña, deberás escribirla dos veces y pulsar en actualizar. No es necesario que escribas la contraseña cada vez que modifiques un dato.<br /> <br /> 
+==Deshabilitar cuenta==
+ Si seleccionas la casilla de deshabilitar cuenta y haces click en "sí, quiero deshabilitarla", te darás de baja de Menéame. Tu nick será sustituido por tu id entre guiones (ejemplo: --000000--), tus comentarios ya no se podrán votar y tu avatar y notas desaparecerán. No se borran los votos, las noticias enviadas ni los comentarios realizados. Está explicado en [http://meneame.wikispaces.com/Ayuda#toc0]. </div>
