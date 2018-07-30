@@ -1,0 +1,253 @@
+<div id="content_view" class="wiki" style="display: block"> Ayuda para el uso de Menéame.<br />  Este sitio es para dar ayuda a los '''usuarios''' de Menéame. Para ayuda a los '''desarrolladores''' acudir a la sección [[Codigo fuente|Código Fuente]]. Gracias.<br />
+----
+<br /> <div id="toc">
+=Table of Contents=
+<div style="margin-left: 2em">[[#x-Cancelación y rectificación de datos personales|Cancelación y rectificación de datos personales]]</div><div style="margin-left: 2em">[[#x-Guía para el uso de emoticones|Guía para el uso de emoticones]]</div><div style="margin-left: 2em">[[#x-¿Qué es la fisgona?|¿Qué es la fisgona?]]</div><div style="margin-left: 2em">[[#x-Como insertar un avatar en el perfil.|Como insertar un avatar en el perfil.]]</div><div style="margin-left: 2em">[[#x-Como poner las etiquetas|Como poner las etiquetas]]</div><div style="margin-left: 2em">[[#x-¿Qué es eso de la entropía?|¿Qué es eso de la entropía?]]</div><div style="margin-left: 2em">[[#x-Bookmarklets|Bookmarklets]]</div><div style="margin-left: 3em">[[#x-Bookmarklets-Enviar a meneame|Enviar a meneame]]</div><div style="margin-left: 3em">[[#x-Bookmarklets-Cambiar el icono de un bookmarklet|Cambiar el icono de un bookmarklet]]</div><div style="margin-left: 2em">[[#x-Motores de búsqueda para Mozilla Firefox|Motores de búsqueda para Mozilla Firefox]]</div><div style="margin-left: 2em">[[#x-Botón para Google Toolbar 4 (solo Internet Explorer)|Botón para Google Toolbar 4 (solo Internet Explorer)]]</div><div style="margin-left: 2em">[[#x-Extensión para Firefox|Extensión para Firefox]]</div><div style="margin-left: 2em">[[#x-FeedFlare|FeedFlare]]</div><div style="margin-left: 2em">[[#x-Clave API (API-Key)|Clave API (API-Key)]]</div><div style="margin-left: 2em">[[#x-Configuración XSS de NoScript|Configuración XSS de NoScript]]</div><div style="margin-left: 2em">[[#x-Aplicaciones externas que emplean la clave API.|Aplicaciones externas que emplean la clave API.]]</div><div style="margin-left: 2em">[[#x-Publicidad Adsense propia de los usuarios en el Menéame|Publicidad Adsense propia de los usuarios en el Menéame]]</div><div style="margin-left: 3em">[[#toc17| ]]</div></div>
+==Cancelación y rectificación de datos personales==
+<br />  Cualquier usuario puede ejercer su derecho a cancelación y rectificación de datos personales modificando su ficha para escribir baja''nnn'' (o el texto que desee) en sus datos personales --donde ''nnn'' es un número aleatorio para no coincidir con otras cancelaciones y rectificaciones .<br /> <br />  El usuario puede rectificar o cancelar sus datos '''en cualquier momento y sin pedirlo a los administradores de menéame,''' si así lo desea. Porque en menéame apenas pedimos datos personales, nos resulta complicado saber si el usuario que solicita la cancelación o rectificación es realmente el titular de los datos. Por este motivo, es más seguro y efectivo que sea el propio usuario quien rectifique sus propios datos personales. Sólo el usuario real tiene la contraseña de su cuenta, puesto que este dato tampoco es visible --por cuestiones de seguridad-- para los administradores de menéame.<br /> <br /> '''No se pueden borrar las entradas de fichas de usuarios del menéame''', ya que sus votos, envíos y comentarios (que son ''textos públicos'' y no ''datos personales'') quedarían huérfanos. No podríamos mantener la coherencia con los votos y comentarios de otros usuarios. Los ''textos públicos'' seguirán en menéame --tal como se aceptaron todos los usuarios al abrir su cuenta-- aunque, por supuesto, '''es posible cancelar y rectificar los ''datos personales''.'''<br /> <br />  Este proceso puede automatizarse desde la opción de '''darse de baja''' del propio [[perfil]] del cada usuario*. Para acceder a esta opción tenemos que hacer clic en el enlace a modificar datos que aparece en el perfil de cada usuario.<br /> <br />  Este comando cambia los datos personales, borra el avatar y borra las notas de ese usuario. '''NO''' borra ninguna noticia o comentario enviado por el usuario por los motivos antes explicados.<br /> <br />  *En caso de haberse registrado desde otros portales (twitter, facebook, google+ ...) consultar [[Baja|baja]]<br /> <br />
+----
+==Guía para el uso de emoticones==
+<br />  Estas son las equivalencias de texto de los emoticones que se utilizan en Menéame. (Nuevos emojis [https://www.meneame.net/notame/2050382] añadidos:)<br /> 
+{| class="wiki_table"
+|
+<div style="text-align: center">[[Image:smiley.gif|smiley.gif]]</div>
+|
+<div style="text-align: center">[[Image:wink.gif|wink.gif]]</div>
+|
+<div style="text-align: center">[[Image:cheesy.gif|cheesy.gif]]</div>
+|
+<div style="text-align: center">[[Image:grin.gif|grin.gif]]</div>
+|
+<div style="text-align: center">[[Image:angry.gif|angry.gif]]</div>
+|
+<div style="text-align: center">[[Image:sad.gif|sad.gif]]</div>
+|
+<div style="text-align: center">[[Image:shocked.gif|shocked.gif]]</div>
+|
+<div style="text-align: center">[[Image:cool.gif|cool.gif]]</div>
+|
+<div style="text-align: center">[[Image:huh.gif|huh.gif]]</div>
+|
+<div style="text-align: center">[[Image:rolleyes.gif|rolleyes.gif]]</div>
+|
+<div style="text-align: center">[[Image:tongue.gif|tongue.gif]]</div>
+|
+<div style="text-align: center">[[Image:embarassed.gif|embarassed.gif]]</div>
+|
+<div style="text-align: center">[[Image:lipsrsealed.gif|lipsrsealed.gif]]</div>
+|
+<div style="text-align: center">[[Image:undecided.gif|undecided.gif]]</div>
+|
+<div style="text-align: center">[[Image:kiss.gif|kiss.gif]]</div>
+|
+<div style="text-align: center">[[Image:cry.gif|cry.gif]]</div>
+|
+<div style="text-align: center">[[Image:laugh.gif|laugh.gif]]</div>
+|
+<div style="text-align: center">[[Image:confused.gif|confused.gif]]</div>
+|
+<div style="text-align: center">[[Image:blank.gif|blank.gif]]</div>
+|
+<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/palm.gif external image palm.gif]</div>
+|
+<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/wow.gif external image wow.gif]</div>
+|
+<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/shame.gif external image shame.gif]</div>
+|
+<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/fu.gif external image fu.gif]</div>
+|
+<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/goat.gif external image goat.gif]</div>
+|
+<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/wall.gif external image wall.gif]</div>
+|
+<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/trollface2.gif external image trollface2.gif]</div>
+|
+<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/hug.gif external image hug.gif]</div>
+|
+<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/shit.gif external image shit.gif]</div>
+| VIEJOS<br />
+|-
+|
+<div style="text-align: center">[[Image:smiley.png|smiley.png]]</div>
+|
+<div style="text-align: center">[[Image:wink.png|wink.png]]</div>
+|
+<div style="text-align: center">[[Image:cheesy.png|cheesy.png]]</div>
+|
+<div style="text-align: center">[[Image:grin.png|grin.png]]</div>
+|
+<div style="text-align: center">[[Image:angry.png|angry.png]]</div>
+|
+<div style="text-align: center">[[Image:sad.png|sad.png]]</div>
+|
+<div style="text-align: center">[[Image:shocked.gif|shocked.gif]]</div>
+|
+<div style="text-align: center">[[Image:cool.png|cool.png]]</div>
+|
+<div style="text-align: center">[[Image:huh.png|huh.png]]</div>
+|
+<div style="text-align: center">[[Image:roll.gif|roll.gif]]</div>
+|
+<div style="text-align: center">[[Image:tongue.png|tongue.png]]</div>
+|
+<div style="text-align: center">[[Image:oops.png|oops.png]]</div>
+|
+<div style="text-align: center">[[Image:lipssealed.png|lipssealed.png]]</div>
+|
+<div style="text-align: center">[[Image:undecided.png|undecided.png]]</div>
+|
+<div style="text-align: center">[[Image:kiss.gif|kiss.gif]]</div>
+|
+<div style="text-align: center">[[Image:cry.gif|cry.gif]]</div>
+|
+<div style="text-align: center">[[Image:lol.gif|lol.gif]]</div>
+|
+<div style="text-align: center">[[Image:confused.png|confused.png]]</div>
+|
+<div style="text-align: center">[[Image:blank.png|blank.png]]</div>
+|
+<div style="text-align: center">[[Image:palm.png|palm.png]]</div>
+|
+<div style="text-align: center">[[Image:wow.png|wow.png]]</div>
+|
+<div style="text-align: center">[[Image:shame.png|shame.png]]</div>
+|
+<div style="text-align: center">[[Image:ffu.png|ffu.png]]</div>
+|
+<div style="text-align: center">[[Image:goatse.png|goatse.png]]</div>
+|
+<div style="text-align: center">[[Image:wall.gif|wall.gif]]</div>
+|
+<div style="text-align: center">[[Image:troll.png|troll.png]]</div>
+|
+<div style="text-align: center">[[Image:hug.png|hug.png]]</div>
+|
+<div style="text-align: center">[[Image:shit.png|shit.png]]</div>
+| '''NUEVOS'''<br />
+|-
+| :-)<br />
+| ;-)<br />
+| :-><br />
+| :-D<br />
+| >:-(<br />
+| :-(<br />
+| :-O<br />
+| 8-)<br />
+| ?:-(<br />
+| :roll:<br />
+| :-P<br />
+| :oops:<br />
+| :-X<br />
+| :-/<br />
+| :-*<br />
+| :cry:<br />
+| :lol:<br />
+| :-S<br />
+| :-|<br />
+| :palm:<br />
+| :wow:<br />
+| :shame:<br />
+| :ffu:<br />
+| :goatse:<br />
+| :wall:<br />
+| :troll:<br />
+| :hug:<br />
+| :shit:<br />
+| <br />
+|-
+| :)<br />
+| ;)<br />
+| :><br />
+| {grin}<br />
+| >:(<br />
+| :(<br />
+| <br />
+| <br />
+| ?(<br />
+| <br />
+| <br />
+| <:(<br />
+| <br />
+| :/<br />
+| :*<br />
+| :'(<br />
+| xD<br />
+| :S<br />
+| :|<br />
+| <br />
+| o_o<br />
+| ¬¬<br />
+|}
+
+----
+==¿Qué es la fisgona?==
+<br />  Tienes toda la información que puedas necesitar en [http://meneame.wikispaces.com/fisgona].<br /> <br />
+----
+<br /> 
+==Como insertar un avatar en el perfil.==
+<br />  Para insertar tu propio avatar en menéame lo único que has de hacer es ir a modificar tu [[perfil]], y subes tu imagen.<br /> <br />  Consideraciones : El avatar debe ser una imagen cuadrada en jpeg, gif o png de no más de 100 KB, sin transparencias<br /> <br />
+----
+==Como poner las etiquetas==
+<br />  Para poner etiquetas a tu noticia, pon varias palabras que la identifiquen, <u>separadas por comas</u>.<br /> [[Etiquetas|Aqui]] tienes explicado un poco mejor su utilización.<br /> <br />
+----
+<br /> 
+==¿Qué es eso de la entropía?==
+<br />  Un autor tiene mayor entropía cuando más diversidad de sitios envía, así, tendrá 100% (ó 1) si todas las noticias que envió son de webs diferentes y 0% (ó 0) si todas apuntan al mismo sitio –todo un spammer o máquina RSS–. (Ver [http://gallir.wordpress.com/2012/11/04/calculo-comparativo-de-la-diversidad-de-votos-mediante-densidad-de-grafos/ artículo sobre cálculo de la diversidad de votos])<br /> <br />
+----
+==Bookmarklets==
+<br />  Un [http://es.wikipedia.org/wiki/Bookmarklet bookmarklet] es un marcador que, en lugar de apuntar a una dirección [http://es.wikipedia.org/wiki/URL URL], hace referencia a pequeña porción de código [http://es.wikipedia.org/wiki/JavaScript JavaScript] para ejecutar ciertas tareas automáticamente , como por ejemplo:<br /> 
+
+* Cambiar el diseño de la página (el tamaño de letra o los colores, quitar el fondo, etc).
+* Mostrar información de [http://es.wikipedia.org/wiki/Hiperenlace enlaces], imágenes, formularios, etc.).
+* Abrir una consulta directamente en un motor de búsqueda o acerca del texto que hayamos seleccionado.
+* Y mucho más...
+<br />  Algunos desarrolladores han creado bookmarklets para interactuar con meneame.net.<br /> <br /> 
+===Enviar a meneame===
+<br />  Envía la URL de la web que estés visitando actualmente a meneame.net<br /> <br /> [http://86400.es/2008/02/25/menealo-plugin-de-wordpress-para-autopromocionar-lo-que-te-meneen/]<br /> <br /> [http://mecongratula.es/2011/06/los-mejores-plugins-social-media-para-wordpress/]<br /> <br /> [http://www.palimpalem.com/tools/phpBB2/viewtopic.php?f=13&t=16193]<br /> <br /> <br /> 
+===Cambiar el icono de un bookmarklet===
+<br />  Por defecto un enlace en la barra de marcadores toma como icono el archivo favicon.ico del sitio donde apunta. Esto funciona bien cuando son enlaces normales como [http://www.google.com/ http://www.google.com] o [http://www.meneame.net/ http://www.meneame.net] pero no cuando el enlace apunta a un código javascript. En este caso aparece el icono por defecto que el navegador asigne a los enlaces sin icono propio.<br /> <br />  En Mozilla Firefox podemos cambiar el icono de cada enlace de la carpeta favoritos y de la barra de marcadores mediante la extensión Favicon Picker.<br /> <br /> [https://addons.mozilla.org/extensions/moreinfo.php?id=325 https://addons. mozilla.org/ext ensions/moreinf o.php?id=325]<br /> <br />  Para la versión 1.5.x de Mozilla Firefox se necesita la Favicon Picker 2:<br /> <br /> [https://addons.mozilla.org/es-ES/firefox/addon/3176 https://addons. mozilla.org/es- ES/firefox/addo n/3176]<br /> <br />  Podemos utilizar el icono [http://www.meneame.net/favicon.ico] para nuestros bookmarklets de méneame.<br /> <br />
+----
+==Motores de búsqueda para Mozilla Firefox==
+<br />  Por defecto Mozilla Firefox trae una serie de buscadores integrados en su caja de búsqueda, pero es muy fácil añadir nuevos motores para realizar búsquedas en otros sitios Webs distintos.<br /> <br />  SigT ha programado dos complementos que añaden la funcionalidad de buscar en meneame.net y en la cola de noticias pendientes de meneame.net a este navegador.<br /> <br />  Para instalarlos simplemente ir a la página web [http://sigt.net/firefox-search-engines/ http://sigt.net /firefox-search -engines/] y hacer clic en el que queramos instalar.<br /> <br />  Para desinstalar un complemento de búsqueda instalado en el navegador deberemos recurrir a la extensión '''[https://addons.mozilla.org/extensions/moreinfo.php?id=1563 SearchPluginHac ks]'''<br /> <br />
+----
+==Botón para Google Toolbar 4 (solo Internet Explorer)==
+<br />  Sr.Bit ha desarrollado un complemento para la versión 4 de la barra de herramientas de Google. Esta barra de herramientas solo funciona ,de momento, para Internet Explorer 6 y posteriores.<br /> <br />  Características :<br /> 
+
+* El clic sobre el botón envía la URL actual a "Envíar meneo"
+* Permite buscar palabras en el buscador de Meneame
+* Da enlaces a todas las secciones principales, categorías de pendientes y wiki de meneame
+<br />  Para más información en instalación visitar [http://losbits.blogspot.com/2006/03/botn-para-google-toolbar-4-de-meneame.html http://losbits. blogspot.com/20 06/03/botn-para -google-toolbar -4-de-meneame.h tml]<br /> <br />
+----
+==Extensión para Firefox==
+<br />  Ir al [http://losbits.blogspot.com/2006/03/extensin-meneame-para-firefox.html blog]<br /> <br />  Permite calificar (positivo, spam, amarillista, etc) los envíos directamente desde la página que estás viendo.<br /> [http://www.buayacorp.com/archivos/trivialidades-menea-directamente-desde-firefox-los-enlaces-enviados-a-meneame/ http://www.buay acorp.com/archi vos/trivialidad es-menea-direct amente-desde-fi refox-los-enlac es-enviados-a-m eneame/]<br /> <br />
+----
+==FeedFlare==
+<br />  Si usas [http://feedburner.com/ FeedBurner] para servir los ''feed'' de tu blog, puedes añadirle un '''''FeedFlare''''' para menéame. Al pie de tus feed aparecerá el enlace '''enviar a meneame.net''' o '''send to meneame.net''', según el feedflare que elijas.<br /> <br />  Las direcciones:<br /> <br /> 
+
+* En español: [http://www.meneame.net/feedflare/meneame-es.xml http://www.meneame.net/feedflare/m eneame-es.xml]
+* En inglés: [http://www.meneame.net/feedflare/meneame-en.xml http://www.meneame.net/feedflare/m eneame-en.xml]
+<br />  Si quieres saber más sobre los ''FeedFlare'', un invento de FeedBurner, [http://www.feedburner.com/fb/a/publishers/feedflare en su web encontrarás todas las explicaciones].<br /> <br />
+----
+==Clave API (API-Key)==
+<br /> '''¿Que es la Clave API?'''<br />  La clave API es una clave generada automáticamente por Menéame que sirve para identificar los envíos de los usuarios desde otros sitios o programas externos a Menéame.net.<br /> <br /> '''¿Donde la obtengo?'''<br />  La clave API está en tu perfil de usuario, pinchando sobre "'''leer clave API'''".<br /> <br /> '''¿Puedo dársela a otra persona?'''<br /> '''No''', la clave API se puede considerar como una contraseña. Es personal y no debe ser compartida. Si alguien conoce tu clave podrá realizar operaciones en tu nombre en Menéame (de momento solo se usa para enviar notas, pero más adelante se le darán más usos).<br /> <br /> '''¿Para que sirve?'''<br />  La clave API permite a Menéame identificar quien es la persona que envía datos a Menéame. Por ejemplo, se puede utilizar para enviar notas al Nótame mediante una URL usando GET.<br />  Para probar esto solo hace falta poner la siguiente línea en la barra de direcciones:<br /> <br /> [http://www.meneame.net/api/newpost.php?user=usuario&key=clave&text=texto http://www.meneame.net/api/newpost .php?user=usuar io&key=clave&te xt=texto]<br /> <br />  Cambiando '''usuario''', '''clave''' y '''texto''' por los valores correspondiente s. El texto debe estar codificado con URL encode en UTF-8. Para ello puedes utilizar una [http://netzreport.googlepages.com/online_tool_for_url_en_decoding.html herramienta online].<br /> <br />  También puedes utilizar este código gentileza de [http://agusti.textdriven.com/mnm/nota.html  Agustí ]para crearte un simple documento html y enviar notas al Nótame.<br /> <br />
+----
+==Configuración XSS de NoScript==
+<br /> [[Configuración NoScript para XSS|Instrucciones]] para configurar XSS de NoScript para poder ver correctamente la publicidad: (autor [https://www.meneame.net/user/tnt80/ tnt80])<br /> <br /> <br />
+----
+<br /> 
+=='''Aplicaciones externas que emplean la clave API.'''==
+<br /> <u>Nótame.NET (autor [http://www.meneame.net/user/ashacz ashacz])</u><br /> <br />  Nótame.NET es una sencilla utilidad de escritorio para sistemas operativos Windows. Está escrita en C# y necesita .NET Framework para funcionar.<br />  Permite enviar cómodamente notas desde tu escritorio.<br />  Más información y descarga en [http://mi-blog.com/migue/2007/04/21/jugando-con-notame-y-ii-nace-notamenet/ http://mi-blog. com/migue/2007/ 04/21/jugando-c on-notame-y-ii- nace-notamenet/ ]<br /> <br /> <u>Bookmarklet para Nótame (autor [http://www.meneame.net/user/habladorcito habladorcito])</u><br /> <br />  Permite enviar notas fácilmente desde el navegador web. Para usarlo simplemente crea un nuevo marcador (o favorito) en tu navegador, la ubicación del mismo debe ser:<br /> 
+ javascript<span class="sy0">:</span>Qr<span class="sy0">=</span><span class="st0"><nowiki>''</nowiki></span><span class="sy0">;</span><span class="kw1">if</span><span class="br0">(</span><span class="sy0">!</span>Qr<span class="br0">)</span><span class="br0">{</span><span class="kw1">void</span><span class="br0">(</span>Qr<span class="sy0">=</span><span class="kw3">prompt</span><span class="br0">(</span><span class="st0">'Texto (300 caracteres max.):'</span><span class="sy0">,</span><span class="st0"><nowiki>''</nowiki></span><span class="br0">)</span><span class="br0">)</span><span class="br0">}</span><span class="kw1">if</span><span class="br0">(</span>Qr<span class="br0">)</span>
+ location.<span class="me1">href</span><span class="sy0">=</span><span class="st0">'http://meneame.net/api/newpost.php?user=xxx&key=kkk&charset=iso-8859-1&text='</span><span class="sy0">+</span>escape<span class="br0">(</span>Qr<span class="br0">)</span><span class="sy0">+</span><span class="st0">'%20
+ </span>
+(el código va todo seguido, he metido un retorno de carro para mejorar la visualización en el wiki)<br /> <br />  Tienes que cambiar xxx por tu nombre de usuario y kkk por tu clave API.<br />  Si no se ve bien el código a copiar puedes descargarlo desde [http://www.box.net/shared/kum3odl1xx http://www.box. net/shared/kum3 odl1xx]<br /> <br /> <u>Nótame desde Bash (autor [http://www.meneame.net/user/jotape jotape])</u><br /> <br />  Si prefieres enviar una nueva nota desde la linea de comandos, puedes usar este script de bash para sistemas Unix. Necesitas tener instalada la utilidad wget. Para usarlo simplemente.<br /> <br />  Crea un archivo de texto notame.sh con el siguiente contenido.<br /> 
+ <span class="co0"><nowiki>#!/bin/bash</nowiki></span>
+ <span class="re2">usuario</span>=tu
+ <span class="re2">clave</span>=tuclave
+ <span class="kw2">wget</span> <span class="st0">"http://meneame.net/api/newpost.php?user=<span class="es2">$usuario</span>&key=<span class="es2">$clave</span>&text=$1"</span> <span class="sy0">&></span> <span class="sy0">/</span>dev<span class="sy0">/</span>null
+Obviamente tienes que cambiar los valores de tu usuario y tu clave API por los apropiados.<br />  Darle permisos de ejecución (+x) y ejecutar con $ ./notame.sh "estoy sentado, escribiendo que estoy sentado, escribiendo"<br /> [http://jplopez.net/2007/04/21/notas-desde-bash-para-notamenet/ Notas desde Bash]<br /> <br /> <u>Formulario html, especial dispositivos moviles (autor [http://www.meneame.net/user/GDFH GDFH])</u><br /> <br />  Puedes enviar una nota mediante este simple formulario web [http://www.leviathan.es/notame/ http://www.levi athan.es/notame /]<br />  Por su reducido tamaño está pensado especialmente para dispositivos móviles.<br />  Mediante el uso de cookies recuerda tu clave API de forma que solo tienes que introducirla una vez.<br /> <br /> <u>Gnótame/Knótame (autor [http://meneame.net/user/jotape jotape] y Enrique)</u><br /> <br />  Versión gráfica para entornos Gnome y KDE del programa escrito por jotape en Bash. Emplea zenity (instalado por defecto en muchas distribuciones Linux) para funcionar.<br />  Una vez instalado se ejecuta desde el menú '''Aplicaciones -> Internet'''<br />  Se ofrecen tanto paquetes .deb (para sistemas basados en Debian) como archivos .tar.gz<br />  Más información y descarga en [http://jplopez.net/2007/04/22/gnotameknotame-02b-notamenet-en-debian/ http://jplopez. net/2007/04/22/ gnotameknotame- 02b-notamenet-e n-debian/]<br /> <br /> <u>Nótame en Perl+GTK2 (autor [http://www.meneame.net/user/jjm jjm])</u><br /> <br />  Otro pequeño programa para enviar notas desde el escritorio de Linux, para funcionar requiere los paquetes perl, gtk2, libgtk2-perl y libgtk2-gladexm l-perl.<br />  Una vez instalado aparece un icono en la barra de tareas desde donde podemos enviar notas al Nótame.<br />  Más información y descarga en [http://blackshell.usebox.net/archivo/1026.php http://blackshell.usebox.net/a rchivo/1026.php]<br /> <br /> <u>Script en PHP para acceder al nótame</u> (autor [http://www.meneame.net/user/gandalf_el_blanco/ gandalf_el_blanco])<br /> <br />  Con este script podrás acceder al [http://www.meneame.net/notame nótame] desde la consola de linux y poder leer todas las notas. Si dispones de usuario e inicias sesión, las posibilidades aumentan hasta el infinito, pudiendo enviar notas y votar positivo/negativo. Más información y descarga en [http://gandalfelblanco.wordpress.com/2013/04/13/script-en-php-para-acceder-al-notame-meneame/]<br /> <br /> <br />
+----
+<br /> 
+==Publicidad Adsense propia de los usuarios en el Menéame==
+=== ===
+ Los usuarios pueden ganar un porcentaje de publicidad AdSense en las '''noticias publicadas enviadas por ellos''' con un método muy sencillo. En el perfil del usuario hay un campo para que él/ella ponga su código personal. Si el usuario de una noticia publicada tiene puesto este código, un porcentaje –que dependerá del valor del karma– del banner superior será con el código de ese usuario.<br /> <br />  Ver [http://mnm.uib.es/gallir/posts/2006/10/27/843/ anuncio] y un [http://mi-blog.com/migue/2007/01/20/como-hacerse-rico-gracias-a-meneame-y-comprarse-un-ferrari-for-dummies/ manual] de parte de Miguel Ángel que nos enseña como registrar una cuenta adsense y posteriormente usarla en el menéame. </div>
