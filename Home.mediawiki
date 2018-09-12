@@ -4,5 +4,5 @@
 ----
 <br /> 
 ==Novedades==
-<br />  Para novedades del código fuente visitar [https://github.com/Meneame/meneame.net]<br />  Para novedades específicas del sitio visitar el [http://blog.meneame.net/ blog]<br /> <br /> 
+<br />  Para novedades del código fuente visitar [https://github.com/Meneame/meneame.net enlace]<br />  Para novedades específicas del sitio visitar el [http://blog.meneame.net/ blog]<br /> <br /> 
 </div>
