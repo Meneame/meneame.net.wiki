@@ -181,7 +181,7 @@
 
 ----
 ==¿Qué es la fisgona?==
-<br />  Tienes toda la información que puedas necesitar en [http://meneame.wikispaces.com/fisgona].<br /> <br />
+<br />  Tienes toda la información que puedas necesitar en [[fisgona]].<br /> <br />
 ----
 <br /> 
 ==Como insertar un avatar en el perfil.==
@@ -203,7 +203,7 @@
 * Y mucho más...
 <br />  Algunos desarrolladores han creado bookmarklets para interactuar con meneame.net.<br /> <br /> 
 ===Enviar a meneame===
-<br />  Envía la URL de la web que estés visitando actualmente a meneame.net<br /> <br /> [http://86400.es/2008/02/25/menealo-plugin-de-wordpress-para-autopromocionar-lo-que-te-meneen/]<br /> <br /> [http://mecongratula.es/2011/06/los-mejores-plugins-social-media-para-wordpress/]<br /> <br /> [http://www.palimpalem.com/tools/phpBB2/viewtopic.php?f=13&t=16193]<br /> <br /> <br /> 
+<br />  Envía la URL de la web que estés visitando actualmente a meneame.net<br /> <br /> [http://86400.es/2008/02/25/menealo-plugin-de-wordpress-para-autopromocionar-lo-que-te-meneen/]<br /> <br /> [http://www.palimpalem.com/tools/phpBB2/viewtopic.php?f=13&t=16193]<br /> <br /> <br /> 
 ===Cambiar el icono de un bookmarklet===
 <br />  Por defecto un enlace en la barra de marcadores toma como icono el archivo favicon.ico del sitio donde apunta. Esto funciona bien cuando son enlaces normales como [http://www.google.com/ http://www.google.com] o [http://www.meneame.net/ http://www.meneame.net] pero no cuando el enlace apunta a un código javascript. En este caso aparece el icono por defecto que el navegador asigne a los enlaces sin icono propio.<br /> <br />  En Mozilla Firefox podemos cambiar el icono de cada enlace de la carpeta favoritos y de la barra de marcadores mediante la extensión Favicon Picker.<br /> <br /> [https://addons.mozilla.org/extensions/moreinfo.php?id=325 https://addons. mozilla.org/ext ensions/moreinf o.php?id=325]<br /> <br />  Para la versión 1.5.x de Mozilla Firefox se necesita la Favicon Picker 2:<br /> <br /> [https://addons.mozilla.org/es-ES/firefox/addon/3176 https://addons. mozilla.org/es- ES/firefox/addo n/3176]<br /> <br />  Podemos utilizar el icono [http://www.meneame.net/favicon.ico] para nuestros bookmarklets de méneame.<br /> <br />
 ----
@@ -214,8 +214,8 @@
 <br />  Sr.Bit ha desarrollado un complemento para la versión 4 de la barra de herramientas de Google. Esta barra de herramientas solo funciona ,de momento, para Internet Explorer 6 y posteriores.<br /> <br />  Características :<br /> 
 
 * El clic sobre el botón envía la URL actual a "Envíar meneo"
-* Permite buscar palabras en el buscador de Meneame
-* Da enlaces a todas las secciones principales, categorías de pendientes y wiki de meneame
+* Permite buscar palabras en el buscador de Menéame
+* Da enlaces a todas las secciones principales, categorías de pendientes y wiki de menéame
 <br />  Para más información en instalación visitar [http://losbits.blogspot.com/2006/03/botn-para-google-toolbar-4-de-meneame.html http://losbits. blogspot.com/20 06/03/botn-para -google-toolbar -4-de-meneame.h tml]<br /> <br />
 ----
 ==Extensión para Firefox==
