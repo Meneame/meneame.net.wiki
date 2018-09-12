@@ -1,0 +1,13 @@
+Configuración XSS de NoScript para poder ver correctamente la publicidad
+Pasos:
+
+1- Entrar en la configuración de NoScript, eso se puede hacer pulsando sobre el icono de NoScript y pulsando sobre Opciones en el menú desplegable que se ofrecePaso1.png
+
+2- En el menú seleccionamos la pestaña Avanzado y en ella la subpestaña XSS
+
+
+3- En ella añadimos:
+https://([a-z]+)\.meneame\.net?[a-z]+
+
+(ojo, sin el caracter ^ )
+
