@@ -1,6 +1,5 @@
-<div id="content_view" class="wiki" style="display: block"> Código de conducta de Menéame<br /> <div id="toc">
-=Table of Contents=
-<div style="margin-left: 1em">[[#Abusos en Menéame|Abusos en Menéame]]</div><div style="margin-left: 2em">[[#Abusos en Menéame-Abusos leves|Abusos leves]]</div><div style="margin-left: 2em">[[#Abusos en Menéame-Abusos graves|Abusos graves]]</div></div>
+<div id="content_view" class="wiki" style="display: block"> Código de conducta de Menéame<br /> 
+[[#Abusos en Menéame-Abusos leves|Abusos leves]]</div><div style="margin-left: 2em">[[#Abusos en Menéame-Abusos graves|Abusos graves]]</div></div>
 ----
 =Abusos en Menéame=
 <br />  Como toda comunidad, Menéame necesita algunas reglas para funcionar. Las reglas que rigen Menéame están descritas mayormente en la [[Meneatiqueta]]. Observarlas y respetarlas redunda en el bien de toda la comunidad y es el tipo de comportamiento que se espera de todos los usuarios.<br /> <br />  Pero visto que algunos usuarios pueden llegar a no cumplir estas reglas y a comportarse de manera imprópia para el buen funcionamiento de la comunidad es necesario intentar definir los tipos de comportamiento que pueden ocasionar la pérdida temporal o indefinida de la cuenta de usuario:<br /> <br /> 
