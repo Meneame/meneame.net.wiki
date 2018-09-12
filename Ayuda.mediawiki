@@ -1,4 +1,4 @@
-<div id="content_view" class="wiki" style="display: block"> Ayuda para el uso de Menéame.<br />  Este sitio es para dar ayuda a los '''usuarios''' de Menéame. Para ayuda a los '''desarrolladores''' acudir a la sección [[Codigo fuente|Código Fuente]]. Gracias.<br />
+<div id="content_view" class="wiki" style="display: block"> Ayuda para el uso de Menéame.<br />  Este sitio es para dar ayuda a los '''usuarios''' de Menéame. Para ayuda a los '''desarrolladores''' acudir a la sección [[https://github.com/Meneame/meneame.net|Código Fuente]]. Gracias.<br />
 ----
 <br /> <div id="toc">
 =Table of Contents=
