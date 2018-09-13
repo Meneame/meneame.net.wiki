@@ -19,4 +19,4 @@ No es una ciencia exacta, no hay una sola forma correcta de etiquetar un envío,
 
 La etiqueta suele ser una sola palabra, pero hay expresiones o nombres compuestos que pueden ser por sí mismos una etiqueta (pena de muerte, Jaume Matas, Guayana Francesa, carril bici…). Antes de usar una etiqueta compuesta piensa si hay un sinónimo en una sola palabra, y si es una expresión que siempre se utiliza de ese modo.
 
-Lo que nunca deben hacer las etiquetas es reflejar tu opinión sobre el asunto de que trata el meneo, sino tan sólo describirlo. Lo contrario puede provocar votos de microblogging . Recuerda que las etiquetas deben separarse con comas (,), no con otros caracteres.
+Lo que nunca deben hacer las etiquetas es reflejar tu opinión sobre el asunto de que trata el meneo, sino tan sólo describirlo. Lo contrario puede provocar votos de [[Microblogging]] . Recuerda que las etiquetas deben separarse con comas (,), no con otros caracteres.
