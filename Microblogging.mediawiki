@@ -8,4 +8,4 @@
 # Poner texto humorístico que no tiene relación con el contenido del enlace.
 <br />  Recordemos que la filosofía de Menéame no es ser una fuente primaria de información, sino reflejar y divulgar lo que está publicado en otros sitios. Si lo que quieres menear es una opinión sobre el enlace, lo correcto es buscar o redactar un apunte o artículo con la opinión y enviarlo posteriormente.<br /> <br /> 
 ===Voto microblogging===
- A efectos de reducir la intervención manual de los administradores está en modo de pruebas el voto negativo microblogging. Este debe usarse en aquellos casos de manipulación o descripción errónea del artículo enlazado.<br /> <br />  [Nota: la información contenida en esta página es sólo de carácter informativo, en ningún caso normativo] </div>
+ A efectos de reducir la intervención manual de los administradores está en modo de pruebas el voto negativo microblogging. Este debe usarse en aquellos casos de manipulación o descripción errónea del artículo enlazado.<br /> <br />  (Nota: la información contenida en esta página es sólo de carácter informativo, en ningún caso normativo) </div>
