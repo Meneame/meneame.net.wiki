@@ -1,0 +1,1 @@
+Las FAQ se encuentran en la página http://meneame.net/faq-es.php
