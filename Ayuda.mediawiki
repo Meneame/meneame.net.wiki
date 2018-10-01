@@ -10,43 +10,43 @@
 <br />  Estas son las equivalencias de texto de los emoticones que se utilizan en Menéame. (Nuevos emojis [https://www.meneame.net/notame/2050382] añadidos:)<br /> 
 {| class="wiki_table"
 |
-<div style="text-align: center">[[Image:smiley.gif|smiley.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/smiley.gif]]</div>
 |
-<div style="text-align: center">[[Image:wink.gif|wink.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/wink.gif]]</div>
 |
-<div style="text-align: center">[[Image:cheesy.gif|cheesy.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/cheesy.gif]]</div>
 |
-<div style="text-align: center">[[Image:grin.gif|grin.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/grin.gif]]</div>
 |
-<div style="text-align: center">[[Image:angry.gif|angry.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/angry.gif]]</div>
 |
-<div style="text-align: center">[[Image:sad.gif|sad.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/sad.gif]]</div>
 |
-<div style="text-align: center">[[Image:shocked.gif|shocked.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/shocked.gif]]</div>
 |
-<div style="text-align: center">[[Image:cool.gif|cool.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/cool.gif]]</div>
 |
-<div style="text-align: center">[[Image:huh.gif|huh.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/huh.gif]]</div>
 |
-<div style="text-align: center">[[Image:rolleyes.gif|rolleyes.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/rolleyes.gif]]</div>
 |
-<div style="text-align: center">[[Image:tongue.gif|tongue.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/tongue.gif]]</div>
 |
-<div style="text-align: center">[[Image:embarassed.gif|embarassed.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/embarassed.gif]]</div>
 |
-<div style="text-align: center">[[Image:lipsrsealed.gif|lipsrsealed.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/lipsrsealed.gif]]</div>
 |
-<div style="text-align: center">[[Image:undecided.gif|undecided.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/undecided.gif]]</div>
 |
-<div style="text-align: center">[[Image:kiss.gif|kiss.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/kiss.gif]]</div>
 |
-<div style="text-align: center">[[Image:cry.gif|cry.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/cry.gif]]</div>
 |
-<div style="text-align: center">[[Image:laugh.gif|laugh.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/laugh.gif]]</div>
 |
-<div style="text-align: center">[[Image:confused.gif|confused.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/confused.gif]]</div>
 |
-<div style="text-align: center">[[Image:blank.gif|blank.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/blank.gif]]</div>
 |
 <div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/palm.gif external image palm.gif]</div>
 |
@@ -68,61 +68,61 @@
 | VIEJOS<br />
 |-
 |
-<div style="text-align: center">[[Image:smiley.png|smiley.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/smiley.png]]</div>
 |
-<div style="text-align: center">[[Image:wink.png|wink.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/wink.png]]</div>
 |
-<div style="text-align: center">[[Image:cheesy.png|cheesy.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/cheesy.png]]</div>
 |
-<div style="text-align: center">[[Image:grin.png|grin.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/grin.png]]</div>
 |
-<div style="text-align: center">[[Image:angry.png|angry.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/angry.png]]</div>
 |
-<div style="text-align: center">[[Image:sad.png|sad.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/sad.png]]</div>
 |
-<div style="text-align: center">[[Image:shocked.gif|shocked.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/shocked.gif]]</div>
 |
-<div style="text-align: center">[[Image:cool.png|cool.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/cool.png]]</div>
 |
-<div style="text-align: center">[[Image:huh.png|huh.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/huh.png]]</div>
 |
-<div style="text-align: center">[[Image:roll.gif|roll.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/roll.gif]]</div>
 |
-<div style="text-align: center">[[Image:tongue.png|tongue.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/tongue.png]]</div>
 |
-<div style="text-align: center">[[Image:oops.png|oops.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/oops.png]]</div>
 |
-<div style="text-align: center">[[Image:lipssealed.png|lipssealed.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/lipssealed.png]]</div>
 |
-<div style="text-align: center">[[Image:undecided.png|undecided.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/undecided.png]]</div>
 |
-<div style="text-align: center">[[Image:kiss.gif|kiss.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/kiss.gif]]</div>
 |
-<div style="text-align: center">[[Image:cry.gif|cry.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/cry.gif]]</div>
 |
-<div style="text-align: center">[[Image:lol.gif|lol.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/lol.gif]]</div>
 |
-<div style="text-align: center">[[Image:confused.png|confused.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/confused.png]]</div>
 |
-<div style="text-align: center">[[Image:blank.png|blank.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/blank.png]]</div>
 |
-<div style="text-align: center">[[Image:palm.png|palm.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/palm.png]]</div>
 |
-<div style="text-align: center">[[Image:wow.png|wow.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/wow.png]]</div>
 |
-<div style="text-align: center">[[Image:shame.png|shame.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/shame.png]]</div>
 |
-<div style="text-align: center">[[Image:ffu.png|ffu.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/ffu.png]]</div>
 |
-<div style="text-align: center">[[Image:goatse.png|goatse.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/goatse.png]]</div>
 |
-<div style="text-align: center">[[Image:wall.gif|wall.gif]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/wall.gif]]</div>
 |
-<div style="text-align: center">[[Image:troll.png|troll.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/troll.png]]</div>
 |
-<div style="text-align: center">[[Image:hug.png|hug.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/hug.png]]</div>
 |
-<div style="text-align: center">[[Image:shit.png|shit.png]]</div>
+<div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/shit.png]]</div>
 | '''NUEVOS'''<br />
 |-
 | :-)<br />
