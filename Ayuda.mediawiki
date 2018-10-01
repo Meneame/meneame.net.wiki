@@ -48,23 +48,23 @@
 |
 <div style="text-align: center">[[https://raw.githubusercontent.com/Meneame/wiki.meneame.net/master/images/blank.gif]]</div>
 |
-<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/palm.gif external image palm.gif]</div>
+<div style="text-align: center">[[http://aws.mnmstatic.net/img/smileys/palm.gif]]</div>
 |
-<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/wow.gif external image wow.gif]</div>
+<div style="text-align: center">[[http://aws.mnmstatic.net/img/smileys/wow.gif]]</div>
 |
-<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/shame.gif external image shame.gif]</div>
+<div style="text-align: center">[[http://aws.mnmstatic.net/img/smileys/shame.gif]]</div>
 |
-<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/fu.gif external image fu.gif]</div>
+<div style="text-align: center">[[http://aws.mnmstatic.net/img/smileys/fu.gif]]</div>
 |
-<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/goat.gif external image goat.gif]</div>
+<div style="text-align: center">[[http://aws.mnmstatic.net/img/smileys/goat.gif]]</div>
 |
-<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/wall.gif external image wall.gif]</div>
+<div style="text-align: center">[[http://aws.mnmstatic.net/img/smileys/wall.gif]]</div>
 |
-<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/trollface2.gif external image trollface2.gif]</div>
+<div style="text-align: center">[[http://aws.mnmstatic.net/img/smileys/trollface2.gif]]</div>
 |
-<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/hug.gif external image hug.gif]</div>
+<div style="text-align: center">[[http://aws.mnmstatic.net/img/smileys/hug.gif]]</div>
 |
-<div style="text-align: center">[File:http://aws.mnmstatic.net/img/smileys/shit.gif external image shit.gif]</div>
+<div style="text-align: center">[[http://aws.mnmstatic.net/img/smileys/shit.gif]]</div>
 | VIEJOS<br />
 |-
 |
