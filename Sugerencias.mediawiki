@@ -3,20 +3,20 @@
 
 ----
 ==Links rotos en la wiki (recopilación)==
-'''AYUDA'''[[Ayuda|Ayuda]]<br /> 
+'''AYUDA'''[http://meneame.wikispaces.com/Ayuda]<br /> 
 
 * Motores de búsqueda para Mozilla Firefox (hay dos muerto, ambos muertos)
-* Clave API (API-Key) (último link muerto: [[http://agusti.textdriven.com/mnm/nota.html|Agusti]])
-====Aplicaciones externas que emplean la clave API. ("<span class="wiki_link_ext">[[http://mi-blog]. com/migue..|migue]" blog desaparecido)</span>====
+* Clave API (API-Key) (ultimo link muerto: [http://agusti.textdriven.com/mnm/nota.html])
+====Aplicaciones externas que emplean la clave API. ("<span class="wiki_link_ext">[http://mi-blog]. com/migue.." blog desaparecido)</span>====
 
 * el link a "Notas desde Bash" el site está en "park domain"
 * Leviatham.es/notame (la página no existe)
 * Otro link de jplopez (park domain)
 * el link a blackshell, Error 404
 * Publicidad Adsense propia de los usuarios en el Menéame : ambos links no sirven
-'''CLONES'''[[Clones|Clones]] (lo reviso en otro momento)<br /> 
-'''C. FUENTE'''[[Código-fuente|Codigo fuente]]<br />  En Knowledge base: [http://docencia.es/] no existe<br /> 
-'''COLABORA >''' Table of Contents > PODCAST > Podcast de Meneame ><br /> <span style="color: #ffffff">...................................................</span> ([[Podcast|Podcast#Podcast%20de%20Men%C3%A9ame]) <br /> <span style="color: #ffffff">....................................................</span> Error 404 Este y los cuatro links siguientes<br /> 
+'''CLONES'''[http://meneame.wikispaces.com/Clones] (lo reviso en otro momento)<br /> 
+'''C. FUENTE'''[http://meneame.wikispaces.com/Codigo+fuente]<br />  En Knowledge base: [http://docencia.es/] no existe<br /> 
+'''COLABORA >''' Table of Contents > PODCAST > Podcast de Meneame ><br /> <span style="color: #ffffff">...................................................</span> ([http://meneame.wikispaces.com/Podcast#Podcast%20de%20Men%C3%A9ame]) <br /> <span style="color: #ffffff">....................................................</span> Error 404 Este y los cuatro links siguientes<br /> 
 
 * <br /> 
 <span style="color: #ff0000">INACABADO SIGO EN OTRO MOMENTO</span><br /> <span class="membersnap">- [http://www.wikispaces.com/user/view/noexisto [File:http://www.wikispaces.com/user/pic/noexisto-lg.jpg noexisto]] [http://www.wikispaces.com/user/view/noexisto noexisto]</span><br /> <br /> 
