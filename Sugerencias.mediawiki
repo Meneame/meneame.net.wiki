@@ -1,10 +1,5 @@
-<div id="content_view" class="wiki" style="display: block"> Dejen todas sus sugerencias para cambios o mejoras en Menéame aquí, firmando las sugerencias (ver al pie).<br />  Antes de poner una sugerencia o de revertir la página mirar el historial y la discusión de la página.<br />  Muchas gracias.<br />  (see this page [[Suggestions|in English ]])<br /> <div id="toc">
-=Table of Contents=
-<div style="margin-left: 2em">[[#x-Por favor escribir a partir de esta línea:|Por favor escribir a partir de esta línea:]]</div><div style="margin-left: 2em">[[#x-Links rotos en la wiki (recopilación)|Links rotos en la wiki (recopilación)]]</div><div style="margin-left: 4em">[[#x-Links rotos en la wiki (recopilación)--Aplicaciones externas que emplean la clave API. ("http://mi-blog. com/migue.." blog desaparecido)|Aplicaciones externas que emplean la clave API. ("http://mi-blog. com/migue.." blog desaparecido)]]</div><div style="margin-left: 2em">[[#x-Agrupar los comentarios críticos con las noticias u otros usuarios en una pestaña|Agrupar los comentarios críticos con las noticias u otros usuarios en una pestaña]]</div><div style="margin-left: 2em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.|Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-propongo nuevo indice de ayuda:|propongo nuevo indice de ayuda: ]]</div><div style="margin-left: 3em">[[#toc6| ]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-http://meneame.wikispaces.com/Meneatiqueta + Comportamiento en menéame|http://meneame.wikispaces.com/Meneatiqueta + Comportamiento en menéame]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Votar|Votar]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Guía para el uso de emoticones traerlo aqui|Guía para el uso de emoticones traerlo aqui]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-punto dos http://meneame.wikispaces.com/Ayuda o renombrarlo como "enviando noticias /meneando "|punto dos http://meneame.wikispaces.com/Ayuda o renombrarlo como "enviando noticias /meneando "]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Empezar a enviar noticias: menear.|Empezar a enviar noticias: menear. ]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-¿Qué es la fisgona?|¿Qué es la fisgona?]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Como insertar un avatar en el perfil.|Como insertar un avatar en el perfil.]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Como poner las etiquetas|Como poner las etiquetas]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-¿Qué es eso de la entropía?|¿Qué es eso de la entropía?]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Bookmarklets|Bookmarklets]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Motores de búsqueda para Mozilla Firefox|Motores de búsqueda para Mozilla Firefox]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Botón para Google Toolbar 4 (solo Internet Explorer)|Botón para Google Toolbar 4 (solo Internet Explorer)]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-FeedFlare|FeedFlare]]</div><div style="margin-left: 3em">[[#x-Reestructurar indice/enlaces que aparecen en portada, unificar contenidos.-Clave API (API-Key)|Clave API (API-Key)]]</div><div style="margin-left: 2em">[[#x-Nótame intuitivo en portada|Nótame intuitivo en portada]]</div><div style="margin-left: 2em">[[#x-Portada Internacional|Portada Internacional]]</div><div style="margin-left: 1em">[[#toc23| ]]</div><div style="margin-left: 1em">[[#toc24| ]]</div><div style="margin-left: 1em">[[#Ya Implementadas|Ya Implementadas]]</div></div>
-----
-==Por favor escribir a partir de esta línea:==
+<div id="content_view" class="wiki" style="display: block">   (see this page [[Suggestions|in English ]])<br /> <div id="toc">
 
-----
 
 ----
 ==Links rotos en la wiki (recopilación)==
@@ -19,7 +14,9 @@
 * Otro link de jplopez (park domain)
 * el link a blackshell, Error 404
 * Publicidad Adsense propia de los usuarios en el Menéame : ambos links no sirven
-'''CLONES'''[http://meneame.wikispaces.com/Clones] (lo reviso en otro momento)<br /> '''C. FUENTE'''[http://meneame.wikispaces.com/Codigo+fuente]<br />  En Knowledge base: [http://docencia.es/] no existe<br /> '''COLABORA >''' Table of Contents > PODCAST > Podcast de Meneame ><br /> <span style="color: #ffffff">...................................................</span> ([http://meneame.wikispaces.com/Podcast#Podcast%20de%20Men%C3%A9ame]) <br /> <span style="color: #ffffff">....................................................</span> Error 404 Este y los cuatro links siguientes<br /> 
+'''CLONES'''[http://meneame.wikispaces.com/Clones] (lo reviso en otro momento)<br /> 
+'''C. FUENTE'''[http://meneame.wikispaces.com/Codigo+fuente]<br />  En Knowledge base: [http://docencia.es/] no existe<br /> 
+'''COLABORA >''' Table of Contents > PODCAST > Podcast de Meneame ><br /> <span style="color: #ffffff">...................................................</span> ([http://meneame.wikispaces.com/Podcast#Podcast%20de%20Men%C3%A9ame]) <br /> <span style="color: #ffffff">....................................................</span> Error 404 Este y los cuatro links siguientes<br /> 
 
 * <br /> 
 <span style="color: #ff0000">INACABADO SIGO EN OTRO MOMENTO</span><br /> <span class="membersnap">- [http://www.wikispaces.com/user/view/noexisto [File:http://www.wikispaces.com/user/pic/noexisto-lg.jpg noexisto]] [http://www.wikispaces.com/user/view/noexisto noexisto]</span><br /> <br /> 
@@ -38,15 +35,15 @@
  Empezando por la ayuda en pagina principal de MNM [http://www.meneame.net/] tenemos en la parte inferior de la pagina<br /> <br />  suscripcionesRSS/'''''ayuda'''''/+meneame/estadisticas/relax/tienda<br /> <br />  en ''ayuda'' tenemos estas solapas y acciones propuestas para cada una.<br /> <br /> 
 
 # [http://www.meneame.net/faq-es.php] actualizar/ampliar contenidos, trasladar a otro lado14,15,16,17,18,19,20,22, 23, 24
-# [http://meneame.wikispaces.com/Ayuda] rellenarla con ''meneaetiqueta'' www.meneame.net/legal.php#contact , y ampliar, trasladar a otro lado ''datospersonales/Bookmarklets/Motores de búsqueda para Mozilla Firefox/Botó Google Toolbar 4/FeedFlare etc'' <span style="color: #ff0000">quizás renombrar (agrupar con FAQ) y hacer dos puntos</span>''<span style="color: #ff0000"> '''1/'''comentando y votando '''2/'''enviando noticias </span>''
-# [http://meneame.wikispaces.com/] r<span style="color: #ff0000">ellenarla con algunas FAQ</span>
-# [http://meneame.wikispaces.com/Bugs] ok
-# [http://www.meneame.net/legal.php#contact] traer aquí todo lo legal/tecnico de FAQ, traer ''datos personales'' de [http://meneame.wikispaces.com/Ayuda] etc
+# [[Ayuda|Ayuda]] rellenarla con ''meneaetiqueta'' www.meneame.net/legal.php#contact , y ampliar, trasladar a otro lado ''datospersonales/Bookmarklets/Motores de búsqueda para Mozilla Firefox/Botó Google Toolbar 4/FeedFlare etc'' <span style="color: #ff0000">quizás renombrar (agrupar con FAQ) y hacer dos puntos</span>''<span style="color: #ff0000"> '''1/'''comentando y votando '''2/'''enviando noticias </span>''
+# [[Wiki|Wiki]] r<span style="color: #ff0000">ellenarla con algunas FAQ</span>
+# [[Bugs|Bugs]] ok
+# [http://www.meneame.net/legal.php#contact] traer aquí todo lo legal/tecnico de FAQ, traer ''datos personales'' de [[Ayuda|Ayuda]] etc
 <br />  con esto se consigue:<br />  - tener a mano, en portada, links con contenido utíl/actualizado que se usan siempre ( ''comenzando....'')<br />  - unificar criterios e informar fácilmente de las ultimas innovaciones/modificaciones<br />  - poner en orden la casa :-)<br />
-----
+
 ===<span style="color: #ff0000">propongo nuevo indice de '''ayuda:''' </span>===
 <br /> <span style="color: #ff0000">inicio/comentando/votando</span><br /> <span style="color: #ff0000">enviando historias</span><br /> <span style="color: #ff0000">wiki + FAQ</span><br /> <span style="color: #ff0000">avisar errores bugs </span><br /> <span style="color: #ff0000">avisar abusos legal/contacto</span><br /> <br /> <span style="color: #800000">si modificáis añadir un color a vuestro texto, por favor</span><br />
-----
+
 '''punto 1 de la ayuda/portada [http://www.meneame.net/faq-es.php] r'''<span style="color: #ff0000">enombrar este punto como "inicio, comentando, votando"</span><br /> <span style="color: #ff0000">rojo texto nuevo</span>, <span style="color: #808080">gris borrar</span>, <span style="color: #008000">verde mover de sitio</span><br /> <br /> <br /> 
 
 # <br />
@@ -61,7 +58,7 @@
 # <span style="color: #008000">''¿Qué es la fisgona?''<br /> ''Muestra lo que sucede en menéame en tiempo real. Si eres usuario registrado también puedes usarla para chatear.''</span>
 # <span style="color: #008000">''¿No es machista, eso de llamarle «fisgona» (o «la jefa»)?''<br /> ''Primero se llamó «el fisgón» (y «¡el jefe!» la pantalla de «la fisgona» para usar en el trabajo). Había mujeres que opinaban que era machista poner siempre nombres genéricos masculinos y les hicimos caso: cambiamos a «la fisgona» y «¡la jefa!». Ahora hay quien piensa que esto también es machista. Si no tiene solución ¿para qué solucionarlo? mover a ALMACEN/curiosidades''</span>
 <br /> <span style="color: #008000">'''yo moveria casi todos estos FAQ a la portada de la wiki''' </span>[http://meneame.wikispaces.com/]<span style="color: #008000">''', justo debajo de "proximas kedadas" y/ o repartirlos con el nuevo texto'''</span><br /> <br /> 
-=== ===
+
 ===<span style="color: #ff0000">[http://meneame.wikispaces.com/Meneatiqueta] + Comportamiento en menéame</span>===
 <br /> <span style="color: #ff0000">''Qué es menéame?''</span><br /> <br /> <span style="color: #ff0000">''Es una web que permite enviar una noticia/informacion que será revisada por todos y será promovida con votos positivos, o penalizada . Cuando un usuario envía una noticia ésta queda en la [http://www.meneame.net/shakeit.php cola de pendientes] hasta que reúne los votos suficientes para ser promovida a la portada/página principal.Todas las noticias pueden ser comentadas, y a su vez todos los comentarios son revisados y promovidos por votos positivos , o penalizados. .'' </span><br /> <span style="color: #ff0000">''Dispone dos zonas de charla para la comunidad, notame y fisgona.'' </span><br /> ''<span style="color: #ff0000">Se acumulan puntos positivos por buenos envíos y buenos comentarios . Se pierden puntos con malos envíos y malos comentarios. Se llama karma personal. </span>''<br /> <br /> '''<span style="color: #ff0000">Bienvenido al mundo del karma. </span>'''<br /> <span style="color: #ff0000">Ya estas logueado, has subido información a tu perfil, y un buen avatar. '''Antes de traer noticias, haz vida social en la web.''' Empieza a explorar los diversos apartados y sus posibilidades:</span><br /> 
 
@@ -652,8 +649,8 @@
 <br />  Así como algunos medios tradicionales españoles como El País y El Mundo, Menéame podría tener una portada alternativa con menos contenido político o muy local de España cuando alguien ingrese desde América. Se podrían dejar categorías desactivadas como "actualidad, política" por ejemplo o bien utilizar un algoritmo.<br />  La idea es que usuarios de Latinoamérica entren a una portada que no les haga sentir demasiado ajenos.<br /> <br /> <span class="membersnap">- [http://www.wikispaces.com/user/view/ffuentes_ [File:http://www.wikispaces.com/user/pic/ffuentes_-lg.jpg ffuentes_]] [http://www.wikispaces.com/user/view/ffuentes_ ffuentes_]</span><br /> <br />
 ----
 <br /> <br /> <br /> 
-= =
-= =
+
+
 =[[Implementadas|Ya Implementadas]]=
 
 ----
