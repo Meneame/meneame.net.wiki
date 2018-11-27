@@ -1,4 +1,4 @@
-<div id="content_view" class="wiki" style="display: block"> En esta sección se han ido agregando los bugs de Menéame <br />  (Los bugs anteriores se encuentran en [http://meneame.wikispaces.com/Bugs_antiguos] )<br /> <div id="toc">
+<div id="content_view" class="wiki" style="display: block"> En esta sección se han ido agregando los bugs de Menéame <br />  <br /> <div id="toc">
 =Table of Contents=
 <div style="margin-left: 2em">[[#toc0| ]]</div><div style="margin-left: 2em">[[#x-Imagen del meneo.|Imagen del meneo.]]</div><div style="margin-left: 1em">[[#toc2| ]]</div><div style="margin-left: 2em">[[#toc3| ]]</div><div style="margin-left: 2em">[[#x-Duplicado en sitios más votados|Duplicado en sitios más votados]]</div><div style="margin-left: 2em">[[#x-Comentario sin número de respuestas|Comentario sin número de respuestas]]</div><div style="margin-left: 2em">[[#x-Fallo en "apuntes de blogs"|Fallo en "apuntes de blogs"]]</div><div style="margin-left: 2em">[[#x-Problemas con rss|Problemas con rss]]</div><div style="margin-left: 2em">[[#x-Problema usando la búsqueda|Problema usando la búsqueda]]</div><div style="margin-left: 2em">[[#x-Colapso de comentarios permanece oculto|Colapso de comentarios permanece oculto]]</div></div>
 ----
@@ -38,6 +38,6 @@
 ----
 <br />
 ----
-<br />  Cuando se añada un bug firmarlo, se hace añadiendo " ~ ~ ~ ~"(sin los espacios entre cada ~), siempre y cuando uno este logueado en este sistema, de lo contrario al menos añadir el nombre de usuario en Meneame . Sólo firmar en esta sección y en Sugerencias. En el resto del Wiki no es necesario.<br /> <br />
+ <br />
 ----
 </div>
