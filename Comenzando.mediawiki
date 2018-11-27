@@ -1,6 +1,5 @@
 <div id="content_view" class="wiki" style="display: block"><div id="toc">
-=Table of Contents=
-<div style="margin-left: 2em">[[#x-¿Qué es todo esto?|¿Qué es todo esto?]]</div><div style="margin-left: 2em">[[#x-¿Cómo usarlo?|¿Cómo usarlo?]]</div><div style="margin-left: 2em">[[#x-¿Votos negativos? ¿Spam?|¿Votos negativos? ¿Spam?]]</div><div style="margin-left: 2em">[[#x-Duplicada|Duplicada]]</div><div style="margin-left: 2em">[[#x-¿Qué son eso de los subs?|¿Qué son eso de los subs?]]</div><div style="margin-left: 2em">[[#x-darse-de-baja|DARSE DE BAJA]]</div></div>
+
 ==¿Qué es todo esto?==
  Menéame es un sitio donde compartir enlaces que creas interesantes. Menéame es un sitio social: funciona gracias a las aportaciones de los usuarios (como tú)<br /> <br /> 
 ==¿Cómo usarlo?==
