@@ -1,7 +1,6 @@
 <div id="content_view" class="wiki" style="display: block"> En esta sección se han ido agregando los bugs de Menéame <br />  <br /> <div id="toc">
 
 ----
-== ==
 <br /> <br /> 
 ==Imagen del meneo.==
 [http://www.meneame.net/story/ingeniero-judio-detras-volkswagen-hitler-eng]<br /> <br />  La miniatura que captura MNM para acompañar el meneo, una chica con una sombrilla, no aparece en el meneo.<br /> <br />  ¿está escondida en el maletero del coche'?<br /> 
@@ -10,7 +9,6 @@
 = =
 
 ----
-== ==
 ==Duplicado en sitios más votados==
 <br />  Acabo de encontrarme con que Youtube sale repe en los sitios más votados:<br /> [[Image:meneame.png|meneame.png]]<br /> <span class="membersnap">- [http://www.wikispaces.com/user/view/drodriguez13 [File:http://www.wikispaces.com/user/pic/drodriguez13-lg.jpg drodriguez13]] [http://www.wikispaces.com/user/view/drodriguez13 drodriguez13] <small>Feb 26, 2012</small></span><br />
 ----
