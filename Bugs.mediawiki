@@ -1,6 +1,5 @@
 <div id="content_view" class="wiki" style="display: block"> En esta sección se han ido agregando los bugs de Menéame <br />  <br /> <div id="toc">
-=Table of Contents=
-<div style="margin-left: 2em">[[#toc0| ]]</div><div style="margin-left: 2em">[[#x-Imagen del meneo.|Imagen del meneo.]]</div><div style="margin-left: 1em">[[#toc2| ]]</div><div style="margin-left: 2em">[[#toc3| ]]</div><div style="margin-left: 2em">[[#x-Duplicado en sitios más votados|Duplicado en sitios más votados]]</div><div style="margin-left: 2em">[[#x-Comentario sin número de respuestas|Comentario sin número de respuestas]]</div><div style="margin-left: 2em">[[#x-Fallo en "apuntes de blogs"|Fallo en "apuntes de blogs"]]</div><div style="margin-left: 2em">[[#x-Problemas con rss|Problemas con rss]]</div><div style="margin-left: 2em">[[#x-Problema usando la búsqueda|Problema usando la búsqueda]]</div><div style="margin-left: 2em">[[#x-Colapso de comentarios permanece oculto|Colapso de comentarios permanece oculto]]</div></div>
+
 ----
 == ==
 <br /> <br /> 
@@ -35,9 +34,5 @@
 ----
 =='''Colapso de comentarios permanece oculto'''==
 <br />  Cuando tienes los comentarios ordenados por hilos, puedes colapsar el comentario si le das a la flechita de arriba/abajo que aparece en la izquierda del comentario.<br /> <br />  Si dejas un comentario colapsado, y luego le das a ordenar por +valorados, el comentario continua oculto (y si me apuras creo que con hiddden directamente en el CSS, el comentario se puede leer en el HTML de la página). Pero desde +valorados no tienes forma de mostrarlo, tienes que volver a hilos para que te salga la flechita y abrirlo. Esto también pasa si miras el comentario desde, por ejemplo, el perfil del usuario. Mismo proceso, ocultas el comentario desde hilos, te vas al perfil de usuario, y el comentario aparece oculto.<br /> <span class="membersnap">- [http://www.wikispaces.com/user/view/gromenawer [File:http://www.wikispaces.com/user/pic/gromenawer-lg.jpg gromenawer]] [http://www.wikispaces.com/user/view/gromenawer gromenawer] <small>Dec 17, 2017</small></span><br />
-----
-<br />
-----
- <br />
 ----
 </div>
