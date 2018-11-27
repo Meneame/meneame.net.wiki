@@ -1,5 +1,5 @@
 <div id="content_view" class="wiki" style="display: block"> Código de conducta de Menéame<br /> <div id="toc">
-=Table of Contents=
+
 <div style="margin-left: 1em">[[#Abusos en Menéame|Abusos en Menéame]]</div><div style="margin-left: 2em">[[#Abusos en Menéame-Abusos leves|Abusos leves]]</div><div style="margin-left: 2em">[[#Abusos en Menéame-Abusos graves|Abusos graves]]</div></div>
 ----
 =Abusos en Menéame=
