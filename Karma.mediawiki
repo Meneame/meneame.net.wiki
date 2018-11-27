@@ -1,8 +1,7 @@
 <div id="content_view" class="wiki" style="display: block">'''-- Versión todavía por revisar, no tomar por definitiva y correcta.''''''--'''<br />  Explicación del algoritmo de cálculo del karma y de sus implicaciones en los privilegios de los usuarios.<br /> ''(This text is also available in [[Karma-en|English]])''<br />
 ----
 <div id="toc">
-=Table of Contents=
-<div style="margin-left: 1em">[[#Karma y Votos|Karma y Votos]]</div><div style="margin-left: 1em">[[#Karma y Usuarios|Karma y Usuarios]]</div><div style="margin-left: 2em">[[#Karma y Usuarios-Principios básicos|Principios básicos]]</div><div style="margin-left: 2em">[[#Karma y Usuarios-Funcionamiento del cálculo del karma|Funcionamiento del cálculo del karma]]</div><div style="margin-left: 2em">[[#Karma y Usuarios-Las fórmulas|Las fórmulas]]</div><div style="margin-left: 2em">[[#Karma y Usuarios-Usuarios especiales|Usuarios especiales]]</div></div>
+
 =Karma y Votos=
 <br />  Todos los valores actuales de karma aparecen constantemente actualizados en la siguiente página:<br /> [http://meneame.net/values.php]<br /> <br /> 
 =Karma y Usuarios=
