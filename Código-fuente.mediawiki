@@ -1,8 +1,7 @@
 <div id="content_view" class="wiki" style="display: block"> Ficheros y enlaces al código fuente de Menéame<br />  (see this page [[Source code|in English]])<br />
 ----
 <div id="toc">
-=Table of Contents=
-<div style="margin-left: 2em">[[#x-Código fuente|Código fuente]]</div><div style="margin-left: 2em">[[#x-Desarrollo|Desarrollo]]</div><div style="margin-left: 2em">[[#x-Knowledge base|Knowledge base]]</div></div>
+
 ==Código fuente==
  En estos enlaces podréis encontrar la última versión del código fuente.<br /> 
 
