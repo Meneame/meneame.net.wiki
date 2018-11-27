@@ -1,6 +1,5 @@
 <div id="content_view" class="wiki" style="display: block"><div id="toc">
-=Table of Contents=
-<div style="margin-left: 2em">[[#x-¿Qué es la fisgona?|¿Qué es la fisgona?]]</div><div style="margin-left: 2em">[[#x-Funcionamiento y uso de la Fisgona|Funcionamiento y uso de la Fisgona]]</div><div style="margin-left: 3em">[[#x-Funcionamiento y uso de la Fisgona-Pestañas:|Pestañas:]]</div><div style="margin-left: 3em">[[#toc3| ]]</div><div style="margin-left: 3em">[[#x-Funcionamiento y uso de la Fisgona-Iconos:|Iconos:]]</div><div style="margin-left: 3em">[[#x-Funcionamiento y uso de la Fisgona-Mensajes:|Mensajes:]]</div><div style="margin-left: 3em">[[#x-Funcionamiento y uso de la Fisgona-Cómo conectarse a la fisgona:|Cómo conectarse a la fisgona:]]</div><div style="margin-left: 3em">[[#x-Funcionamiento y uso de la Fisgona-Fisgotiqueta:|Fisgotiqueta:]]</div></div>
+
 ==¿Qué es la fisgona?==
  La [http://meneame.net/sneak.php fisgona] es el chat de Menéame. Puedes acudir a ella para solicitar ayuda (si necesitas un admin que te cambie un enlace, descarte o edite alguna noticia o que te resuelva alguna duda sobre el funcionamiento de la web) o para conversar con otros meneantes. Si entras por primera vez, estarán activadas todas las casillas informativas y verás en directo todos los votos, comentarios y notas realizados en Menéame, así como los mensajes del chat.<br /> <br /> 
 ==Funcionamiento y uso de la <span style="color: #ff8400">'''Fisgona'''</span>==
@@ -21,7 +20,7 @@
 * Telnet: versión completa de la fisgona en fondo negro y letras verdes.
 <br />
 ----
-=== ===
+
 ===Iconos:===
  Se pueden activar o desactivar todos los siguientes iconos. Para una mayor comodidad a la hora de leer el chat se recomienda dejar activado solo el icono de mensajes.<br /> [[Image:play_pause.jpg|play_pause.jpg]] Icono para pausar o reiniciar el ritmo de la fisgona.<br /> [[Image:votos_publicadas.jpg|votos_publicadas.jpg]]Indica se ha realizado un voto a una noticia publicada.<br /> [[Image:meneos.jpg|meneos.jpg]]Indica los votos a las noticias.<br /> [[Image:problema.jpg|problema.jpg]]Indica los problemas o votos negativos realizados.<br /> [[Image:comentario.jpg|comentario.jpg]]Indica los comentarios a los envíos.<br /> [[Image:nueva.jpg|nueva.jpg]]Muestra un nuevo envío.<br /> [[Image:publicada.jpg|publicada.jpg]]Indica que ha subido a portada (ha sido publicada) una noticia pendiente.<br /> [[Image:mensaje.jpg|mensaje.jpg]]Muestra los mensajes que se realizan en la fisgona.<br /> [[Image:notame.jpg|notame.jpg]]Muestra los nótames que se van enviando.<br /> <br /> <br /> [[Image:fisgonas.jpg|fisgonas.jpg]] Muestra el número de usuarios conectados en ese momento a la fisgona, si se sitúa el cursor sobre la palabra "fisgonas" nos indica:<br />  Total (registrados + jabber + anónimos)<br /> <br /> [[Image:ping.jpg|ping.jpg]] muestra el tiempo de respuesta al servidor en milisegundos<br /> <br />
 ----
