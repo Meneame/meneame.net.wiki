@@ -6,12 +6,12 @@
 * Temporalmente no disponible SMS: al 5195 (desde España) con la palabra clave "nota" al principio, [http://blog.meneame.net/2007/03/21/envios-sms-al-notame-via-5195/ anuncio].
 * Temporalmente no disponible SMS: (+34) 617 530 133 (válido desde cualquier país), [http://blog.meneame.net/2007/03/05/envios-sms-al-notame/ anuncio].
 * Nótame Java MIDlet, [http://blog.meneame.net/2007/06/12/notame-midlet-para-moviles/ anuncio].
-= =
+
 =¿Qué es Nótame?=
 <br />  Nótame es un servicio de menéame que te permite enviar notas cortas de texto a la web, esas notas son públicas y cualquiera puede consultarlas desde [http://www.meneame.net/notame/] (las notas van apareciendo en el orden que son enviadas).<br /> <br />  Cada nota tiene un limite de 1200 caracteres y pueden tratar sobre cualquier tema (siempre y cuando se respeten las condiciones generales del sitio).<br />  Existe un tiempo mínimo a esperar antes de poder enviar una nota consecutiva. Está establecido a 45 segundos.<br /> <br />  Aparte de poder ver todas las notas en [http://www.meneame.net/notame/] se pueden filtrar las notas de tus amigos en esta página [http://www.meneame.net/notame/_friends http://www.meneame.net/notame/friends]<br /> <br />  Para enviar una nueva nota podemos hacerlo desde la propia web, mediante jabber o sms.<br />  Para referenciar a la nota de un usuario basta con poner @usuario o usar la flechita que hay debajo de la caja de la nota.<br /> <br /> 
 =Nótame y jabber=
 <br />  Desde un cliente de mensajería Jabber (como por ejemplo Gtalk) es posible enviar notas cómodamente al Nótame y recibir en el propio cliente las notas de nuestros amigos.<br />  Configurar nuestra cuenta de menéame para usar nótame desde la red Jabber es muy fácil.<br /> <br />  El primer paso es añadir nuestra dirección de mensajería a nuestro perfil de menéame en el campo '''IM/email'''<br />  Añadimos como contacto a notas[arroba]no tame.net en nuestro cliente Jabber.<br /> <br />  Para publicar una nota simplemente enviamos un mensaje a notas[arroba]no tame.net<br /> <br /> 
 ='''Nótame y los sms'''=
 <br /> 
-= =
+
  También es posible publicar una nota desde un teléfono móvil, enviando un simple sms.<br />  Para ello tienes que añadir tu número de teléfono (con código de país) a tu pérfil de menéame. Tranquilo, esos datos son completamente privados, '''no los verá nadie.'''<br /> <br />  Una vez añadido el número solo tienes que enviar un sms al (+34) 617 530 122 para que aparezca en el Nótame </div>
