@@ -1,7 +1,7 @@
 <div id="content_view" class="wiki" style="display: block"> <b>Código de conducta de Menéame</b>
 <br /> <div id="toc">
 
-<div style="margin-left: 1em">[[#Abusos en Menéame|Abusos en Menéame]]</div><div style="margin-left: 2em">[[#Abusos en Menéame-Abusos leves|Abusos leves]]</div><div style="margin-left: 2em">[[#Abusos en Menéame-Abusos graves|Abusos graves]]</div></div>
+<div style="margin-left: 1em">[[#Abusos en Menéame|Abusos en Menéame]]</div> </div>
 ----
 =Abusos en Menéame=
 <br />  Como toda comunidad, Menéame necesita algunas reglas para funcionar. Las reglas que rigen Menéame están descritas mayormente en la [[Meneatiqueta]]. Observarlas y respetarlas redunda en el bien de toda la comunidad y es el tipo de comportamiento que se espera de todos los usuarios.<br /> <br />  Pero visto que algunos usuarios pueden llegar a no cumplir estas reglas y a comportarse de manera imprópia para el buen funcionamiento de la comunidad es necesario intentar definir los tipos de comportamiento que pueden ocasionar la pérdida temporal o indefinida de la cuenta de usuario:<br /> <br /> 
@@ -20,5 +20,5 @@
 <br />
 <br> PD.- la administración no se dedica a strikear así como así, la gran mayoría de penalizaciones vienen motivadas por comentarios previamente reportados por los propios usuarios siendo muchos más los reportes que se descartan que los que se penalizan.<br /> <br />
 
-* [http://blog.meneame.net/2008/06/23/el-problema-al-final-de-los-partidos-disculpas-y-criterio-que-seguiremos-desde-ahora/ Reglas y recomendaciones para el envío de noticias de “eventos singulares” como partidos de fútbol o calentones]*
+* [http://blog.meneame.net/2008/06/23/el-problema-al-final-de-los-partidos-disculpas-y-criterio-que-seguiremos-desde-ahora/ Reglas y recomendaciones para el envío de noticias de “eventos singulares” como partidos de fútbol o calentones]
 </div>
