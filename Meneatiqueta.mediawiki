@@ -21,6 +21,10 @@
  Con este voto se expresa que la antigüedad de la noticia ha hecho que ya no tenga relevancia. Por ejemplo, la noticia de un estreno o la presentación nuevo producto deja de ser relevante muy rápidamente. Enviar esa noticia meses después no tendría sentido y por tanto sería "antigua".<br /> <br />  Por supuesto, cosas como un artículo publicado hace tiempo nunca debería ser votado con este negativo sólo por la fecha de su publicación, dado que por si sola no influye en la relevancia del texto.<br /> <br /> 
 ===='''cansina'''====
  Este voto representa el hastío hacia ciertos temas demasiado trillados o con excesivos envíos recientes.<br /> <br /> 
+===='''bulo'''====
+
+===='''muro de pago'''====
+
 ===='''sensacionalista'''====
  Se usa cuando el votante considera que el historia enviada ha sido manipulada, redactada de forma que lleva a engaño o de una forma artificialmente impactante.<br /> <br />  También se usa para las noticias propias de la "prensa amarilla": noticias sensacionalistas, escándalos, sucesos sórdidos o morbosos.<br /> <br /> 
 ===='''spam'''====
