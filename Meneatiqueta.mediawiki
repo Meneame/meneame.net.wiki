@@ -19,16 +19,13 @@
 ===='''antigua'''====
  Con este voto se expresa que la antigüedad de la noticia ha hecho que ya no tenga relevancia. Por ejemplo, la noticia de un estreno o la presentación nuevo producto deja de ser relevante muy rápidamente. Enviar esa noticia meses después no tendría sentido y por tanto sería "antigua".<br /> <br />  Por supuesto, cosas como un artículo publicado hace tiempo nunca debería ser votado con este negativo sólo por la fecha de su publicación, dado que por si sola no influye en la relevancia del texto.<br /> <br /> 
 ===='''bulo'''====
-<br /> <br /> 
-
+Este voto es para las noticias que son directamente falsas en su totalidad. Si puedes, te agradeceríamos que en los comentarios añadieras la noticia correcta o de una fuente fiable.<br /> <br /> 
 ===='''cansina'''====
  Este voto representa el hastío hacia ciertos temas demasiado trillados o con excesivos envíos recientes.<br /> <br /> 
-
-
 ===='''copia/plagio'''====
  Este voto negativo está pensado para aquellos envíos que enlazan a contenidos que han sido copiados literalmente de otro sitio web o blog. ''Fusilar'' artículos es una actividad indeseable y desde Menéame haremos lo posible para evitarla, intentando que siempre se envíe el enlace original y se atribuya el mérito de cualquier historia a quien corresponda.<br /> <br /> <br /> 
 ===='''duplicada'''====
- Presta mucha atención, antes de votar positivamente un envío, a si este ya fue publicado(*). Por esto es importante leer los comentarios, muchos usuarios además de votar negativamente cuando encuentran una duplicada suelen además incluir en los comentarios un enlace a la noticia original.<br /> <br />  Si votas duplicada intenta dejar antes un comentario con el enlace al envío original; si ya lo ha hecho otro usuario, no te dejes llevar por el comentario al votar y procura cerciorarte de que es correcto. Si la noticia original fue descartada por el propio usuario o porque fue considerada un abuso, no tiene sentido considerar duplicada la última enviada.<br /> <br />  (*) No se considera duplicado un enlace si se envía a los distintos portales de menéame (por ejemplo un mismo enlace/noticia se puede enviar a deportes.meneame.net y/o a meneame.net)<br /> <br /> <br /> 
+ Presta mucha atención, antes de votar positivamente un envío, a si este ya fue publicado(*). Por esto es importante leer los comentarios, muchos usuarios además de votar negativamente cuando encuentran una duplicada suelen además incluir en los comentarios un enlace a la noticia original.<br /> <br />  Si votas duplicada intenta dejar antes un comentario con el enlace al envío original; si ya lo ha hecho otro usuario, no te dejes llevar por el comentario al votar y procura cerciorarte de que es correcto. Si la noticia original fue descartada por el propio usuario o porque fue considerada un abuso, no tiene sentido considerar duplicada la última enviada.<br /> <br />  (*) No se considera duplicado un enlace si se envía a las distintas comunidades de menéame (por ejemplo un mismo enlace/noticia se puede enviar a deportes.meneame.net y/o a meneame.net)<br /> <br /> <br /> 
 ===='''errónea'''====
  Este voto lo merecen los envíos que tienen errores. Por ejemplo, consideramos erróneos los envíos donde el enlace no funciona, no cumple las normas, o la noticia a la que apunta contiene información falsa. Si la noticia está mal redactada o tiene un título incorrecto, pero de todas maneras el enlace te parece interesante, es recomendable no votarla positivamente, sino dejar un comentario explicando el error y pidiendo a los usuarios con capacidad de edición que corrijan la noticia. Esto vale para enlaces erróneos, es decir aquellos que anuncian una noticia interesante, pero que están apuntando primeramente a su sitio sin aportar nada (a lo sumo una breve descripción) y luego enlazando al sitio correcto. Pide que se cambie el enlace antes de votar negativamente, esto ayudará a que no se pierdan noticias importantes por el sólo hecho de que quien la envío lo hizo incorrectamente .<br /> <br /> 
 ===='''irrelevante'''====
@@ -36,7 +33,7 @@
 ===='''microblogging'''====
  Menéame sirve para promocionar contenido ya existente, no para generarlo. Elaborar la noticia en la entradilla, título y etiquetas es una forma de distorsionar los envíos y como tal merece ser penalizado. Para una mayor comprensión del significado de este voto y sus ejemplos más típicos, leed el apartado de la wiki dedicado al [[microblogging]].<br /> <br /> 
 ===='''muro de pago'''====
-<br /> <br /> 
+El voto "muro de pago" indica que no se puede leer la noticia sin pagar o sin registrarse antes. Quedan excluidos de esta etiqueta aquellos muros porosos en los que es posible leer la noticia sin pagar y sin registrarse pero queda limitado a un número de enlaces al mes, porque se entiende que hay maneras de ver la noticia sin hacer ninguna de las dos cosas. <br /> <br /> 
 ===='''sensacionalista'''====
  Se usa cuando el votante considera que el historia enviada ha sido manipulada, redactada de forma que lleva a engaño o de una forma artificialmente impactante.<br /> <br />  También se usa para las noticias propias de la "prensa amarilla": noticias sensacionalistas, escándalos, sucesos sórdidos o morbosos.<br /> <br /> 
 ===='''spam'''====
