@@ -16,7 +16,7 @@
 * Extensión de Chrome para Menéame: [https://chrome.google.com/webstore/detail/jpanaedljkfhijcjdjicghlngebabope Menéame+] [https://twitter.com/JSayol Autor]
 * Meneame ocultar blanqueados: [http://dsmatilla.com/script-de-ayuda-para-meneame-net.html Script para Greasemonkey] Oculta (del todo) los comentarios y las notas blanqueados. El ignore pasa a ser ignore de verdad.[https://twitter.com/dsmatilla Autor]
 * <span style="background-color: #fff1e2; color: #202020; font-family: &#39;Helvetica Neue&#39;,Helvetica,Arial,sans-serif; font-size: small"> script de </span><span style="color: #c85000; font-family: &#39;Helvetica Neue&#39;,Helvetica,Arial,sans-serif; font-size: small; vertical-align: baseline">[https://www.meneame.net/backend/get_post_url?id=gandalf_el_blanco;1412284332 @gandalf_el_blanco]</span><span style="background-color: #fff1e2; color: #202020; font-family: &#39;Helvetica Neue&#39;,Helvetica,Arial,sans-serif; font-size: small"> para leer el notame desde la consola: [https://github.com/gandalfelblanco/console-notame script]</span><br />
-* Ochoceros ha creado diversos scripts en https://greasyfork.org/es/users/505402-%D0%BE%E1%B4%84%D0%BD%E1%B4%8F%D1%81%E1%B4%87%CA%80%D0%BEs 
+* Ochoceros ha creado diversos [https://greasyfork.org/es/users/505402-%D0%BE%E1%B4%84%D0%BD%E1%B4%8F%D1%81%E1%B4%87%CA%80%D0%BEs scripts ]
 
 
 <br /> 
